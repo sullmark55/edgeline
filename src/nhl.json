@@ -1118,7 +1118,7 @@
     "gA": "Andrei Vasilevskiy",
     "gH": "Akira Schmid",
     "gsA": "Unconfirmed",
-    "gsH": "Unconfirmed"
+    "gsH": "Likely"
    }
   ],
   [
@@ -1159,7 +1159,7 @@
     "under": -112,
     "gA": "Nico Daws",
     "gH": "Connor Hellebuyck",
-    "gsA": "Unconfirmed",
+    "gsA": "Confirmed",
     "gsH": "Confirmed"
    }
   ],
@@ -1223,7 +1223,7 @@
     "gA": "Samuel Ersson",
     "gH": "Pyotr Kochetkov",
     "gsA": "Unconfirmed",
-    "gsH": "Unconfirmed"
+    "gsH": "Confirmed"
    }
   ],
   [
@@ -1265,7 +1265,7 @@
     "gA": "Ilya Sorokin",
     "gH": "Joseph Woll",
     "gsA": "Confirmed",
-    "gsH": "Unconfirmed"
+    "gsH": "Confirmed"
    }
   ],
   [
@@ -1285,8 +1285,8 @@
     "under": 114,
     "gA": "Sebastian Cossa",
     "gH": "Jake Oettinger",
-    "gsA": "Unconfirmed",
-    "gsH": "Unconfirmed"
+    "gsA": "Likely",
+    "gsH": "Confirmed"
    }
   ],
   [
