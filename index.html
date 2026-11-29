@@ -1278,7 +1278,7 @@ function bestPlays(){
   all.sort((a,b)=>b.b.score-a.b.score);
   const top=all.slice(0,8), lg=state.lg;
   $("#best").innerHTML=top.length?top.map(x=>{const g=x.r.g;
-    const team=x.k==="totals"?null:(x.b.pick.startsWith(g.home+" ")?g.home:g.away);
+    const team=x.k==="totals"?null:(x.b.pick.slice(0,x.b.pick.lastIndexOf(" "))===g.home||(g.league==="nhl"&&x.k==="spread"&&x.b.side==="home")?g.home:g.away);
     return `<button class="bp" data-id="${g.id}" aria-label="Open ${esc(g.away)} at ${esc(g.home)}">
       <span class="bp-top">${gauge(x.b.score,x.b.tier,52)}<span class="chip t-${x.b.tier}">${x.b.tier}</span></span>
       <span class="bp-pick">${team?badge(lg,team,22):'<span class="ou">O/U</span>'}<span class="pk">${esc(x.b.pick)}</span></span>
