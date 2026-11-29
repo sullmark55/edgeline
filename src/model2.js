@@ -142,7 +142,16 @@ const NBA_ROWS = [
 ];
 // tip times ET
 const NBA_GAMES = [
-  ["2026-11-29", "16:00", "BOS", "SAS", -5.5, 211.5, 167, -200, ""],
+  ["2026-11-29", "15:30", "MIA", "CLE", 1.5, 240.5, -111, -106, ""],
+  ["2026-11-29", "16:00", "LAL", "MEM", 4.5, 230.5, -203, 169, ""],
+  ["2026-11-29", "16:00", "BOS", "SAS", -4.5, 214.5, 164, -196, ""],
+  ["2026-11-29", "17:00", "PHX", "UTA", 4.5, 221.5, -203, 169, ""],
+  ["2026-11-29", "18:00", "ORL", "DET", -4.5, 205.5, 164, -197, ""],
+  ["2026-11-29", "18:00", "ATL", "NYK", -5.5, 217.5, 185, -223, ""],
+  ["2026-11-29", "18:00", "DEN", "TOR", 2.5, 223.5, -148, 125, ""],
+  ["2026-11-29", "18:00", "NOP", "POR", -10.5, 229.5, 351, -452, ""],
+  ["2026-11-29", "20:30", "LAC", "GSW", -3.5, 215.5, 130, -154, ""],
+  ["2026-11-29", "21:00", "MIN", "SAC", 8.5, 220.5, -359, 286, ""],
 ];
 const NBA_VENUES={NYK:"Madison Square Garden",MIN:"Target Center",CHI:"United Center",DEN:"Ball Arena",PHX:"Mortgage Matchup Center",ATL:"State Farm Arena",DAL:"American Airlines Center",CLE:"Rocket Arena",MIL:"Fiserv Forum",BOS:"TD Garden",CHA:"Spectrum Center",IND:"Gainbridge Fieldhouse",UTA:"Delta Center",GSW:"Chase Center",SAC:"Golden 1 Center",PHI:"Xfinity Mobile Arena",OKC:"Paycom Center",DET:"Little Caesars Arena",NYK:"Madison Square Garden",SAS:"Frost Bank Center",ORL:"Kia Center",WAS:"Capital One Arena",BKN:"Barclays Center",MIA:"Kaseya Center",TOR:"Scotiabank Arena",MEM:"FedExForum",NOP:"Smoothie King Center",HOU:"Toyota Center",LAL:"Crypto.com Arena",POR:"Moda Center",LAC:"Intuit Dome"};
 
@@ -150,10 +159,51 @@ const NBA_VENUES={NYK:"Madison Square Garden",MIN:"Target Center",CHI:"United Ce
 const CBB_ROWS = /*CBBROWS*/;
 // tip times ET. [date, time, away, home, homeSpread, total, mlAway, mlHome, tv, extra]; null moneyline = not posted
 const CBB_GAMES = [
-  ["2026-11-29", "13:00", "Loyola Chicago", "Massachusetts", 1.5, 145.5, -115, -105, ""],
-  ["2026-11-29", "13:00", "Memphis", "Dayton", 6.5, 154.5, -310, 250, ""],
-  ["2026-11-29", "14:00", "Utah State", "New Mexico", 3.5, 162.5, -155, 130, ""],
-  ["2026-11-29", "14:00", "Davidson", "Florida Atlantic", 2.5, 145.5, null, null, ""],
+  ["2026-11-29", "12:00", "Niagara", "Maine", -2.5, 136.5, 130, -155, "ESPN+", {"venue": "Kirby Sports Center, Easton, PA", "hfa": 0, "note": "Lafayette multi-team event — neutral site"}],
+  ["2026-11-29", "12:00", "Merrimack", "Colgate", 1.5, 128.5, -108, -112, "FLO", {"venue": "Mack Sports Complex, Hempstead, NY", "hfa": 0, "note": "Hofstra multi-team event — neutral site"}],
+  ["2026-11-29", "13:00", "Loyola Chicago", "Massachusetts", 1.5, 145.5, -122, 102, "ESPN+"],
+  ["2026-11-29", "13:00", "Radford", "UMass Lowell", -1.5, 139.5, null, null, "", {"venue": "Bender Arena, Washington, DC", "hfa": 0, "note": "American multi-team event — neutral site"}],
+  ["2026-11-29", "13:00", "Dartmouth", "App State", -9.5, 138.5, 380, -500, "ESPN+"],
+  ["2026-11-29", "13:00", "Memphis", "Dayton", 5.5, 152.5, -245, 200, "ESPN", {"venue": "Nationwide Arena, Columbus, OH", "hfa": 0, "note": "Columbus doubleheader — neutral site"}],
+  ["2026-11-29", "13:30", "Canisius", "Illinois Chicago", -22.5, 137.5, 2000, -6500, "ESPN+"],
+  ["2026-11-29", "14:00", "North Dakota", "Green Bay", -9.5, 148.5, 360, -470, "ESPN+"],
+  ["2026-11-29", "14:00", "Howard", "Charleston", -8.5, 156.5, 310, -395, "FLO"],
+  ["2026-11-29", "14:00", "IU Indy", "Tulsa", -14.5, 157.5, 800, -1350, "ESPN+"],
+  ["2026-11-29", "14:00", "Utah State", "New Mexico", 1.5, 163.5, -118, -102, "CW"],
+  ["2026-11-29", "14:00", "Central Connecticut", "Fairfield", -8.5, 133.5, 310, -395, "ESPN+"],
+  ["2026-11-29", "14:00", "Quinnipiac", "Yale", -9.5, 139.5, 400, -535, "ESPN+"],
+  ["2026-11-29", "14:00", "Davidson", "Florida Atlantic", 1.5, 145.5, -120, 100, "ESPN+"],
+  ["2026-11-29", "14:00", "New Hampshire", "Holy Cross", 3.5, 139.5, -175, 145, "ESPN+"],
+  ["2026-11-29", "14:00", "Rice", "Arkansas State", -6.5, 169.5, 230, -285, "ESPN+"],
+  ["2026-11-29", "14:00", "NJIT", "Sacred Heart", -6.5, 149.5, 245, -305, "ESPN+"],
+  ["2026-11-29", "14:00", "UL Monroe", "Tulane", -9.5, 150.5, 390, -520, "ESPN2"],
+  ["2026-11-29", "14:00", "West Georgia", "USC Upstate", -1.5, 149.5, null, -120, "ESPN+"],
+  ["2026-11-29", "14:30", "Milwaukee", "Oregon State", -17.5, 157.5, 1200, -2400, ""],
+  ["2026-11-29", "14:30", "Vermont", "Hofstra", -1.5, 129.5, 102, -122, ""],
+  ["2026-11-29", "14:30", "Le Moyne", "Lafayette", -7.5, 144.5, 240, -298, ""],
+  ["2026-11-29", "15:00", "Western Carolina", "Charlotte", -11.5, 146.5, 550, -800, ""],
+  ["2026-11-29", "15:00", "West Florida", "Florida State", -25.5, 152.5, 3500, -20000, ""],
+  ["2026-11-29", "15:00", "Maryland Eastern Shore", "Longwood", -14.5, 139.5, null, null, ""],
+  ["2026-11-29", "15:00", "Eastern Washington", "Wyoming", -13.5, 151.5, 675, -1050, ""],
+  ["2026-11-29", "15:00", "Tennessee State", "Oklahoma State", -23.5, 169.5, 2000, -6500, ""],
+  ["2026-11-29", "15:30", "South Florida", "Saint Louis", -5.5, 166.5, 180, -218, "ESPN", {"venue": "Nationwide Arena, Columbus, OH", "hfa": 0, "note": "Columbus doubleheader — neutral site"}],
+  ["2026-11-29", "16:00", "Tarleton State", "Texas Southern", 5.5, 150.5, -250, 205, ""],
+  ["2026-11-29", "16:00", "Grambling State", "Southern Miss", -7.5, 151.5, 295, -375, "ESPN+"],
+  ["2026-11-29", "16:00", "UTSA", "SIUE", 1.5, 142.5, -118, -102, "ESPN+"],
+  ["2026-11-29", "16:00", "North Dakota State", "Boise State", -11.5, 155.5, 470, -650, "CW"],
+  ["2026-11-29", "16:00", "Queens", "Houston", -36.5, 153.5, null, null, "ESPN+"],
+  ["2026-11-29", "16:00", "Iona", "Bryant", -1.5, 128.5, -102, -118, "ESPN+"],
+  ["2026-11-29", "16:00", "Morehead State", "East Tennessee State", -12.5, 139.5, 675, -1050, "ESPN+"],
+  ["2026-11-29", "16:00", "William & Mary", "James Madison", -6.5, 160.5, 230, -285, "ESPN+"],
+  ["2026-11-29", "16:00", "Portland", "Stanford", -16.5, 146.5, 1100, -2100, "ACC+"],
+  ["2026-11-29", "16:00", "Hampton", "American", -7.5, 133.5, 310, -395, "ESPN+"],
+  ["2026-11-29", "17:00", "Nicholls", "Texas State", -18.5, 141.5, null, null, ""],
+  ["2026-11-29", "17:00", "Florida Gulf Coast", "LSU New Orleans", 2.5, 146.5, -155, 130, "ESPN+"],
+  ["2026-11-29", "17:30", "Lipscomb", "Ohio State", -25.5, 161.5, 2500, -9000, "BTN"],
+  ["2026-11-29", "18:00", "South Dakota State", "Fresno State", -1.5, 149.5, 110, -130, ""],
+  ["2026-11-29", "18:30", "Drake", "North Texas", -1.5, 140.5, -102, -118, "", {"venue": "ExtraMile Arena, Boise", "hfa": 0, "note": "Boise State multi-team event — neutral site"}],
+  ["2026-11-29", "19:30", "Norfolk State", "Washington", -21.5, 144.5, 2500, -9000, "BTN"],
+  ["2026-11-29", "20:00", "Incarnate Word", "Grand Canyon", -31.5, 154.5, null, null, ""],
 ];
 
 // NHL (beta): team stats per game (Kalshi team stats page) and goalie stats (hockey-reference).
@@ -314,8 +364,8 @@ const NHL_GOALIES = [
 // puck drop ET. [date, time, away, home, homePuckLine(-1.5/+1.5), total, mlAway, mlHome, tv, extra]
 // extra: plAway/plHome puck line prices, over/under prices, gA/gH starting goalies, gsA/gsH status (Confirmed/Likely/Unconfirmed)
 const NHL_GAMES = [
-  ["2026-11-29", "14:00", "MIN", "CHI", 1.5, 5.5, -250, 205, "", {"plAway": -108, "plHome": -112, "over": -135, "under": 114, "gA": "Jesper Wallstedt", "gH": "Spencer Knight", "gsA": "Unconfirmed", "gsH": "Unconfirmed"}],
-  ["2026-11-29", "17:00", "VAN", "BOS", -1.5, 6.5, 230, -285, "", {"plAway": -110, "plHome": -110, "over": -108, "under": -112, "gA": "Kevin Lankinen", "gH": "Michael DiPietro", "gsA": "Unconfirmed", "gsH": "Confirmed"}],
+  ["2026-11-29", "14:00", "MIN", "CHI", 1.5, 5.5, -250, 205, "", {"plAway": -108, "plHome": -112, "over": -135, "under": 114, "gA": "Filip Gustavsson", "gH": "Spencer Knight", "gsA": "Unconfirmed", "gsH": "Unconfirmed"}],
+  ["2026-11-29", "17:00", "VAN", "BOS", -1.5, 6.5, 230, -285, "", {"plAway": -110, "plHome": -110, "over": -108, "under": -112, "gA": "Leevi Merilainen", "gH": "Michael DiPietro", "gsA": "Unconfirmed", "gsH": "Confirmed"}],
 ];
 const NHL_VENUES={ANA:"Honda Center",BOS:"TD Garden",BUF:"KeyBank Center",CGY:"Scotiabank Saddledome",CAR:"Lenovo Center",CHI:"United Center",COL:"Ball Arena",CBJ:"Nationwide Arena",DAL:"American Airlines Center",DET:"Little Caesars Arena",EDM:"Rogers Place",FLA:"Amerant Bank Arena",LA:"Crypto.com Arena",MIN:"Grand Casino Arena",MTL:"Bell Centre",NSH:"Bridgestone Arena",NJ:"Prudential Center",NYI:"UBS Arena",NYR:"Madison Square Garden",OTT:"Canadian Tire Centre",PHI:"Xfinity Mobile Arena",PIT:"PPG Paints Arena",SJ:"SAP Center",SEA:"Climate Pledge Arena",STL:"Enterprise Center",TB:"Benchmark International Arena",TOR:"Scotiabank Arena",UTA:"Delta Center",VAN:"Rogers Arena",VGK:"T-Mobile Arena",WSH:"Capital One Arena",WPG:"Canada Life Centre"};
 
@@ -331,15 +381,15 @@ const LEAGUES = {
     cfg:{basePts:28.0, plays:68, regress:0.40, sdMargin:15.5, sdTotal:15.0, srScale:2.5, passScale:0.65, wModel:0.30, hfa:2.5, keys:[3,7], calibrateTotals:true},
     footer:"Lines: DraftKings via ESPN, Nov 28 at 8:35 AM CT. Team stats (EPA per play, success rate, pass EPA) through Nov 23. UCLA is starting a backup QB; the model takes 5 points off UCLA. Finished games drop off once they end.",
   },
-  nba: { key:"nba", label:"NBA", weekLabel:"Sun Nov 29", dataDate:"2026-11-23", linesAt:"2026-11-29T13:46Z",
+  nba: { key:"nba", label:"NBA", weekLabel:"Sun Nov 29", dataDate:"2026-11-23", linesAt:"2026-11-29T16:42Z",
     cfg:{basePts:115, plays:100, regress:0.85, sdMargin:12.5, sdTotal:18.0, wModel:0.40, hfa:2.0, keys:[], anchorTotals:false, wTotal:0.25},
     footer:"Lines from DraftKings via ESPN, Nov 29. Finished games drop off once they end.",
   },
-  nhl: { key:"nhl", label:"NHL", beta:true, weekLabel:"Sun Nov 29", dataDate:"2026-11-29", xgDate:"2026-11-23", linesAt:"2026-11-29T13:46Z",
+  nhl: { key:"nhl", label:"NHL", beta:true, weekLabel:"Sun Nov 29", dataDate:"2026-11-29", xgDate:"2026-11-23", linesAt:"2026-11-29T16:42Z",
     cfg:{regressGP:8, wShots:0.5, hfa:0.20, wModel:0.65, goaliePrior:600, maxGoals:12, tieBoost:1.35, wXG:0.75, otGoals:0.08},
     footer:"Beta. Lines from DraftKings via ESPN, Nov 29. Starting goalies from Daily Faceoff. Finished games drop off once they end.",
   },
-  cbb: { key:"cbb", label:"CBB", weekLabel:"Sun Nov 29", dataDate:"2026-11-28", linesAt:"2026-11-29T13:46Z",
+  cbb: { key:"cbb", label:"CBB", weekLabel:"Sun Nov 29", dataDate:"2026-11-28", linesAt:"2026-11-29T16:42Z",
     cfg:{basePts:70, plays:68, regress:1.0, sdMargin:10.5, sdGrow:0.12, sdTotal:12.0, wModel:0.35, bigStart:20, bigK:0.027, wTotal:0.33, hfa:3.2, keys:[]},
     footer:"Lines from DraftKings via ESPN, Nov 29. Games without a posted line are left off. Finished games drop off once they end.",
   },
