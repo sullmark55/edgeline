@@ -268,11 +268,11 @@ const NHL_GOALIES = [
 // extra: plAway/plHome puck line prices, over/under prices, gA/gH starting goalies, gsA/gsH status (Confirmed/Likely/Unconfirmed)
 const NHL_GAMES = [
   ["2026-11-30", "13:00", "OTT", "NSH", 1.5, 5.5, -142, 120, "", {"plAway": 185, "plHome": -225, "over": -130, "under": 110, "gA": "Linus Ullmark", "gH": "Juuse Saros", "gsA": "Unconfirmed", "gsH": "Unconfirmed"}],
-  ["2026-11-30", "19:00", "CAR", "NYR", 1.5, 6.5, -205, 170, "", {"plAway": 124, "plHome": -148, "over": 114, "under": -135, "gA": "Brandon Bussi", "gH": "Joonas Korpisalo", "gsA": "Likely", "gsH": "Likely"}],
+  ["2026-11-30", "19:00", "CAR", "NYR", 1.5, 6.5, -205, 170, "", {"plAway": 124, "plHome": -148, "over": 110, "under": -130, "gA": "Brandon Bussi", "gH": "Joonas Korpisalo", "gsA": "Likely", "gsH": "Confirmed"}],
   ["2026-11-30", "19:00", "CBJ", "PIT", -1.5, 6.5, -105, -115, "", {"plAway": -258, "plHome": 210, "over": 105, "under": -125, "gA": "Cam Talbot", "gH": "Sergei Murashov", "gsA": "Confirmed", "gsH": "Confirmed"}],
-  ["2026-11-30", "19:30", "PHI", "TOR", -1.5, 6.5, 114, -135, "", {"plAway": -225, "plHome": 185, "over": 110, "under": -130, "gA": "Daniel Vladar", "gH": "Anthony Stolarz", "gsA": "Likely", "gsH": "Likely"}],
-  ["2026-11-30", "19:30", "CHI", "WPG", -1.5, 6.5, 230, -285, "", {"plAway": -105, "plHome": -115, "over": 110, "under": -130, "gA": "Drew Commesso", "gH": "Stuart Skinner", "gsA": "Unconfirmed", "gsH": "Likely"}],
-  ["2026-11-30", "21:30", "MTL", "UTA", -1.5, 6.5, -110, -110, "", {"plAway": -270, "plHome": 220, "over": -112, "under": -108, "gA": "Jacob Fowler", "gH": "Karel Vejmelka", "gsA": "Confirmed", "gsH": "Unconfirmed"}],
+  ["2026-11-30", "19:30", "PHI", "TOR", -1.5, 6.5, 114, -135, "", {"plAway": -225, "plHome": 185, "over": 110, "under": -130, "gA": "Daniel Vladar", "gH": "Anthony Stolarz", "gsA": "Confirmed", "gsH": "Likely"}],
+  ["2026-11-30", "19:30", "CHI", "WPG", -1.5, 6.5, 230, -285, "", {"plAway": -102, "plHome": -118, "over": 110, "under": -130, "gA": "Drew Commesso", "gH": "Stuart Skinner", "gsA": "Likely", "gsH": "Likely"}],
+  ["2026-11-30", "21:30", "MTL", "UTA", 1.5, 6.5, -120, 100, "", {"plAway": 210, "plHome": -258, "over": -112, "under": -108, "gA": "Jacob Fowler", "gH": "Karel Vejmelka", "gsA": "Confirmed", "gsH": "Likely"}],
 ];
 const NHL_VENUES={ANA:"Honda Center",BOS:"TD Garden",BUF:"KeyBank Center",CGY:"Scotiabank Saddledome",CAR:"Lenovo Center",CHI:"United Center",COL:"Ball Arena",CBJ:"Nationwide Arena",DAL:"American Airlines Center",DET:"Little Caesars Arena",EDM:"Rogers Place",FLA:"Amerant Bank Arena",LA:"Crypto.com Arena",MIN:"Grand Casino Arena",MTL:"Bell Centre",NSH:"Bridgestone Arena",NJ:"Prudential Center",NYI:"UBS Arena",NYR:"Madison Square Garden",OTT:"Canadian Tire Centre",PHI:"Xfinity Mobile Arena",PIT:"PPG Paints Arena",SJ:"SAP Center",SEA:"Climate Pledge Arena",STL:"Enterprise Center",TB:"Benchmark International Arena",TOR:"Scotiabank Arena",UTA:"Delta Center",VAN:"Rogers Arena",VGK:"T-Mobile Arena",WSH:"Capital One Arena",WPG:"Canada Life Centre"};
 
@@ -292,9 +292,9 @@ const LEAGUES = {
     cfg:{basePts:115, plays:100, regress:0.85, sdMargin:12.5, sdTotal:18.0, wModel:0.40, hfa:2.0, keys:[], anchorTotals:false, wTotal:0.25},
     footer:"Lines from DraftKings via ESPN, Nov 30. Finished games drop off once they end.",
   },
-  nhl: { key:"nhl", label:"NHL", beta:true, weekLabel:"Mon Nov 30", dataDate:"2026-11-30", xgDate:"2026-11-23", linesAt:"2026-11-30T16:38Z",
+  nhl: { key:"nhl", label:"NHL", beta:true, weekLabel:"Mon Nov 30", dataDate:"2026-11-30", xgDate:"2026-11-23", linesAt:"2026-11-30T22:54Z",
     cfg:{regressGP:8, wShots:0.5, hfa:0.20, wModel:0.65, goaliePrior:600, maxGoals:12, tieBoost:1.35, wXG:0.75, otGoals:0.08},
-    footer:"Beta. Lines from DraftKings via ESPN, Nov 30. Starting goalies from Daily Faceoff. Finished games drop off once they end.",
+    footer:"Beta. Lines from DraftKings via ESPN, Nov 30 4:54 PM CT. Starting goalies from Daily Faceoff. Finished games drop off once they end.",
   },
   cbb: { key:"cbb", label:"CBB", weekLabel:"Mon Nov 30", dataDate:"2026-11-28", linesAt:"2026-11-30T16:38Z",
     cfg:{basePts:70, plays:68, regress:1.0, sdMargin:10.5, sdGrow:0.12, sdTotal:12.0, wModel:0.35, bigStart:20, bigK:0.027, wTotal:0.33, hfa:3.2, keys:[]},
