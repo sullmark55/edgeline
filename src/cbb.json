@@ -1,1 +1,14 @@
-{"label": "Mon Nov 30", "footer": "Lines from game previews (FOX Sports/Predictem; DraftKings total via SBR), Nov 30. Games without a posted line are left off. Finished games drop off once they end.", "games": [["2026-11-30", "18:30", "Rider", "UConn", -44.5, 138.5, null, null, "FS1"]], "finals": {}}
+{"label":"Mon Nov 30",
+"footer":"Lines from DraftKings via ESPN, Nov 30. Games without a posted line are left off. Finished games drop off once they end.",
+"games":[
+["2026-11-30","18:30","Rider","UConn",-44.5,138.5,null,null,"FS1"],
+["2026-11-30","19:00","Florida A&M","Kennesaw State",-25.5,155.5,null,null,""],
+["2026-11-30","19:00","Binghamton","Fairleigh Dickinson",-3.5,136.5,130,-155,""],
+["2026-11-30","19:30","Southeast Missouri","Wichita State",-20.5,150.5,1700,-4500,""],
+["2026-11-30","20:00","Lindenwood","Missouri State",-7.5,140.5,280,-355,""],
+["2026-11-30","20:00","Washington State","Murray State",-10.5,156.5,410,-550,""],
+["2026-11-30","20:00","Montana State","South Dakota",5.5,147.5,-205,170,""],
+["2026-11-30","20:00","Western Illinois","Houston Christian",-13.5,135.5,null,null,""],
+["2026-11-30","20:00","Chicago State","Evansville",-8.5,132.5,310,-395,""],
+["2026-11-30","21:00","Montana","Arizona State",-22.5,141.5,2000,-6500,""]],
+"finals":{}}

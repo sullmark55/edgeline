@@ -142,8 +142,13 @@ const NBA_ROWS = [
 ];
 // tip times ET
 const NBA_GAMES = [
-  ["2026-11-30", "20:00", "BOS", "DAL", 3.5, 214.5, -148, 126, ""],
-  ["2026-11-30", "20:00", "SAS", "MIL", 13.5, 223.5, -719, 520, ""],
+  ["2026-11-30", "19:00", "WAS", "CHA", -3.5, 213.5, 131, -155, ""],
+  ["2026-11-30", "19:00", "DEN", "DET", -1.5, 218.5, 105, -125, ""],
+  ["2026-11-30", "19:30", "OKC", "BKN", 8.5, 225.5, -336, 270, ""],
+  ["2026-11-30", "19:30", "LAL", "HOU", -7.5, 221.5, 201, -244, ""],
+  ["2026-11-30", "20:00", "BOS", "DAL", 2.5, 217.5, -142, 120, ""],
+  ["2026-11-30", "20:00", "SAS", "MIL", 13.5, 228.5, -700, 505, ""],
+  ["2026-11-30", "22:00", "NOP", "SAC", 2.5, 227.5, -142, 120, ""],
 ];
 const NBA_VENUES={NYK:"Madison Square Garden",MIN:"Target Center",CHI:"United Center",DEN:"Ball Arena",PHX:"Mortgage Matchup Center",ATL:"State Farm Arena",DAL:"American Airlines Center",CLE:"Rocket Arena",MIL:"Fiserv Forum",BOS:"TD Garden",CHA:"Spectrum Center",IND:"Gainbridge Fieldhouse",UTA:"Delta Center",GSW:"Chase Center",SAC:"Golden 1 Center",PHI:"Xfinity Mobile Arena",OKC:"Paycom Center",DET:"Little Caesars Arena",NYK:"Madison Square Garden",SAS:"Frost Bank Center",ORL:"Kia Center",WAS:"Capital One Arena",BKN:"Barclays Center",MIA:"Kaseya Center",TOR:"Scotiabank Arena",MEM:"FedExForum",NOP:"Smoothie King Center",HOU:"Toyota Center",LAL:"Crypto.com Arena",POR:"Moda Center",LAC:"Intuit Dome"};
 
@@ -152,6 +157,15 @@ const CBB_ROWS = /*CBBROWS*/;
 // tip times ET. [date, time, away, home, homeSpread, total, mlAway, mlHome, tv, extra]; null moneyline = not posted
 const CBB_GAMES = [
   ["2026-11-30", "18:30", "Rider", "UConn", -44.5, 138.5, null, null, "FS1"],
+  ["2026-11-30", "19:00", "Florida A&M", "Kennesaw State", -25.5, 155.5, null, null, ""],
+  ["2026-11-30", "19:00", "Binghamton", "Fairleigh Dickinson", -3.5, 136.5, 130, -155, ""],
+  ["2026-11-30", "19:30", "Southeast Missouri", "Wichita State", -20.5, 150.5, 1700, -4500, ""],
+  ["2026-11-30", "20:00", "Lindenwood", "Missouri State", -7.5, 140.5, 280, -355, ""],
+  ["2026-11-30", "20:00", "Washington State", "Murray State", -10.5, 156.5, 410, -550, ""],
+  ["2026-11-30", "20:00", "Montana State", "South Dakota", 5.5, 147.5, -205, 170, ""],
+  ["2026-11-30", "20:00", "Western Illinois", "Houston Christian", -13.5, 135.5, null, null, ""],
+  ["2026-11-30", "20:00", "Chicago State", "Evansville", -8.5, 132.5, 310, -395, ""],
+  ["2026-11-30", "21:00", "Montana", "Arizona State", -22.5, 141.5, 2000, -6500, ""],
 ];
 
 // NHL (beta): team stats per game (Kalshi team stats page) and goalie stats (hockey-reference).
@@ -313,11 +327,11 @@ const NHL_GOALIES = [
 // puck drop ET. [date, time, away, home, homePuckLine(-1.5/+1.5), total, mlAway, mlHome, tv, extra]
 // extra: plAway/plHome puck line prices, over/under prices, gA/gH starting goalies, gsA/gsH status (Confirmed/Likely/Unconfirmed)
 const NHL_GAMES = [
-  ["2026-11-30", "13:00", "OTT", "NSH", 1.5, 5.5, -135, 114, "", {"plAway": 190, "plHome": -230, "over": -130, "under": 110, "gA": "Linus Ullmark", "gH": "Juuse Saros", "gsA": "Unconfirmed", "gsH": "Unconfirmed"}],
-  ["2026-11-30", "19:00", "CAR", "NYR", 1.5, 6.5, -205, 170, "", {"plAway": 130, "plHome": -155, "over": 114, "under": -135, "gA": "Pyotr Kochetkov", "gH": "Joonas Korpisalo", "gsA": "Unconfirmed", "gsH": "Unconfirmed"}],
-  ["2026-11-30", "19:00", "CBJ", "PIT", -1.5, 6.5, -102, -118, "", {"plAway": -245, "plHome": 200, "over": -108, "under": -112, "gA": "Cam Talbot", "gH": "Sergei Murashov", "gsA": "Unconfirmed", "gsH": "Unconfirmed"}],
-  ["2026-11-30", "19:30", "PHI", "TOR", -1.5, 6.5, 114, -135, "", {"plAway": -225, "plHome": 185, "over": 110, "under": -130, "gA": "Joseph Woll", "gH": "Anthony Stolarz", "gsA": "Unconfirmed", "gsH": "Unconfirmed"}],
-  ["2026-11-30", "19:30", "CHI", "WPG", -1.5, 6.5, 230, -285, "", {"plAway": -115, "plHome": -105, "over": 110, "under": -130, "gA": "Drew Commesso", "gH": "Stuart Skinner", "gsA": "Unconfirmed", "gsH": "Unconfirmed"}],
+  ["2026-11-30", "13:00", "OTT", "NSH", 1.5, 5.5, -142, 120, "", {"plAway": 185, "plHome": -225, "over": -130, "under": 110, "gA": "Linus Ullmark", "gH": "Juuse Saros", "gsA": "Unconfirmed", "gsH": "Unconfirmed"}],
+  ["2026-11-30", "19:00", "CAR", "NYR", 1.5, 6.5, -205, 170, "", {"plAway": 124, "plHome": -148, "over": 114, "under": -135, "gA": "Brandon Bussi", "gH": "Joonas Korpisalo", "gsA": "Likely", "gsH": "Likely"}],
+  ["2026-11-30", "19:00", "CBJ", "PIT", -1.5, 6.5, -105, -115, "", {"plAway": -258, "plHome": 210, "over": 105, "under": -125, "gA": "Cam Talbot", "gH": "Sergei Murashov", "gsA": "Confirmed", "gsH": "Confirmed"}],
+  ["2026-11-30", "19:30", "PHI", "TOR", -1.5, 6.5, 114, -135, "", {"plAway": -225, "plHome": 185, "over": 110, "under": -130, "gA": "Daniel Vladar", "gH": "Anthony Stolarz", "gsA": "Likely", "gsH": "Likely"}],
+  ["2026-11-30", "19:30", "CHI", "WPG", -1.5, 6.5, 230, -285, "", {"plAway": -105, "plHome": -115, "over": 110, "under": -130, "gA": "Drew Commesso", "gH": "Stuart Skinner", "gsA": "Unconfirmed", "gsH": "Likely"}],
   ["2026-11-30", "21:30", "MTL", "UTA", -1.5, 6.5, -110, -110, "", {"plAway": -270, "plHome": 220, "over": -112, "under": -108, "gA": "Jacob Fowler", "gH": "Karel Vejmelka", "gsA": "Confirmed", "gsH": "Unconfirmed"}],
 ];
 const NHL_VENUES={ANA:"Honda Center",BOS:"TD Garden",BUF:"KeyBank Center",CGY:"Scotiabank Saddledome",CAR:"Lenovo Center",CHI:"United Center",COL:"Ball Arena",CBJ:"Nationwide Arena",DAL:"American Airlines Center",DET:"Little Caesars Arena",EDM:"Rogers Place",FLA:"Amerant Bank Arena",LA:"Crypto.com Arena",MIN:"Grand Casino Arena",MTL:"Bell Centre",NSH:"Bridgestone Arena",NJ:"Prudential Center",NYI:"UBS Arena",NYR:"Madison Square Garden",OTT:"Canadian Tire Centre",PHI:"Xfinity Mobile Arena",PIT:"PPG Paints Arena",SJ:"SAP Center",SEA:"Climate Pledge Arena",STL:"Enterprise Center",TB:"Benchmark International Arena",TOR:"Scotiabank Arena",UTA:"Delta Center",VAN:"Rogers Arena",VGK:"T-Mobile Arena",WSH:"Capital One Arena",WPG:"Canada Life Centre"};
@@ -334,17 +348,17 @@ const LEAGUES = {
     cfg:{basePts:28.0, plays:68, regress:0.40, sdMargin:15.5, sdTotal:15.0, srScale:2.5, passScale:0.65, wModel:0.30, hfa:2.5, keys:[3,7], calibrateTotals:true},
     footer:"Lines: DraftKings via ESPN, Nov 28 at 8:35 AM CT. Team stats (EPA per play, success rate, pass EPA) through Nov 23. UCLA is starting a backup QB; the model takes 5 points off UCLA. Finished games drop off once they end.",
   },
-  nba: { key:"nba", label:"NBA", weekLabel:"Mon Nov 30", dataDate:"2026-11-23", linesAt:"2026-11-30T13:48Z",
+  nba: { key:"nba", label:"NBA", weekLabel:"Mon Nov 30", dataDate:"2026-11-23", linesAt:"2026-11-30T16:38Z",
     cfg:{basePts:115, plays:100, regress:0.85, sdMargin:12.5, sdTotal:18.0, wModel:0.40, hfa:2.0, keys:[], anchorTotals:false, wTotal:0.25},
-    footer:"Lines from FanDuel Research, Nov 30. Finished games drop off once they end.",
+    footer:"Lines from DraftKings via ESPN, Nov 30. Finished games drop off once they end.",
   },
-  nhl: { key:"nhl", label:"NHL", beta:true, weekLabel:"Mon Nov 30", dataDate:"2026-11-30", xgDate:"2026-11-23", linesAt:"2026-11-30T13:48Z",
+  nhl: { key:"nhl", label:"NHL", beta:true, weekLabel:"Mon Nov 30", dataDate:"2026-11-30", xgDate:"2026-11-23", linesAt:"2026-11-30T16:38Z",
     cfg:{regressGP:8, wShots:0.5, hfa:0.20, wModel:0.65, goaliePrior:600, maxGoals:12, tieBoost:1.35, wXG:0.75, otGoals:0.08},
     footer:"Beta. Lines from DraftKings via ESPN, Nov 30. Starting goalies from Daily Faceoff. Finished games drop off once they end.",
   },
-  cbb: { key:"cbb", label:"CBB", weekLabel:"Mon Nov 30", dataDate:"2026-11-28", linesAt:"2026-11-30T13:48Z",
+  cbb: { key:"cbb", label:"CBB", weekLabel:"Mon Nov 30", dataDate:"2026-11-28", linesAt:"2026-11-30T16:38Z",
     cfg:{basePts:70, plays:68, regress:1.0, sdMargin:10.5, sdGrow:0.12, sdTotal:12.0, wModel:0.35, bigStart:20, bigK:0.027, wTotal:0.33, hfa:3.2, keys:[]},
-    footer:"Lines from game previews (FOX Sports/Predictem; DraftKings total via SBR), Nov 30. Games without a posted line are left off. Finished games drop off once they end.",
+    footer:"Lines from DraftKings via ESPN, Nov 30. Games without a posted line are left off. Finished games drop off once they end.",
   },
 };
 
