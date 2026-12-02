@@ -315,7 +315,7 @@ const NHL_GOALIES = [
 // puck drop ET. [date, time, away, home, homePuckLine(-1.5/+1.5), total, mlAway, mlHome, tv, extra]
 // extra: plAway/plHome puck line prices, over/under prices, gA/gH starting goalies, gsA/gsH status (Confirmed/Likely/Unconfirmed)
 const NHL_GAMES = [
-  ["2026-12-02", "19:30", "TB", "MTL", -1.5, 5.5, 110, -130, "", {"plAway": -238, "plHome": 195, "over": -130, "under": 110, "gA": "Andrei Vasilevskiy", "gH": "Jacob Fowler", "gsA": "Unconfirmed", "gsH": "Unconfirmed"}],
+  ["2026-12-02", "19:30", "TB", "MTL", -1.5, 5.5, 110, -130, "", {"plAway": -238, "plHome": 195, "over": -130, "under": 110, "gA": "Andrei Vasilevskiy", "gH": "Jacob Fowler", "gsA": "Unconfirmed", "gsH": "Confirmed"}],
   ["2026-12-02", "20:00", "PIT", "STL", -1.5, 6.5, 120, -142, "", {"plAway": -218, "plHome": 180, "over": -108, "under": -112, "gA": "Arturs Silovs", "gH": "Joel Hofer", "gsA": "Unconfirmed", "gsH": "Unconfirmed"}],
   ["2026-12-02", "21:30", "WPG", "UTA", -1.5, 6.5, 114, -135, "", {"plAway": -225, "plHome": 185, "over": 110, "under": -130, "gA": "Nico Daws", "gH": "Karel Vejmelka", "gsA": "Unconfirmed", "gsH": "Unconfirmed"}],
 ];
@@ -337,7 +337,7 @@ const LEAGUES = {
     cfg:{basePts:115, plays:100, regress:0.85, sdMargin:12.5, sdTotal:18.0, wModel:0.40, hfa:2.0, keys:[], anchorTotals:false, wTotal:0.25},
     footer:"Lines from DraftKings via ESPN, Dec 2. Finished games drop off once they end.",
   },
-  nhl: { key:"nhl", label:"NHL", beta:true, weekLabel:"Wed Dec 2", dataDate:"2026-12-02", xgDate:"2026-11-23", linesAt:"2026-12-02T13:48Z",
+  nhl: { key:"nhl", label:"NHL", beta:true, weekLabel:"Wed Dec 2", dataDate:"2026-12-02", xgDate:"2026-11-23", linesAt:"2026-12-02T16:39Z",
     cfg:{regressGP:8, wShots:0.5, hfa:0.20, wModel:0.65, goaliePrior:600, maxGoals:12, tieBoost:1.35, wXG:0.75, otGoals:0.08},
     footer:"Beta. Lines from DraftKings via ESPN, Dec 2. Starting goalies from Daily Faceoff. Finished games drop off once they end.",
   },
