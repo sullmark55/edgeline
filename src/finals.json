@@ -1,1 +1,3 @@
-{"nfl": {"CHI|DET": [39, 35]}}
+{"nba": {"MEM|PHI": [97, 103]},
+ "nhl": {"VAN|WSH": [0, 3]},
+ "cbb": {"Columbia|St. John's": [57, 92], "Mercer|Georgia State": [87, 86], "The Citadel|Charleston Southern": [75, 83], "Wagner|Marquette": [47, 73]}}
