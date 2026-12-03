@@ -23,15 +23,16 @@ const NFL_GAMES = [
 const NFL_VENUES={"BAL": "M&T Bank Stadium", "NO": "Caesars Superdome", "IND": "Lucas Oil Stadium", "CAR": "Bank of America Stadium", "MIA": "Hard Rock Stadium", "WAS": "Northwest Stadium", "PHI": "Lincoln Financial Field", "KC": "GEHA Field at Arrowhead Stadium", "LAC": "SoFi Stadium", "SF": "Levi's Stadium", "NE": "Gillette Stadium", "SEA": "Lumen Field", "CHI": "Soldier Field", "MIN": "U.S. Bank Stadium"};
 
 const CFB_GAMES = [
-  ["2026-12-04", "18:00", "Jacksonville State", "Liberty", -13.5, 52.5, 440, -600, "", {"note": "Conference USA Championship"}],
-  ["2026-12-04", "19:00", "Louisiana Tech", "Georgia Southern", -3.5, 50.5, 130, -155, "", {"note": "Sun Belt Championship"}],
-  ["2026-12-04", "20:00", "Texas Tech", "Utah", -2.5, 60.5, 120, -142, "", {"venue": "AT&T Stadium, Arlington", "hfa": 0, "note": "Big 12 Championship — neutral site"}],
-  ["2026-12-04", "20:00", "San Diego State", "Boise State", -16.5, 57.5, 525, -750, "", {"note": "Pac-12 Championship"}],
-  ["2026-12-05", "12:00", "Wake Forest", "Miami", -3, 58.5, 124, -148, "", {"venue": "Bank of America Stadium, Charlotte", "hfa": 0, "note": "ACC Championship — neutral site"}],
-  ["2026-12-05", "12:00", "Toledo", "Buffalo", 7, 49.5, -265, 215, "", {"venue": "Ford Field, Detroit", "hfa": 0, "note": "MAC Championship — neutral site"}],
-  ["2026-12-05", "16:00", "Texas", "Georgia", -9.5, 44.5, 245, -305, "", {"venue": "Mercedes-Benz Stadium, Atlanta", "hfa": 0, "note": "SEC Championship — neutral site"}],
-  ["2026-12-05", "20:00", "North Texas", "UTSA", -7.5, 53.5, 230, -285, "", {"note": "American Championship"}],
-  ["2026-12-05", "20:00", "Indiana", "UCLA", 13.5, 39.5, -520, 390, "", {"venue": "Lucas Oil Stadium, Indianapolis", "hfa": 0, "adjHome": -5, "note": "Big Ten Championship — neutral site. UCLA starting a backup QB: model takes 5 points off UCLA"}],
+  ["2026-12-04", "18:00", "Jacksonville State", "Liberty", -13.5, 50.5, 410, -550, "", {"note": "Conference USA Championship"}],
+  ["2026-12-04", "19:00", "Louisiana Tech", "Georgia Southern", -3, 51.5, 136, -162, "", {"note": "Sun Belt Championship"}],
+  ["2026-12-04", "20:00", "Texas Tech", "Utah", -2.5, 61.5, 114, -135, "", {"venue": "AT&T Stadium, Arlington", "hfa": 0, "note": "Big 12 Championship — neutral site"}],
+  ["2026-12-04", "20:00", "San Diego State", "Boise State", -17.5, 57.5, 550, -800, "", {"note": "Pac-12 Championship"}],
+  ["2026-12-04", "21:00", "North Dakota State", "New Mexico", -7, 39.5, 230, -285, "", {"note": "Mountain West Championship"}],
+  ["2026-12-05", "12:00", "Wake Forest", "Miami", -3, 56.5, 136, -162, "", {"venue": "Bank of America Stadium, Charlotte", "hfa": 0, "note": "ACC Championship — neutral site"}],
+  ["2026-12-05", "12:00", "Toledo", "Buffalo", 7.5, 49.5, -290, 235, "", {"venue": "Ford Field, Detroit", "hfa": 0, "note": "MAC Championship — neutral site"}],
+  ["2026-12-05", "16:00", "Texas", "Georgia", -8.5, 43.5, 275, -345, "", {"venue": "Mercedes-Benz Stadium, Atlanta", "hfa": 0, "note": "SEC Championship — neutral site"}],
+  ["2026-12-05", "20:00", "North Texas", "UTSA", -6.5, 54.5, 215, -265, "", {"note": "American Championship"}],
+  ["2026-12-05", "20:00", "UCLA", "Indiana", -14, 38.5, 470, -650, "", {"venue": "Lucas Oil Stadium, Indianapolis", "hfa": 0, "adjAway": -5, "note": "Big Ten Championship — neutral site. UCLA starting a backup QB: model takes 5 points off UCLA"}],
 ];
 
 // NBA injury adjustments, applied to the team's ratings until the return date (pts per 100 possessions).
@@ -298,9 +299,9 @@ const LEAGUES = {
     cfg:{basePts:22.0, plays:62, regress:0.55, sdMargin:13.5, sdTotal:13.0, srScale:2.4, passScale:0.65, wModel:0.40, hfa:1.5, keys:[3,7]},
     footer:"Lines: DraftKings via ESPN, Dec 3. Byes: BAL, IND, NYJ, LV. Chiefs–Rams is Thursday night. Miami is starting a backup QB; the Miami moneyline only counts at +700 or better. Team ratings do not account for injuries (Pittsburgh's numbers still include games with Aaron Rodgers).",
   },
-  cfb: { key:"cfb", label:"CFB", weekLabel:"Championship Week", dataDate:"2026-11-29", linesAt:"2026-11-30T21:50Z",
+  cfb: { key:"cfb", label:"CFB", weekLabel:"Championship Week", dataDate:"2026-11-29", linesAt:"2026-12-03T16:57Z",
     cfg:{basePts:28.0, plays:68, regress:0.40, sdMargin:15.5, sdTotal:15.0, srScale:2.5, passScale:0.65, wModel:0.30, hfa:2.5, keys:[3,7], calibrateTotals:true},
-    footer:"Lines: DraftKings via ESPN, Nov 30 at 3:50 PM CT. Team stats (EPA per play, success rate, pass EPA) through Nov 28. Conference title games at neutral sites get no home edge. UCLA is starting a backup QB; the model takes 5 points off UCLA. Mountain West title game (North Dakota State @ New Mexico) has no posted line yet. Finished games drop off once they end.",
+    footer:"Lines: DraftKings via ESPN, Dec 3 at 11 AM CT. Team stats (EPA per play, success rate, pass EPA) through Nov 28. Conference title games at neutral sites get no home edge. UCLA is starting a backup QB; the model takes 5 points off UCLA. Finished games drop off once they end.",
   },
   nba: { key:"nba", label:"NBA", weekLabel:"Thu Dec 3", dataDate:"2026-11-29", linesAt:"2026-12-03T16:49Z",
     cfg:{basePts:115, plays:100, regress:0.85, sdMargin:12.5, sdTotal:18.0, wModel:0.40, hfa:2.0, keys:[], anchorTotals:false, wTotal:0.25},
