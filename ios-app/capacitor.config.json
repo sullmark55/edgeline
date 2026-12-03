@@ -1,0 +1,16 @@
+{
+  "appId": "pro.edgeline.app",
+  "appName": "Edgeline",
+  "webDir": "www",
+  "backgroundColor": "#000000",
+  "server": {
+    "url": "https://edgeline.pro",
+    "errorPath": "offline.html",
+    "allowNavigation": ["edgeline.pro", "fonts.googleapis.com", "fonts.gstatic.com"]
+  },
+  "ios": {
+    "contentInset": "always",
+    "backgroundColor": "#000000",
+    "limitsNavigationsToAppBoundDomains": false
+  }
+}
