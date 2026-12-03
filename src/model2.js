@@ -13,7 +13,7 @@ const NFL_GAMES = [
   ["2026-12-06", "13:00", "JAX", "CHI", -3, 45.5, 134, -159, ""],
   ["2026-12-06", "13:00", "LAC", "TB", -6.5, 40.5, 265, -328, ""],
   ["2026-12-06", "13:00", "WAS", "TEN", 4.5, 44.5, -217, 181, ""],
-  ["2026-12-06", "16:05", "MIA", "DEN", -16.5, 36.5, 800, -1340, "", {"note": "Miami starting a backup QB: no spread pick; moneyline counts only at +700 or better"}],
+  ["2026-12-06", "16:05", "MIA", "DEN", -16.5, 36.5, 800, -1340, "", {"note": "Miami starting a backup QB"}],
   ["2026-12-06", "16:05", "PHI", "ARI", 4.5, 38.5, -203, 170, ""],
   ["2026-12-06", "16:25", "BUF", "NE", 9.5, 42.5, -520, 396, ""],
   ["2026-12-06", "16:25", "CAR", "MIN", -7, 44.5, 261, -323, ""],
@@ -296,7 +296,7 @@ const NFL_NAMES={ARI:"Cardinals",ATL:"Falcons",BAL:"Ravens",BUF:"Bills",CAR:"Pan
 const LEAGUES = {
   nfl: { key:"nfl", label:"NFL", weekLabel:"Week 13", dataDate:"2026-11-30", linesAt:"2026-12-03T16:53Z",
     cfg:{basePts:22.0, plays:62, regress:0.55, sdMargin:13.5, sdTotal:13.0, srScale:2.4, passScale:0.65, wModel:0.40, hfa:1.5, keys:[3,7]},
-    footer:"Lines: DraftKings via ESPN, Dec 3. Byes: BAL, IND, NYJ, LV. Chiefs–Rams is Thursday night. Miami is starting a backup QB: no Miami spread pick, and the Miami moneyline only counts at +700 or better. Team ratings do not account for injuries (Pittsburgh's numbers still include games with Aaron Rodgers).",
+    footer:"Lines: DraftKings via ESPN, Dec 3. Byes: BAL, IND, NYJ, LV. Chiefs–Rams is Thursday night. Miami is starting a backup QB; the Miami moneyline only counts at +700 or better. Team ratings do not account for injuries (Pittsburgh's numbers still include games with Aaron Rodgers).",
   },
   cfb: { key:"cfb", label:"CFB", weekLabel:"Championship Week", dataDate:"2026-11-29", linesAt:"2026-11-30T21:50Z",
     cfg:{basePts:28.0, plays:68, regress:0.40, sdMargin:15.5, sdTotal:15.0, srScale:2.5, passScale:0.65, wModel:0.30, hfa:2.5, keys:[3,7], calibrateTotals:true},
