@@ -1,12 +1,9 @@
-{
- "label": "Fri Dec 4",
- "footer": "Beta. Lines from DraftKings via ESPN, Dec 4. Starting goalies from Daily Faceoff. Finished games drop off once they end.",
- "games": [
-  ["2026-12-04","19:00","SJ","NYI",-1.5,6.5,145,-175,"",{"plAway":-162,"plHome":136,"over":-118,"under":-102,"gA":"Yaroslav Askarov","gH":"Semyon Varlamov","gsA":"Unconfirmed","gsH":"Confirmed"}],
-  ["2026-12-04","20:00","CHI","STL",-1.5,6.5,225,-278,"",{"plAway":-110,"plHome":-110,"over":110,"under":-130,"gA":"Drew Commesso","gH":"Joel Hofer","gsA":"Likely","gsH":"Unconfirmed"}],
-  ["2026-12-04","21:00","BUF","VAN",1.5,6.5,-205,170,"",{"plAway":120,"plHome":-142,"over":-122,"under":102,"gA":"Alex Lyon","gH":"Leevi Merilainen","gsA":"Unconfirmed","gsH":"Unconfirmed"}],
-  ["2026-12-04","22:00","SEA","ANA",-1.5,6.5,164,-198,"",{"plAway":-148,"plHome":124,"over":-130,"under":110,"gA":"Joey Daccord","gH":"Lukas Dostal","gsA":"Unconfirmed","gsH":"Unconfirmed"}]
+{"label":"Fri Dec 4",
+ "footer":"Beta. Lines from DraftKings via ESPN, Dec 4 4:53 PM CT. Starting goalies from Daily Faceoff. Finished games drop off once they end.",
+ "games":[
+ ["2026-12-04","19:00","SJ","NYI",-1.5,6.5,136,-162,"",{"plAway":-170,"plHome":142,"over":-118,"under":-102,"gA":"Yaroslav Askarov","gH":"Semyon Varlamov","gsA":"Unconfirmed","gsH":"Confirmed"}],
+ ["2026-12-04","20:00","CHI","STL",-1.5,6.5,235,-290,"",{"plAway":-110,"plHome":-110,"over":110,"under":-130,"gA":"Drew Commesso","gH":"Joel Hofer","gsA":"Likely","gsH":"Unconfirmed"}],
+ ["2026-12-04","21:00","BUF","VAN",1.5,6.5,-198,164,"",{"plAway":124,"plHome":-148,"over":-122,"under":102,"gA":"Alex Lyon","gH":"Leevi Merilainen","gsA":"Unconfirmed","gsH":"Unconfirmed"}],
+ ["2026-12-04","22:00","SEA","ANA",-1.5,6.5,164,-198,"",{"plAway":-142,"plHome":120,"over":-130,"under":110,"gA":"Joey Daccord","gH":"Lukas Dostal","gsA":"Unconfirmed","gsH":"Unconfirmed"}]
  ],
- "finals": {},
- "lockBefore": "18:00"
-}
+ "finals":{}}
