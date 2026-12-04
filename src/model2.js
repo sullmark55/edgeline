@@ -270,10 +270,10 @@ const NHL_GOALIES = [
 // puck drop ET. [date, time, away, home, homePuckLine(-1.5/+1.5), total, mlAway, mlHome, tv, extra]
 // extra: plAway/plHome puck line prices, over/under prices, gA/gH starting goalies, gsA/gsH status (Confirmed/Likely/Unconfirmed)
 const NHL_GAMES = [
-  ["2026-12-04", "19:00", "SJ", "NYI", -1.5, 6.5, 150, -180, "", {"plAway": -162, "plHome": 136, "over": -108, "under": -112, "gA": "Alex Nedeljkovic", "gH": "Semyon Varlamov", "gsA": "Unconfirmed", "gsH": "Confirmed"}],
-  ["2026-12-04", "20:00", "CHI", "STL", -1.5, 6.5, 225, -278, "", {"plAway": -112, "plHome": -108, "over": 110, "under": -130, "gA": "Drew Commesso", "gH": "Joel Hofer", "gsA": "Likely", "gsH": "Unconfirmed"}],
-  ["2026-12-04", "21:00", "BUF", "VAN", 1.5, 6.5, -205, 170, "", {"plAway": 124, "plHome": -148, "over": -112, "under": -108, "gA": "Ukko-Pekka Luukkonen", "gH": "Kevin Lankinen", "gsA": "Unconfirmed", "gsH": "Unconfirmed"}],
-  ["2026-12-04", "22:00", "SEA", "ANA", -1.5, 6.5, 154, -185, "", {"plAway": -148, "plHome": 124, "over": -122, "under": 102, "gA": "Joey Daccord", "gH": "Lukas Dostal", "gsA": "Unconfirmed", "gsH": "Unconfirmed"}],
+  ["2026-12-04", "19:00", "SJ", "NYI", -1.5, 6.5, 145, -175, "", {"plAway": -162, "plHome": 136, "over": -118, "under": -102, "gA": "Yaroslav Askarov", "gH": "Semyon Varlamov", "gsA": "Unconfirmed", "gsH": "Confirmed"}],
+  ["2026-12-04", "20:00", "CHI", "STL", -1.5, 6.5, 225, -278, "", {"plAway": -110, "plHome": -110, "over": 110, "under": -130, "gA": "Drew Commesso", "gH": "Joel Hofer", "gsA": "Likely", "gsH": "Unconfirmed"}],
+  ["2026-12-04", "21:00", "BUF", "VAN", 1.5, 6.5, -205, 170, "", {"plAway": 120, "plHome": -142, "over": -122, "under": 102, "gA": "Alex Lyon", "gH": "Leevi Merilainen", "gsA": "Unconfirmed", "gsH": "Unconfirmed"}],
+  ["2026-12-04", "22:00", "SEA", "ANA", -1.5, 6.5, 164, -198, "", {"plAway": -148, "plHome": 124, "over": -130, "under": 110, "gA": "Joey Daccord", "gH": "Lukas Dostal", "gsA": "Unconfirmed", "gsH": "Unconfirmed"}],
 ];
 const NHL_VENUES={ANA:"Honda Center",BOS:"TD Garden",BUF:"KeyBank Center",CGY:"Scotiabank Saddledome",CAR:"Lenovo Center",CHI:"United Center",COL:"Ball Arena",CBJ:"Nationwide Arena",DAL:"American Airlines Center",DET:"Little Caesars Arena",EDM:"Rogers Place",FLA:"Amerant Bank Arena",LA:"Crypto.com Arena",MIN:"Grand Casino Arena",MTL:"Bell Centre",NSH:"Bridgestone Arena",NJ:"Prudential Center",NYI:"UBS Arena",NYR:"Madison Square Garden",OTT:"Canadian Tire Centre",PHI:"Xfinity Mobile Arena",PIT:"PPG Paints Arena",SJ:"SAP Center",SEA:"Climate Pledge Arena",STL:"Enterprise Center",TB:"Benchmark International Arena",TOR:"Scotiabank Arena",UTA:"Delta Center",VAN:"Rogers Arena",VGK:"T-Mobile Arena",WSH:"Capital One Arena",WPG:"Canada Life Centre"};
 
@@ -293,7 +293,7 @@ const LEAGUES = {
     cfg:{basePts:115, plays:100, regress:0.85, sdMargin:12.5, sdTotal:18.0, wModel:0.40, hfa:2.0, keys:[], anchorTotals:false, wTotal:0.25},
     footer:"Lines from DraftKings via ESPN, Dec 4. Finished games drop off once they end.",
   },
-  nhl: { key:"nhl", label:"NHL", beta:true, weekLabel:"Fri Dec 4", dataDate:"2026-12-04", xgDate:"2026-11-23", linesAt:"2026-12-04T13:45Z",
+  nhl: { key:"nhl", label:"NHL", beta:true, weekLabel:"Fri Dec 4", dataDate:"2026-12-04", xgDate:"2026-11-23", linesAt:"2026-12-04T16:38Z",
     cfg:{regressGP:8, wShots:0.5, hfa:0.20, wModel:0.65, goaliePrior:600, maxGoals:12, tieBoost:1.35, wXG:0.75, otGoals:0.08},
     footer:"Beta. Lines from DraftKings via ESPN, Dec 4. Starting goalies from Daily Faceoff. Finished games drop off once they end.",
   },
