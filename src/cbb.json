@@ -1,208 +1,670 @@
 {
- "label": "Fri Dec 4",
- "footer": "Lines from DraftKings via ESPN, Dec 4. Games without a posted line are left off. Finished games drop off once they end.",
+ "label": "Sat Dec 5",
+ "footer": "Lines from DraftKings via ESPN, Dec 5. Games without a posted line are left off. Finished games drop off once they end.",
  "games": [
   [
-   "2026-12-04",
-   "17:00",
-   "Grambling State",
-   "Tennessee State",
-   -7.5,
-   150.5,
-   null,
-   null,
+   "2026-12-05",
+   "12:00",
+   "Louisville",
+   "Michigan",
+   5.5,
+   164.5,
+   -230,
+   190,
    ""
   ],
   [
-   "2026-12-04",
-   "18:00",
-   "Columbia",
-   "New Haven",
-   8.5,
-   133.5,
-   null,
-   null,
+   "2026-12-05",
+   "12:00",
+   "Memphis",
+   "Baylor",
+   -10.5,
+   158.5,
+   425,
+   -575,
    ""
   ],
   [
-   "2026-12-04",
-   "18:00",
-   "Brown",
-   "Bryant",
-   -2.5,
-   136.5,
-   null,
-   null,
-   ""
-  ],
-  [
-   "2026-12-04",
-   "18:30",
-   "Mount St. Mary's",
-   "Niagara",
-   -2.5,
-   146.5,
-   120,
-   -142,
-   ""
-  ],
-  [
-   "2026-12-04",
-   "19:00",
-   "Merrimack",
-   "Siena",
-   -4.5,
-   150.5,
-   145,
-   -175,
-   ""
-  ],
-  [
-   "2026-12-04",
-   "19:00",
-   "Sacred Heart",
-   "Marist",
+   "2026-12-05",
+   "12:00",
+   "Arizona",
+   "St. John's",
    -3.5,
-   142.5,
-   145,
-   -175,
+   167.5,
+   130,
+   -155,
    ""
   ],
   [
-   "2026-12-04",
-   "19:00",
-   "Manhattan",
-   "Fairfield",
-   -8.5,
+   "2026-12-05",
+   "12:00",
+   "Dayton",
+   "Florida State",
+   -10.5,
+   153.5,
+   410,
+   -550,
+   ""
+  ],
+  [
+   "2026-12-05",
+   "12:00",
+   "Providence",
+   "Rhode Island",
+   5.5,
+   140.5,
+   -238,
+   195,
+   ""
+  ],
+  [
+   "2026-12-05",
+   "12:00",
+   "Arizona State",
+   "Oklahoma",
+   1.5,
    141.5,
+   -125,
+   105,
+   ""
+  ],
+  [
+   "2026-12-05",
+   "12:30",
+   "Florida Atlantic",
+   "St. Bonaventure",
+   -6.5,
+   150.5,
+   230,
+   -285,
+   ""
+  ],
+  [
+   "2026-12-05",
+   "13:00",
+   "App State",
+   "Kentucky",
+   -17.5,
+   143.5,
+   1400,
+   -3200,
+   ""
+  ],
+  [
+   "2026-12-05",
+   "13:00",
+   "Nebraska",
+   "Creighton",
+   -1.5,
+   155.5,
+   102,
+   -122,
+   ""
+  ],
+  [
+   "2026-12-05",
+   "14:00",
+   "Western Kentucky",
+   "Evansville",
+   9.5,
+   150.5,
+   -425,
+   330,
+   ""
+  ],
+  [
+   "2026-12-05",
+   "14:00",
+   "Hofstra",
+   "LSU",
+   -25.5,
+   142.5,
+   2200,
+   -8000,
+   ""
+  ],
+  [
+   "2026-12-05",
+   "14:00",
+   "St. Thomas",
+   "Bucknell",
+   9.5,
+   145.5,
+   -440,
+   340,
+   ""
+  ],
+  [
+   "2026-12-05",
+   "14:00",
+   "LIU",
+   "George Washington",
+   -20.5,
+   149.5,
+   1600,
+   -4000,
+   ""
+  ],
+  [
+   "2026-12-05",
+   "14:00",
+   "Illinois State",
+   "Chicago State",
+   13.5,
+   138.5,
+   -1100,
+   700,
+   ""
+  ],
+  [
+   "2026-12-05",
+   "14:00",
+   "Wright State",
+   "Green Bay",
+   5.5,
+   145.5,
+   -230,
+   190,
+   ""
+  ],
+  [
+   "2026-12-05",
+   "14:00",
+   "TCU",
+   "Notre Dame",
+   1.5,
+   152.5,
+   -110,
+   -110,
+   ""
+  ],
+  [
+   "2026-12-05",
+   "14:00",
+   "Furman",
+   "UNC Greensboro",
+   7.5,
+   151.5,
+   -325,
+   260,
+   ""
+  ],
+  [
+   "2026-12-05",
+   "14:00",
+   "Richmond",
+   "Old Dominion",
+   -1.5,
+   140.5,
+   -108,
+   -112,
+   ""
+  ],
+  [
+   "2026-12-05",
+   "14:00",
+   "Western Michigan",
+   "Bowling Green",
+   -1.5,
+   144.5,
+   -108,
+   -112,
+   ""
+  ],
+  [
+   "2026-12-05",
+   "14:00",
+   "Wisconsin",
+   "Marquette",
+   -6.5,
+   143.5,
+   220,
+   -270,
+   ""
+  ],
+  [
+   "2026-12-05",
+   "14:15",
+   "New Mexico State",
+   "New Mexico",
+   -18.5,
+   149.5,
+   1400,
+   -3200,
+   ""
+  ],
+  [
+   "2026-12-05",
+   "14:30",
+   "Drake",
+   "Michigan State",
+   -23.5,
+   142.5,
+   2000,
+   -6500,
+   ""
+  ],
+  [
+   "2026-12-05",
+   "15:00",
+   "Washington",
+   "Utah",
+   -1.5,
+   142.5,
+   -105,
+   -115,
+   ""
+  ],
+  [
+   "2026-12-05",
+   "15:00",
+   "Tarleton State",
+   "Pittsburgh",
+   -22.5,
+   147.5,
+   2000,
+   -6500,
+   ""
+  ],
+  [
+   "2026-12-05",
+   "15:15",
+   "Saint Mary's",
+   "Oklahoma State",
+   -6.5,
+   159.5,
+   220,
+   -270,
+   ""
+  ],
+  [
+   "2026-12-05",
+   "16:00",
+   "Oral Roberts",
+   "Arkansas",
+   -23.5,
+   151.5,
+   2000,
+   -6500,
+   ""
+  ],
+  [
+   "2026-12-05",
+   "16:00",
+   "USC",
+   "Oregon",
+   4.5,
+   154.5,
+   -218,
+   180,
+   ""
+  ],
+  [
+   "2026-12-05",
+   "16:00",
+   "Northwestern",
+   "BYU",
+   -14.5,
+   149.5,
+   800,
+   -1350,
+   ""
+  ],
+  [
+   "2026-12-05",
+   "16:00",
+   "San Diego",
+   "Wyoming",
+   -9.5,
+   143.5,
+   370,
+   -485,
+   ""
+  ],
+  [
+   "2026-12-05",
+   "16:00",
+   "Sacramento State",
+   "Utah Valley",
+   -7.5,
+   154.5,
+   260,
+   -325,
+   ""
+  ],
+  [
+   "2026-12-05",
+   "16:00",
+   "North Dakota",
+   "UTEP",
+   -12.5,
+   144.5,
+   600,
+   -900,
+   ""
+  ],
+  [
+   "2026-12-05",
+   "16:30",
+   "UNLV",
+   "San Diego State",
+   -8.5,
+   155.5,
+   310,
+   -395,
+   ""
+  ],
+  [
+   "2026-12-05",
+   "16:30",
+   "Virginia Tech",
+   "West Virginia",
+   -7.5,
+   146.5,
+   280,
+   -355,
+   ""
+  ],
+  [
+   "2026-12-05",
+   "16:45",
+   "Temple",
+   "Penn",
+   2.5,
+   152.5,
+   -125,
+   105,
+   ""
+  ],
+  [
+   "2026-12-05",
+   "17:00",
+   "Houston Christian",
+   "McNeese",
+   -10.5,
+   142.5,
+   440,
+   -600,
+   ""
+  ],
+  [
+   "2026-12-05",
+   "17:00",
+   "Stetson",
+   "Miami",
+   -36.5,
+   152.5,
+   null,
+   null,
+   ""
+  ],
+  [
+   "2026-12-05",
+   "17:00",
+   "Samford",
+   "Tennessee Tech",
+   -8.5,
+   171.5,
+   280,
+   -355,
+   ""
+  ],
+  [
+   "2026-12-05",
+   "17:00",
+   "Miami (OH)",
+   "Buffalo",
+   6.5,
+   155.5,
+   -278,
+   225,
+   ""
+  ],
+  [
+   "2026-12-05",
+   "17:30",
+   "Texas State",
+   "Houston",
+   -22.5,
+   136.5,
+   2000,
+   -6500,
+   ""
+  ],
+  [
+   "2026-12-05",
+   "17:30",
+   "SMU",
+   "DePaul",
+   -7.5,
+   146.5,
+   250,
+   -310,
+   ""
+  ],
+  [
+   "2026-12-05",
+   "18:00",
+   "Tennessee State",
+   "Florida A&M",
+   19.5,
+   150.5,
+   -2800,
+   1300,
+   "",
+   {
+    "venue": "Washington, D.C.",
+    "hfa": 0,
+    "note": "Chris Paul HBCU Classic — neutral site"
+   }
+  ],
+  [
+   "2026-12-05",
+   "18:00",
+   "Kent State",
+   "Toledo",
+   -2.5,
+   152.5,
+   124,
+   -148,
+   ""
+  ],
+  [
+   "2026-12-05",
+   "18:30",
+   "Montana",
+   "Utah State",
+   -25.5,
+   151.5,
+   3000,
+   -10000,
+   ""
+  ],
+  [
+   "2026-12-05",
+   "19:00",
+   "Valparaiso",
+   "UNC Wilmington",
+   -5.5,
+   154.5,
+   210,
+   -258,
+   ""
+  ],
+  [
+   "2026-12-05",
+   "19:00",
+   "Kansas City",
+   "Duquesne",
+   -10.5,
+   140.5,
+   400,
+   -535,
+   ""
+  ],
+  [
+   "2026-12-05",
+   "19:00",
+   "Bethune Cookman",
+   "Marshall",
+   -6.5,
+   153.5,
+   215,
+   -265,
+   ""
+  ],
+  [
+   "2026-12-05",
+   "19:00",
+   "Boise State",
+   "Wichita State",
+   -5.5,
+   160.5,
+   205,
+   -250,
+   ""
+  ],
+  [
+   "2026-12-05",
+   "19:00",
+   "Long Beach State",
+   "Cal State Fullerton",
+   -8.5,
+   158.5,
    300,
    -380,
    ""
   ],
   [
-   "2026-12-04",
+   "2026-12-05",
    "19:00",
-   "Quinnipiac",
-   "Iona",
-   -3.5,
+   "UMass Lowell",
+   "Boston College",
+   -17.5,
    133.5,
-   145,
-   -175,
+   1200,
+   -2400,
    ""
   ],
   [
-   "2026-12-04",
-   "19:00",
-   "Wagner",
-   "High Point",
-   -27.5,
-   139.5,
-   null,
-   null,
+   "2026-12-05",
+   "19:30",
+   "Saint Joseph's",
+   "Villanova",
+   -10.5,
+   144.5,
+   390,
+   -520,
    ""
   ],
   [
-   "2026-12-04",
-   "19:00",
-   "Rider",
-   "Canisius",
-   -2.5,
-   140.5,
-   null,
-   null,
+   "2026-12-05",
+   "20:00",
+   "East Texas A&M",
+   "Stephen F. Austin",
+   -11.5,
+   142.5,
+   500,
+   -700,
    ""
   ],
   [
-   "2026-12-04",
-   "19:00",
-   "Lafayette",
-   "Fairleigh Dickinson",
-   1.5,
-   140.5,
-   null,
-   null,
-   ""
-  ],
-  [
-   "2026-12-04",
-   "19:00",
-   "UConn",
-   "Illinois",
-   -4.5,
-   160.5,
-   190,
-   -230,
-   "",
-   {
-    "venue": "United Center, Chicago",
-    "hfa": 0,
-    "note": "Illinois vs UConn at United Center \u2014 neutral site"
-   }
-  ],
-  [
-   "2026-12-04",
-   "19:00",
-   "Kansas State",
-   "Seton Hall",
-   -9.5,
-   146.5,
-   null,
-   null,
-   ""
-  ],
-  [
-   "2026-12-04",
-   "19:00",
-   "Harvard",
-   "Duke",
-   -32.5,
+   "2026-12-05",
+   "20:00",
+   "Montana State",
+   "Northern Arizona",
+   7.5,
    141.5,
-   null,
-   null,
+   -325,
+   260,
    ""
   ],
   [
-   "2026-12-04",
+   "2026-12-05",
    "20:00",
-   "Bradley",
-   "North Texas",
-   -9.5,
-   130.5,
-   360,
-   -470,
-   ""
-  ],
-  [
-   "2026-12-04",
-   "20:00",
-   "Sam Houston",
-   "Rice",
-   1.5,
-   158.5,
-   -120,
-   100,
-   ""
-  ],
-  [
-   "2026-12-04",
-   "20:30",
-   "Florida A&M",
-   "Norfolk State",
+   "Santa Clara",
+   "Grand Canyon",
    -7.5,
-   136.5,
-   225,
-   -278,
+   164.5,
+   260,
+   -325,
    ""
   ],
   [
-   "2026-12-04",
-   "22:00",
-   "Hawai'i",
-   "Loyola Marymount",
+   "2026-12-05",
+   "20:00",
+   "Purdue",
+   "Iowa State",
+   -8.5,
+   139.5,
+   285,
+   -360,
+   ""
+  ],
+  [
+   "2026-12-05",
+   "20:00",
+   "Xavier",
+   "Cincinnati",
    -4.5,
-   145.5,
-   180,
-   -218,
+   152.5,
+   170,
+   -205,
+   ""
+  ],
+  [
+   "2026-12-05",
+   "20:30",
+   "Southern Miss",
+   "Oregon State",
+   -17.5,
+   158.5,
+   1200,
+   -2400,
+   ""
+  ],
+  [
+   "2026-12-05",
+   "21:00",
+   "Cal Poly",
+   "UC Santa Barbara",
+   -11.5,
+   158.5,
+   550,
+   -800,
+   ""
+  ],
+  [
+   "2026-12-05",
+   "21:00",
+   "Seattle",
+   "San José State",
+   2.5,
+   146.5,
+   -142,
+   120,
+   ""
+  ],
+  [
+   "2026-12-05",
+   "22:00",
+   "UC San Diego",
+   "UC Irvine",
+   -7.5,
+   152.5,
+   260,
+   -325,
+   ""
+  ],
+  [
+   "2026-12-05",
+   "22:00",
+   "Colorado State",
+   "Colorado",
+   -4.5,
+   149.5,
+   154,
+   -185,
    ""
   ],
   [
@@ -211,16 +673,89 @@
    "Gonzaga",
    "UCLA",
    -1.5,
-   152.5,
-   102,
-   -122,
+   151.5,
+   105,
+   -125,
    "",
    {
     "venue": "Honda Center, Anaheim",
     "hfa": 0,
-    "note": "Gonzaga\u2013UCLA series \u2014 neutral site"
+    "note": "Gonzaga–UCLA series — neutral site"
    }
   ]
  ],
- "finals": {}
+ "finals": {
+  "Grambling State|Tennessee State": [
+   56,
+   64
+  ],
+  "Mount St. Mary's|Niagara": [
+   64,
+   71
+  ],
+  "Merrimack|Siena": [
+   75,
+   78
+  ],
+  "Sacred Heart|Marist": [
+   63,
+   54
+  ],
+  "Manhattan|Fairfield": [
+   70,
+   81
+  ],
+  "Quinnipiac|Iona": [
+   82,
+   86
+  ],
+  "Wagner|High Point": [
+   46,
+   79
+  ],
+  "Rider|Canisius": [
+   70,
+   59
+  ],
+  "Lafayette|Fairleigh Dickinson": [
+   74,
+   78
+  ],
+  "UConn|Illinois": [
+   68,
+   90
+  ],
+  "Kansas State|Seton Hall": [
+   57,
+   72
+  ],
+  "Harvard|Duke": [
+   46,
+   78
+  ],
+  "Bradley|North Texas": [
+   49,
+   76
+  ],
+  "Sam Houston|Rice": [
+   71,
+   79
+  ],
+  "Hawai'i|Loyola Marymount": [
+   61,
+   56
+  ],
+  "Brown|Bryant": [
+   67,
+   64
+  ],
+  "Columbia|New Haven": [
+   79,
+   64
+  ],
+  "Florida A&M|Norfolk State": [
+   59,
+   70
+  ]
+ }
 }
