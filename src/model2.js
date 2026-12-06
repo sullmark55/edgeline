@@ -6,19 +6,19 @@ const CFB_ROWS = /*CFBROWS*/; // [team, conf, offPPA, defPPA, offSR, defSR, offP
 // homeSpread: home team's line (negative = home favored).
 const NFL_GAMES = [
   ["2026-12-03", "20:15", "KC", "LA", 2.5, 42.5, -126, 106, "Prime"],
-  ["2026-12-06", "13:00", "SF", "NYG", 6.5, 45.5, -299, 244, ""],
-  ["2026-12-06", "13:00", "CIN", "CLE", 7, 42.5, -330, 266, ""],
-  ["2026-12-06", "13:00", "DET", "ATL", 5.5, 54.5, -262, 215, ""],
-  ["2026-12-06", "13:00", "GB", "NO", 6, 43.5, -286, 234, ""],
-  ["2026-12-06", "13:00", "JAX", "CHI", -3, 45.5, 134, -159, ""],
-  ["2026-12-06", "13:00", "LAC", "TB", -6.5, 40.5, 265, -328, ""],
-  ["2026-12-06", "13:00", "WAS", "TEN", 4.5, 44.5, -217, 181, ""],
-  ["2026-12-06", "16:05", "MIA", "DEN", -16.5, 36.5, 800, -1340, "", {"note": "Miami starting a backup QB"}],
-  ["2026-12-06", "16:05", "PHI", "ARI", 4.5, 38.5, -203, 170, ""],
-  ["2026-12-06", "16:25", "BUF", "NE", 9.5, 42.5, -520, 396, ""],
-  ["2026-12-06", "16:25", "CAR", "MIN", -7, 44.5, 261, -323, ""],
-  ["2026-12-06", "20:20", "HOU", "PIT", 2.5, 38.5, -135, 116, "NBC"],
-  ["2026-12-07", "20:15", "DAL", "SEA", -6.5, 51.5, 241, -295, "ESPN"],
+  ["2026-12-06", "13:00", "SF", "NYG", 7, 47.5, -358, 286, ""],
+  ["2026-12-06", "13:00", "CIN", "CLE", 7, 39.5, -374, 298, ""],
+  ["2026-12-06", "13:00", "DET", "ATL", 6.5, 53.5, -290, 237, ""],
+  ["2026-12-06", "13:00", "GB", "NO", 6, 43.5, -296, 241, ""],
+  ["2026-12-06", "13:00", "JAX", "CHI", -3, 42.5, 144, -171, ""],
+  ["2026-12-06", "13:00", "LAC", "TB", -6, 41.5, 233, -285, ""],
+  ["2026-12-06", "13:00", "WAS", "TEN", 3.5, 42.5, -212, 176, ""],
+  ["2026-12-06", "16:05", "MIA", "DEN", -17.5, 36.5, 1040, -2100, ""],
+  ["2026-12-06", "16:05", "PHI", "ARI", 3.5, 38.5, -208, 174, ""],
+  ["2026-12-06", "16:25", "BUF", "NE", 8.5, 44.5, -449, 350, ""],
+  ["2026-12-06", "16:25", "CAR", "MIN", -7, 44.5, 267, -330, ""],
+  ["2026-12-06", "20:20", "HOU", "PIT", 2.5, 36.5, -137, 116, "NBC"],
+  ["2026-12-07", "20:15", "DAL", "SEA", -7, 51.5, 270, -335, "ESPN"],
 ];
 const NFL_VENUES={"BAL": "M&T Bank Stadium", "NO": "Caesars Superdome", "IND": "Lucas Oil Stadium", "CAR": "Bank of America Stadium", "MIA": "Hard Rock Stadium", "WAS": "Northwest Stadium", "PHI": "Lincoln Financial Field", "KC": "GEHA Field at Arrowhead Stadium", "LAC": "SoFi Stadium", "SF": "Levi's Stadium", "NE": "Gillette Stadium", "SEA": "Lumen Field", "CHI": "Soldier Field", "MIN": "U.S. Bank Stadium"};
 
@@ -304,9 +304,9 @@ const NFL_NAMES={ARI:"Cardinals",ATL:"Falcons",BAL:"Ravens",BUF:"Bills",CAR:"Pan
 
 // ===================== MODEL =====================
 const LEAGUES = {
-  nfl: { key:"nfl", label:"NFL", weekLabel:"Week 13", dataDate:"2026-11-30", linesAt:"2026-12-03T16:53Z",
+  nfl: { key:"nfl", label:"NFL", weekLabel:"Week 13", dataDate:"2026-11-30", linesAt:"2026-12-06T16:05Z",
     cfg:{basePts:22.0, plays:62, regress:0.55, sdMargin:13.5, sdTotal:13.0, srScale:2.4, passScale:0.65, wModel:0.40, hfa:1.5, keys:[3,7]},
-    footer:"Lines: DraftKings via ESPN, Dec 3. Byes: BAL, IND, NYJ, LV. Chiefs–Rams is Thursday night. Miami is starting a backup QB; the Miami moneyline only counts at +700 or better. Team ratings do not account for injuries (Pittsburgh's numbers still include games with Aaron Rodgers).",
+    footer:"Lines: DraftKings via ESPN, Dec 6 at 10 AM CT. Byes: BAL, IND, NYJ, LV. Team ratings do not account for injuries (Pittsburgh's numbers still include games with Aaron Rodgers). Finished games drop off once they end.",
   },
   cfb: { key:"cfb", label:"CFB", weekLabel:"Championship Week", dataDate:"2026-11-29", linesAt:"2026-12-03T16:57Z",
     cfg:{basePts:28.0, plays:68, regress:0.40, sdMargin:15.5, sdTotal:15.0, srScale:2.5, passScale:0.65, wModel:0.30, hfa:2.5, keys:[3,7], calibrateTotals:true},
