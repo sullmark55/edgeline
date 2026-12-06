@@ -81,13 +81,13 @@ const NBA_ROWS = [
 ];
 // tip times ET
 const NBA_GAMES = [
-  ["2026-12-06", "15:30", "PHX", "HOU", -9.5, 220.5, 343, -440, ""],
-  ["2026-12-06", "17:00", "MIL", "UTA", -3.5, 230.5, 130, -154, ""],
-  ["2026-12-06", "18:00", "ORL", "CLE", -1.5, 224.5, 106, -125, ""],
-  ["2026-12-06", "18:00", "WAS", "NYK", -10.5, 217.5, 378, -494, ""],
-  ["2026-12-06", "19:00", "LAC", "MIN", -7.5, 217.5, 251, -310, ""],
-  ["2026-12-06", "19:00", "LAL", "OKC", 2.5, 224.5, -130, 110, ""],
-  ["2026-12-06", "21:00", "SAC", "DEN", -14.5, 229.5, 650, -980, ""],
+  ["2026-12-06", "15:30", "PHX", "HOU", -9.5, 220.5, 341, -438, ""],
+  ["2026-12-06", "17:00", "MIL", "UTA", -3.5, 231.5, 130, -154, ""],
+  ["2026-12-06", "18:00", "ORL", "CLE", -1.5, 222.5, -104, -113, ""],
+  ["2026-12-06", "18:00", "WAS", "NYK", -9.5, 216.5, 361, -468, ""],
+  ["2026-12-06", "19:00", "LAC", "MIN", -8.5, 215.5, 286, -358, ""],
+  ["2026-12-06", "19:00", "LAL", "OKC", -1.5, 224.5, -105, -113, ""],
+  ["2026-12-06", "21:00", "SAC", "DEN", -14.5, 230.5, 600, -890, ""],
 ];
 const NBA_VENUES={NYK:"Madison Square Garden",MIN:"Target Center",CHI:"United Center",DEN:"Ball Arena",PHX:"Mortgage Matchup Center",ATL:"State Farm Arena",DAL:"American Airlines Center",CLE:"Rocket Arena",MIL:"Fiserv Forum",BOS:"TD Garden",CHA:"Spectrum Center",IND:"Gainbridge Fieldhouse",UTA:"Delta Center",GSW:"Chase Center",SAC:"Golden 1 Center",PHI:"Xfinity Mobile Arena",OKC:"Paycom Center",DET:"Little Caesars Arena",NYK:"Madison Square Garden",SAS:"Frost Bank Center",ORL:"Kia Center",WAS:"Capital One Arena",BKN:"Barclays Center",MIA:"Kaseya Center",TOR:"Scotiabank Arena",MEM:"FedExForum",NOP:"Smoothie King Center",HOU:"Toyota Center",LAL:"Crypto.com Arena",POR:"Moda Center",LAC:"Intuit Dome"};
 
@@ -291,12 +291,12 @@ const NHL_GOALIES = [
 // puck drop ET. [date, time, away, home, homePuckLine(-1.5/+1.5), total, mlAway, mlHome, tv, extra]
 // extra: plAway/plHome puck line prices, over/under prices, gA/gH starting goalies, gsA/gsH status (Confirmed/Likely/Unconfirmed)
 const NHL_GAMES = [
-  ["2026-12-06", "15:00", "SJ", "PIT", -1.5, 6.5, 114, -135, "", {"plAway": -205, "plHome": 170, "over": -122, "under": 102, "gA": "Yaroslav Askarov", "gH": "Arturs Silovs", "gsA": "Unconfirmed", "gsH": "Unconfirmed"}],
+  ["2026-12-06", "15:00", "SJ", "PIT", -1.5, 6.5, 114, -135, "", {"plAway": -205, "plHome": 170, "over": -130, "under": 110, "gA": "Yaroslav Askarov", "gH": "Arturs Silovs", "gsA": "Unconfirmed", "gsH": "Unconfirmed"}],
   ["2026-12-06", "17:00", "NSH", "STL", -1.5, 6.5, 130, -155, "", {"plAway": -205, "plHome": 170, "over": 114, "under": -135, "gA": "Juuse Saros", "gH": "Joel Hofer", "gsA": "Unconfirmed", "gsH": "Unconfirmed"}],
-  ["2026-12-06", "19:00", "OTT", "MTL", -1.5, 6.5, 105, -125, "", {"plAway": -245, "plHome": 200, "over": 110, "under": -130, "gA": "Linus Ullmark", "gH": "Jacob Fowler", "gsA": "Unconfirmed", "gsH": "Unconfirmed"}],
+  ["2026-12-06", "19:00", "OTT", "MTL", -1.5, 5.5, -105, -115, "", {"plAway": -265, "plHome": 215, "over": -135, "under": 114, "gA": "Linus Ullmark", "gH": "Jacob Fowler", "gsA": "Unconfirmed", "gsH": "Unconfirmed"}],
   ["2026-12-06", "19:00", "EDM", "CHI", 1.5, 6.5, -218, 180, "", {"plAway": 120, "plHome": -142, "over": 114, "under": -135, "gA": "Devon Levi", "gH": "Drew Commesso", "gsA": "Unconfirmed", "gsH": "Unconfirmed"}],
-  ["2026-12-06", "20:00", "WPG", "ANA", -1.5, 6.5, 120, -142, "", {"plAway": -198, "plHome": 164, "over": -135, "under": 114, "gA": "Stuart Skinner", "gH": "Lukas Dostal", "gsA": "Unconfirmed", "gsH": "Unconfirmed"}],
-  ["2026-12-06", "20:00", "BUF", "SEA", 1.5, 6.5, -162, 136, "", {"plAway": 154, "plHome": -185, "over": -110, "under": -110, "gA": "Colten Ellis", "gH": "Joey Daccord", "gsA": "Unconfirmed", "gsH": "Unconfirmed"}],
+  ["2026-12-06", "20:00", "WPG", "ANA", -1.5, 6.5, 124, -148, "", {"plAway": -198, "plHome": 164, "over": -135, "under": 114, "gA": "Stuart Skinner", "gH": "Lukas Dostal", "gsA": "Unconfirmed", "gsH": "Unconfirmed"}],
+  ["2026-12-06", "20:00", "BUF", "SEA", 1.5, 6.5, -166, 140, "", {"plAway": 154, "plHome": -185, "over": -118, "under": -102, "gA": "Colten Ellis", "gH": "Joey Daccord", "gsA": "Unconfirmed", "gsH": "Unconfirmed"}],
 ];
 const NHL_VENUES={ANA:"Honda Center",BOS:"TD Garden",BUF:"KeyBank Center",CGY:"Scotiabank Saddledome",CAR:"Lenovo Center",CHI:"United Center",COL:"Ball Arena",CBJ:"Nationwide Arena",DAL:"American Airlines Center",DET:"Little Caesars Arena",EDM:"Rogers Place",FLA:"Amerant Bank Arena",LA:"Crypto.com Arena",MIN:"Grand Casino Arena",MTL:"Bell Centre",NSH:"Bridgestone Arena",NJ:"Prudential Center",NYI:"UBS Arena",NYR:"Madison Square Garden",OTT:"Canadian Tire Centre",PHI:"Xfinity Mobile Arena",PIT:"PPG Paints Arena",SJ:"SAP Center",SEA:"Climate Pledge Arena",STL:"Enterprise Center",TB:"Benchmark International Arena",TOR:"Scotiabank Arena",UTA:"Delta Center",VAN:"Rogers Arena",VGK:"T-Mobile Arena",WSH:"Capital One Arena",WPG:"Canada Life Centre"};
 
@@ -312,11 +312,11 @@ const LEAGUES = {
     cfg:{basePts:28.0, plays:68, regress:0.40, sdMargin:15.5, sdTotal:15.0, srScale:2.5, passScale:0.65, wModel:0.30, hfa:2.5, keys:[3,7], calibrateTotals:true},
     footer:"Lines: DraftKings via ESPN, Dec 3 at 11 AM CT. Team stats (EPA per play, success rate, pass EPA) through Nov 28. Conference title games at neutral sites get no home edge. UCLA is starting a backup QB; the model takes 5 points off UCLA. Finished games drop off once they end.",
   },
-  nba: { key:"nba", label:"NBA", weekLabel:"Sun Dec 6", dataDate:"2026-12-03", linesAt:"2026-12-06T13:43Z",
+  nba: { key:"nba", label:"NBA", weekLabel:"Sun Dec 6", dataDate:"2026-12-03", linesAt:"2026-12-06T16:38Z",
     cfg:{basePts:115, plays:100, regress:0.85, sdMargin:12.5, sdTotal:18.0, wModel:0.40, hfa:2.0, keys:[], anchorTotals:false, wTotal:0.25},
     footer:"Lines from DraftKings via ESPN, Dec 6. Finished games drop off once they end.",
   },
-  nhl: { key:"nhl", label:"NHL", beta:true, weekLabel:"Sun Dec 6", dataDate:"2026-12-06", xgDate:"2026-11-23", linesAt:"2026-12-06T13:43Z",
+  nhl: { key:"nhl", label:"NHL", beta:true, weekLabel:"Sun Dec 6", dataDate:"2026-12-06", xgDate:"2026-11-23", linesAt:"2026-12-06T16:38Z",
     cfg:{regressGP:8, wShots:0.5, hfa:0.20, wModel:0.65, goaliePrior:600, maxGoals:12, tieBoost:1.35, wXG:0.75, otGoals:0.08},
     footer:"Beta. Lines from DraftKings via ESPN, Dec 6. Starting goalies from Daily Faceoff. Finished games drop off once they end.",
   },
