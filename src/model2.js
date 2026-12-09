@@ -291,9 +291,9 @@ const NHL_GOALIES = [
 // puck drop ET. [date, time, away, home, homePuckLine(-1.5/+1.5), total, mlAway, mlHome, tv, extra]
 // extra: plAway/plHome puck line prices, over/under prices, gA/gH starting goalies, gsA/gsH status (Confirmed/Likely/Unconfirmed)
 const NHL_GAMES = [
-  ["2026-12-09", "19:00", "DET", "NJ", -1.5, 6.5, 180, -218, "", {"plAway": -142, "plHome": 120, "over": 114, "under": -135, "gA": "Daniil Tarasov", "gH": "Connor Hellebuyck", "gsA": "Confirmed", "gsH": "Unconfirmed"}],
-  ["2026-12-09", "19:30", "TOR", "DAL", -1.5, 5.5, 164, -198, "", {"plAway": -162, "plHome": 136, "over": -125, "under": 105, "gA": "Sergei Bobrovsky", "gH": "Jake Oettinger", "gsA": "Unconfirmed", "gsH": "Unconfirmed"}],
-  ["2026-12-09", "21:30", "SJ", "LA", -1.5, 6.5, 170, -205, "", {"plAway": -142, "plHome": 120, "over": 114, "under": -135, "gA": "Yaroslav Askarov", "gH": "Darcy Kuemper", "gsA": "Unconfirmed", "gsH": "Unconfirmed"}],
+  ["2026-12-09", "19:00", "DET", "NJ", -1.5, 5.5, 164, -198, "", {"plAway": -155, "plHome": 130, "over": -130, "under": 110, "gA": "Daniil Tarasov", "gH": "Connor Hellebuyck", "gsA": "Confirmed", "gsH": "Likely"}],
+  ["2026-12-09", "19:30", "TOR", "DAL", -1.5, 5.5, 154, -185, "", {"plAway": -162, "plHome": 136, "over": -130, "under": 110, "gA": "Sergei Bobrovsky", "gH": "Jake Oettinger", "gsA": "Confirmed", "gsH": "Confirmed"}],
+  ["2026-12-09", "21:30", "SJ", "LA", -1.5, 6.5, 180, -218, "", {"plAway": -135, "plHome": 114, "over": 100, "under": -120, "gA": "Alex Nedeljkovic", "gH": "Darcy Kuemper", "gsA": "Unconfirmed", "gsH": "Likely"}],
 ];
 const NHL_VENUES={ANA:"Honda Center",BOS:"TD Garden",BUF:"KeyBank Center",CGY:"Scotiabank Saddledome",CAR:"Lenovo Center",CHI:"United Center",COL:"Ball Arena",CBJ:"Nationwide Arena",DAL:"American Airlines Center",DET:"Little Caesars Arena",EDM:"Rogers Place",FLA:"Amerant Bank Arena",LA:"Crypto.com Arena",MIN:"Grand Casino Arena",MTL:"Bell Centre",NSH:"Bridgestone Arena",NJ:"Prudential Center",NYI:"UBS Arena",NYR:"Madison Square Garden",OTT:"Canadian Tire Centre",PHI:"Xfinity Mobile Arena",PIT:"PPG Paints Arena",SJ:"SAP Center",SEA:"Climate Pledge Arena",STL:"Enterprise Center",TB:"Benchmark International Arena",TOR:"Scotiabank Arena",UTA:"Delta Center",VAN:"Rogers Arena",VGK:"T-Mobile Arena",WSH:"Capital One Arena",WPG:"Canada Life Centre"};
 
@@ -313,9 +313,9 @@ const LEAGUES = {
     cfg:{basePts:115, plays:100, regress:0.85, sdMargin:12.5, sdTotal:18.0, wModel:0.40, hfa:2.0, keys:[], anchorTotals:false, wTotal:0.25},
     footer:"No NBA games Dec 9 (NBA Cup break; Cup final Fri Dec 11). Lines from DraftKings via ESPN, Dec 9. Finished games drop off once they end.",
   },
-  nhl: { key:"nhl", label:"NHL", beta:true, weekLabel:"Wed Dec 9", dataDate:"2026-12-09", xgDate:"2026-11-23", linesAt:"2026-12-09T13:50Z",
+  nhl: { key:"nhl", label:"NHL", beta:true, weekLabel:"Wed Dec 9", dataDate:"2026-12-09", xgDate:"2026-11-23", linesAt:"2026-12-09T22:53Z",
     cfg:{regressGP:8, wShots:0.5, hfa:0.20, wModel:0.65, goaliePrior:600, maxGoals:12, tieBoost:1.35, wXG:0.75, otGoals:0.08},
-    footer:"Beta. Lines from DraftKings via ESPN, Dec 9. Starting goalies from Daily Faceoff. Finished games drop off once they end.",
+    footer:"Beta. Lines from DraftKings via ESPN, Dec 9 2:34 PM CT. Starting goalies from Daily Faceoff. Finished games drop off once they end.",
   },
   cbb: { key:"cbb", label:"CBB", weekLabel:"Wed Dec 9", dataDate:"2026-12-04", linesAt:"2026-12-09T13:50Z",
     cfg:{basePts:70, plays:68, regress:1.0, sdMargin:10.5, sdGrow:0.12, sdTotal:12.0, wModel:0.35, bigStart:20, bigK:0.027, wTotal:0.33, hfa:3.2, keys:[]},
