@@ -5,20 +5,21 @@ const CFB_ROWS = /*CFBROWS*/; // [team, conf, offPPA, defPPA, offSR, defSR, offP
 // Game rows: [dateYYYY-MM-DD, timeET "HH:MM", away, home, homeSpread, total, mlAway, mlHome, tv, extra]
 // homeSpread: home team's line (negative = home favored).
 const NFL_GAMES = [
-  ["2026-12-03", "20:15", "KC", "LA", 2.5, 42.5, -126, 106, "Prime"],
-  ["2026-12-06", "13:00", "SF", "NYG", 7, 47.5, -358, 286, ""],
-  ["2026-12-06", "13:00", "CIN", "CLE", 7, 39.5, -374, 298, ""],
-  ["2026-12-06", "13:00", "DET", "ATL", 6.5, 53.5, -290, 237, ""],
-  ["2026-12-06", "13:00", "GB", "NO", 6, 43.5, -296, 241, ""],
-  ["2026-12-06", "13:00", "JAX", "CHI", -3, 42.5, 144, -171, ""],
-  ["2026-12-06", "13:00", "LAC", "TB", -6, 41.5, 233, -285, ""],
-  ["2026-12-06", "13:00", "WAS", "TEN", 3.5, 42.5, -212, 176, ""],
-  ["2026-12-06", "16:05", "MIA", "DEN", -17.5, 36.5, 1040, -2100, ""],
-  ["2026-12-06", "16:05", "PHI", "ARI", 3.5, 38.5, -208, 174, ""],
-  ["2026-12-06", "16:25", "BUF", "NE", 8.5, 44.5, -449, 350, ""],
-  ["2026-12-06", "16:25", "CAR", "MIN", -7, 44.5, 267, -330, ""],
-  ["2026-12-06", "20:20", "HOU", "PIT", 2.5, 36.5, -137, 116, "NBC"],
-  ["2026-12-07", "20:15", "DAL", "SEA", -7, 51.5, 270, -335, "ESPN"],
+  ["2026-12-10", "20:15", "MIN", "NE", 4.5, 39.5, -224, 186, "Prime"],
+  ["2026-12-13", "13:00", "ATL", "CLE", -3.5, 36.5, 170, -203, ""],
+  ["2026-12-13", "13:00", "CHI", "MIA", 16.5, 42.5, -1920, 1020, ""],
+  ["2026-12-13", "13:00", "DEN", "NYJ", 3, 42.5, -154, 130, ""],
+  ["2026-12-13", "13:00", "HOU", "WAS", 3, 44.5, -148, 125, ""],
+  ["2026-12-13", "13:00", "IND", "PHI", -2.5, 41.5, 122, -145, ""],
+  ["2026-12-13", "13:00", "NO", "CAR", -5.5, 45.5, 205, -248, ""],
+  ["2026-12-13", "13:00", "TB", "BAL", -2.5, 43.5, 115, -136, ""],
+  ["2026-12-13", "13:00", "TEN", "DET", -7.5, 54.5, 377, -490, ""],
+  ["2026-12-13", "13:00", "KC", "CIN", 2.5, 46.5, -144, 122, ""],
+  ["2026-12-13", "16:05", "LAC", "LV", -3, 43.5, 137, -163, ""],
+  ["2026-12-13", "16:25", "LA", "SF", -5.5, 46.5, 222, -270, ""],
+  ["2026-12-13", "16:25", "NYG", "SEA", -7, 40.5, 261, -323, ""],
+  ["2026-12-13", "20:20", "BUF", "GB", 2.5, 49.5, -144, 121, "NBC"],
+  ["2026-12-14", "20:15", "PIT", "JAX", -6.5, 39.5, 244, -300, "ESPN"],
 ];
 const NFL_VENUES={"BAL": "M&T Bank Stadium", "NO": "Caesars Superdome", "IND": "Lucas Oil Stadium", "CAR": "Bank of America Stadium", "MIA": "Hard Rock Stadium", "WAS": "Northwest Stadium", "PHI": "Lincoln Financial Field", "KC": "GEHA Field at Arrowhead Stadium", "LAC": "SoFi Stadium", "SF": "Levi's Stadium", "NE": "Gillette Stadium", "SEA": "Lumen Field", "CHI": "Soldier Field", "MIN": "U.S. Bank Stadium"};
 
@@ -300,9 +301,9 @@ const NFL_NAMES={ARI:"Cardinals",ATL:"Falcons",BAL:"Ravens",BUF:"Bills",CAR:"Pan
 
 // ===================== MODEL =====================
 const LEAGUES = {
-  nfl: { key:"nfl", label:"NFL", weekLabel:"Week 13", dataDate:"2026-11-30", linesAt:"2026-12-06T16:05Z",
+  nfl: { key:"nfl", label:"NFL", weekLabel:"Week 14", dataDate:"2026-12-08", linesAt:"2026-12-09T15:39Z",
     cfg:{basePts:22.0, plays:62, regress:0.55, sdMargin:13.5, sdTotal:13.0, srScale:2.4, passScale:0.65, wModel:0.40, hfa:1.5, keys:[3,7]},
-    footer:"Lines: DraftKings via ESPN, Dec 6 at 10 AM CT. Byes: BAL, IND, NYJ, LV. Team ratings do not account for injuries (Pittsburgh's numbers still include games with Aaron Rodgers). Finished games drop off once they end.",
+    footer:"Lines: DraftKings via ESPN, Dec 9. Byes: ARI, DAL. Vikings–Patriots is Thursday night. Team ratings do not account for injuries. Finished games drop off once they end.",
   },
   cfb: { key:"cfb", label:"CFB", weekLabel:"Championship Week", dataDate:"2026-11-29", linesAt:"2026-12-03T16:57Z",
     cfg:{basePts:28.0, plays:68, regress:0.40, sdMargin:15.5, sdTotal:15.0, srScale:2.5, passScale:0.65, wModel:0.30, hfa:2.5, keys:[3,7], calibrateTotals:true},
