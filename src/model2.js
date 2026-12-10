@@ -24,16 +24,16 @@ const NFL_GAMES = [
 const NFL_VENUES={"BAL": "M&T Bank Stadium", "NO": "Caesars Superdome", "IND": "Lucas Oil Stadium", "CAR": "Bank of America Stadium", "MIA": "Hard Rock Stadium", "WAS": "Northwest Stadium", "PHI": "Lincoln Financial Field", "KC": "GEHA Field at Arrowhead Stadium", "LAC": "SoFi Stadium", "SF": "Levi's Stadium", "NE": "Gillette Stadium", "SEA": "Lumen Field", "CHI": "Soldier Field", "MIN": "U.S. Bank Stadium"};
 
 const CFB_GAMES = [
-  ["2026-12-04", "18:00", "Jacksonville State", "Liberty", -13.5, 50.5, 410, -550, "", {"note": "Conference USA Championship"}],
-  ["2026-12-04", "19:00", "Louisiana Tech", "Georgia Southern", -3, 51.5, 136, -162, "", {"note": "Sun Belt Championship"}],
-  ["2026-12-04", "20:00", "Texas Tech", "Utah", -2.5, 61.5, 114, -135, "", {"venue": "AT&T Stadium, Arlington", "hfa": 0, "note": "Big 12 Championship — neutral site"}],
-  ["2026-12-04", "20:00", "San Diego State", "Boise State", -17.5, 57.5, 550, -800, "", {"note": "Pac-12 Championship"}],
-  ["2026-12-04", "21:00", "North Dakota State", "New Mexico", -7, 39.5, 230, -285, "", {"note": "Mountain West Championship"}],
-  ["2026-12-05", "12:00", "Wake Forest", "Miami", -3, 56.5, 136, -162, "", {"venue": "Bank of America Stadium, Charlotte", "hfa": 0, "note": "ACC Championship — neutral site"}],
-  ["2026-12-05", "12:00", "Toledo", "Buffalo", 7.5, 49.5, -290, 235, "", {"venue": "Ford Field, Detroit", "hfa": 0, "note": "MAC Championship — neutral site"}],
-  ["2026-12-05", "16:00", "Texas", "Georgia", -8.5, 43.5, 275, -345, "", {"venue": "Mercedes-Benz Stadium, Atlanta", "hfa": 0, "note": "SEC Championship — neutral site"}],
-  ["2026-12-05", "20:00", "North Texas", "UTSA", -6.5, 54.5, 215, -265, "", {"note": "American Championship"}],
-  ["2026-12-05", "20:00", "UCLA", "Indiana", -14, 38.5, 470, -650, "", {"venue": "Lucas Oil Stadium, Indianapolis", "hfa": 0, "adjAway": -5, "note": "Big Ten Championship — neutral site. UCLA starting a backup QB: model takes 5 points off UCLA"}],
+  ["2026-12-12", "15:00", "Navy", "Army", 2.5, 37.5, -142, 120, "CBS", {"hfa": 0, "note": "Army–Navy Game — neutral site"}],
+  ["2026-12-15", "17:30", "Kennesaw State", "Tulsa", -7, 53.5, 235, -290, "", {"hfa": 0, "note": "Salute to Veterans Bowl (Montgomery) — neutral site"}],
+  ["2026-12-15", "19:30", "South Alabama", "Fresno State", -5.5, 55.5, 180, -218, "", {"hfa": 0, "note": "Bowl game — neutral site"}],
+  ["2026-12-15", "21:00", "Buffalo", "North Texas", -11.5, 57.5, 340, -440, "", {"hfa": 0, "note": "Frisco Football Classic — neutral site"}],
+  ["2026-12-18", "11:00", "UConn", "Florida Atlantic", 3, 65.5, -155, 130, "", {"note": "Boca Raton Bowl — played at FAU's home stadium"}],
+  ["2026-12-18", "14:30", "Cincinnati", "Alabama", -13.5, 54.5, 390, -520, "", {"hfa": 0, "note": "Gasparilla Bowl (Tampa) — neutral site"}],
+  ["2026-12-18", "20:00", "Indiana", "BYU", -1.5, 43.5, 110, -130, "", {"note": "College Football Playoff first round — on campus"}],
+  ["2026-12-19", "12:00", "Iowa", "Tennessee", -4, 36.5, 164, -198, "", {"note": "College Football Playoff first round — on campus"}],
+  ["2026-12-19", "15:30", "Boise State", "Texas", -20.5, 51.5, 850, -1450, "", {"note": "College Football Playoff first round — on campus"}],
+  ["2026-12-19", "19:30", "Texas Tech", "Miami", -7, 64.5, 215, -265, "", {"note": "College Football Playoff first round — on campus"}],
 ];
 
 // NBA injury adjustments, applied to the team's ratings until the return date (pts per 100 possessions).
@@ -295,9 +295,9 @@ const LEAGUES = {
     cfg:{basePts:22.0, plays:62, regress:0.55, sdMargin:13.5, sdTotal:13.0, srScale:2.4, passScale:0.65, wModel:0.40, hfa:1.5, keys:[3,7]},
     footer:"Lines: DraftKings via ESPN, Dec 9. Byes: ARI, DAL. Vikings–Patriots is Thursday night. Team ratings do not account for injuries. Finished games drop off once they end.",
   },
-  cfb: { key:"cfb", label:"CFB", weekLabel:"Championship Week", dataDate:"2026-11-29", linesAt:"2026-12-03T16:57Z",
+  cfb: { key:"cfb", label:"CFB", weekLabel:"Army–Navy + Bowls", dataDate:"2026-12-06", linesAt:"2026-12-10T14:38Z",
     cfg:{basePts:28.0, plays:68, regress:0.40, sdMargin:15.5, sdTotal:15.0, srScale:2.5, passScale:0.65, wModel:0.30, hfa:2.5, keys:[3,7], calibrateTotals:true},
-    footer:"Lines: DraftKings via ESPN, Dec 3 at 11 AM CT. Team stats (EPA per play, success rate, pass EPA) through Nov 28. Conference title games at neutral sites get no home edge. UCLA is starting a backup QB; the model takes 5 points off UCLA. Finished games drop off once they end.",
+    footer:"Lines: DraftKings via ESPN, Dec 10. Team stats (EPA per play, success rate, pass EPA) through conference championship week. Army–Navy and bowl games at neutral sites get no home edge; College Football Playoff first-round games are on campus. Bowl lines can move a lot on opt-outs and transfers, which the model does not see. Finished games drop off once they end.",
   },
   nba: { key:"nba", label:"NBA", weekLabel:"Thu Dec 10", dataDate:"2026-12-07", linesAt:"2026-12-10T13:44Z",
     cfg:{basePts:115, plays:100, regress:0.85, sdMargin:12.5, sdTotal:18.0, wModel:0.40, hfa:2.0, keys:[], anchorTotals:false, wTotal:0.25},
