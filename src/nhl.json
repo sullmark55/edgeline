@@ -1,6 +1,6 @@
 {
  "label": "Thu Dec 10",
- "footer": "Beta. Lines from DraftKings via ESPN, Dec 10. Starting goalies from Daily Faceoff. Finished games drop off once they end.",
+ "footer": "Beta. Lines from DraftKings via ESPN, Dec 10 2:38 PM CT. Starting goalies from Daily Faceoff. Finished games drop off once they end.",
  "games": [
   [
    "2026-12-10",
@@ -9,18 +9,18 @@
    "BUF",
    1.5,
    6.5,
-   -118,
-   -102,
+   -130,
+   110,
    "",
    {
-    "plAway": 200,
-    "plHome": -245,
-    "over": -102,
-    "under": -118,
-    "gA": "Devon Levi",
+    "plAway": 190,
+    "plHome": -230,
+    "over": -112,
+    "under": -108,
+    "gA": "Tristan Jarry",
     "gH": "Colten Ellis",
-    "gsA": "Unconfirmed",
-    "gsH": "Unconfirmed"
+    "gsA": "Confirmed",
+    "gsH": "Confirmed"
    }
   ],
   [
@@ -30,14 +30,14 @@
    "MTL",
    -1.5,
    6.5,
-   136,
-   -162,
+   142,
+   -170,
    "",
    {
-    "plAway": -180,
-    "plHome": 150,
-    "over": -135,
-    "under": 114,
+    "plAway": -175,
+    "plHome": 145,
+    "over": -142,
+    "under": 120,
     "gA": "Ville Husso",
     "gH": "Jacob Fowler",
     "gsA": "Unconfirmed",
@@ -57,12 +57,12 @@
    {
     "plAway": -238,
     "plHome": 195,
-    "over": -125,
-    "under": 105,
+    "over": -118,
+    "under": -102,
     "gA": "Carter Hart",
     "gH": "Linus Ullmark",
-    "gsA": "Unconfirmed",
-    "gsH": "Unconfirmed"
+    "gsA": "Confirmed",
+    "gsH": "Confirmed"
    }
   ],
   [
@@ -72,17 +72,17 @@
    "TB",
    -1.5,
    5.5,
-   130,
-   -155,
+   140,
+   -166,
    "",
    {
-    "plAway": -205,
-    "plHome": 170,
+    "plAway": -185,
+    "plHome": 154,
     "over": -125,
     "under": 105,
-    "gA": "Jeremy Swayman",
+    "gA": "Michael DiPietro",
     "gH": "Andrei Vasilevskiy",
-    "gsA": "Unconfirmed",
+    "gsA": "Confirmed",
     "gsH": "Unconfirmed"
    }
   ],
@@ -93,18 +93,18 @@
    "FLA",
    -1.5,
    6.5,
-   154,
-   -185,
+   164,
+   -198,
    "",
    {
-    "plAway": -162,
-    "plHome": 136,
+    "plAway": -142,
+    "plHome": 120,
     "over": -110,
     "under": -110,
-    "gA": "Sergei Murashov",
+    "gA": "Arturs Silovs",
     "gH": "Jacob Markstrom",
-    "gsA": "Unconfirmed",
-    "gsH": "Unconfirmed"
+    "gsA": "Confirmed",
+    "gsH": "Confirmed"
    }
   ],
   [
@@ -113,19 +113,19 @@
    "CGY",
    "NYI",
    -1.5,
-   6.5,
-   145,
-   -175,
+   5.5,
+   150,
+   -180,
    "",
    {
-    "plAway": -180,
-    "plHome": 150,
-    "over": 114,
-    "under": -135,
+    "plAway": -175,
+    "plHome": 145,
+    "over": -130,
+    "under": 110,
     "gA": "Dustin Wolf",
     "gH": "Ilya Sorokin",
-    "gsA": "Unconfirmed",
-    "gsH": "Unconfirmed"
+    "gsA": "Confirmed",
+    "gsH": "Confirmed"
    }
   ],
   [
@@ -135,18 +135,18 @@
    "CBJ",
    1.5,
    5.5,
-   -148,
-   124,
+   -142,
+   120,
    "",
    {
-    "plAway": 170,
-    "plHome": -205,
-    "over": -125,
-    "under": 105,
-    "gA": "Jesper Wallstedt",
-    "gH": "Cam Talbot",
-    "gsA": "Unconfirmed",
-    "gsH": "Unconfirmed"
+    "plAway": 180,
+    "plHome": -218,
+    "over": -122,
+    "under": 102,
+    "gA": "Filip Gustavsson",
+    "gH": "Jet Greaves",
+    "gsA": "Confirmed",
+    "gsH": "Confirmed"
    }
   ],
   [
@@ -156,18 +156,18 @@
    "WPG",
    -1.5,
    6.5,
-   190,
-   -230,
+   185,
+   -225,
    "",
    {
     "plAway": -135,
     "plHome": 114,
-    "over": 114,
-    "under": -135,
-    "gA": "Spencer Knight",
-    "gH": "Stuart Skinner",
-    "gsA": "Unconfirmed",
-    "gsH": "Unconfirmed"
+    "over": 105,
+    "under": -125,
+    "gA": "Drew Commesso",
+    "gH": "Nico Daws",
+    "gsA": "Likely",
+    "gsH": "Confirmed"
    }
   ],
   [
@@ -187,8 +187,8 @@
     "under": -118,
     "gA": "Joel Hofer",
     "gH": "Karel Vejmelka",
-    "gsA": "Unconfirmed",
-    "gsH": "Unconfirmed"
+    "gsA": "Confirmed",
+    "gsH": "Likely"
    }
   ],
   [
@@ -209,7 +209,7 @@
     "gA": "Juuse Saros",
     "gH": "Leevi Merilainen",
     "gsA": "Unconfirmed",
-    "gsH": "Unconfirmed"
+    "gsH": "Likely"
    }
   ],
   [
@@ -219,21 +219,20 @@
    "SEA",
    1.5,
    6.5,
-   -180,
-   150,
+   -192,
+   160,
    "",
    {
-    "plAway": 130,
-    "plHome": -155,
-    "over": -122,
-    "under": 102,
+    "plAway": 124,
+    "plHome": -148,
+    "over": -125,
+    "under": 105,
     "gA": "Logan Thompson",
-    "gH": "Niklas Kokko",
-    "gsA": "Unconfirmed",
+    "gH": "Joey Daccord",
+    "gsA": "Likely",
     "gsH": "Unconfirmed"
    }
   ]
  ],
- "finals": {},
- "lockBefore": "18:00"
+ "finals": {}
 }
