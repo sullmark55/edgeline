@@ -299,7 +299,7 @@ const LEAGUES = {
     cfg:{regressGP:8, wShots:0.5, hfa:0.20, wModel:0.65, goaliePrior:600, maxGoals:12, tieBoost:1.35, wXG:0.75, otGoals:0.08},
     footer:"Beta. Lines from DraftKings via ESPN, Dec 11. Starting goalies from Daily Faceoff. Finished games drop off once they end.",
   },
-  cbb: { key:"cbb", label:"CBB", weekLabel:"Dec 11–12", dataDate:"2026-12-04", linesAt:"2026-12-11T13:39Z",
+  cbb: { key:"cbb", label:"CBB", weekLabel:"Dec 11–12", dataDate:"2026-12-11", linesAt:"2026-12-11T13:39Z",
     cfg:{basePts:70, plays:68, regress:1.0, sdMargin:10.5, sdGrow:0.12, sdTotal:12.0, wModel:0.35, bigStart:20, bigK:0.027, wTotal:0.33, hfa:3.2, keys:[]},
     footer:"Lines from DraftKings via ESPN, Dec 11. Games without a posted line are left off. Finished games drop off once they end.",
   },
