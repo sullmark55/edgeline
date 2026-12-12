@@ -1,6 +1,6 @@
 {
  "label": "Sat Dec 12",
- "footer": "Beta. Lines from DraftKings via ESPN, Dec 12. Starting goalies from Daily Faceoff. Finished games drop off once they end.",
+ "footer": "Beta. Lines from DraftKings via ESPN, Dec 12 4:53 PM CT. Starting goalies from Daily Faceoff. Finished games drop off once they end.",
  "games": [
   [
    "2026-12-12",
@@ -93,18 +93,18 @@
    "BUF",
    -1.5,
    6.5,
-   114,
-   -135,
+   110,
+   -130,
    "",
    {
     "plAway": -218,
     "plHome": 180,
-    "over": -142,
-    "under": 120,
+    "over": -148,
+    "under": 124,
     "gA": "Ville Husso",
-    "gH": "Colten Ellis",
+    "gH": "Ukko-Pekka Luukkonen",
     "gsA": "Unconfirmed",
-    "gsH": "Unconfirmed"
+    "gsH": "Likely"
    }
   ],
   [
@@ -118,14 +118,14 @@
    120,
    "",
    {
-    "plAway": 170,
-    "plHome": -205,
-    "over": 114,
-    "under": -135,
-    "gA": "Carter Hart",
+    "plAway": 180,
+    "plHome": -218,
+    "over": 110,
+    "under": -130,
+    "gA": "Adin Hill",
     "gH": "Anthony Stolarz",
     "gsA": "Unconfirmed",
-    "gsH": "Unconfirmed"
+    "gsH": "Confirmed"
    }
   ],
   [
@@ -145,8 +145,8 @@
     "under": -105,
     "gA": "Devon Levi",
     "gH": "Linus Ullmark",
-    "gsA": "Unconfirmed",
-    "gsH": "Unconfirmed"
+    "gsA": "Confirmed",
+    "gsH": "Confirmed"
    }
   ],
   [
@@ -166,7 +166,7 @@
     "under": 110,
     "gA": "Jacob Markstrom",
     "gH": "John Gibson",
-    "gsA": "Unconfirmed",
+    "gsA": "Confirmed",
     "gsH": "Unconfirmed"
    }
   ],
@@ -185,10 +185,10 @@
     "plHome": -142,
     "over": 100,
     "under": -120,
-    "gA": "Sebastian Cossa",
+    "gA": "Karel Vejmelka",
     "gH": "Spencer Knight",
     "gsA": "Unconfirmed",
-    "gsH": "Unconfirmed"
+    "gsH": "Likely"
    }
   ],
   [
@@ -208,8 +208,8 @@
     "under": 100,
     "gA": "Joel Hofer",
     "gH": "Jake Oettinger",
-    "gsA": "Unconfirmed",
-    "gsH": "Unconfirmed"
+    "gsA": "Confirmed",
+    "gsH": "Confirmed"
    }
   ],
   [
@@ -228,9 +228,9 @@
     "over": -125,
     "under": 105,
     "gA": "Logan Thompson",
-    "gH": "Scott Wedgewood",
+    "gH": "Ilya Nabokov",
     "gsA": "Unconfirmed",
-    "gsH": "Unconfirmed"
+    "gsH": "Likely"
    }
   ],
   [
@@ -240,17 +240,17 @@
    "LA",
    -1.5,
    6.5,
-   215,
-   -265,
+   210,
+   -258,
    "",
    {
-    "plAway": -112,
-    "plHome": -108,
+    "plAway": -115,
+    "plHome": -105,
     "over": 102,
     "under": -122,
-    "gA": "Leevi Merilainen",
-    "gH": "Darcy Kuemper",
-    "gsA": "Unconfirmed",
+    "gA": "Kevin Lankinen",
+    "gH": "Anton Forsberg",
+    "gsA": "Likely",
     "gsH": "Unconfirmed"
    }
   ],
@@ -261,21 +261,20 @@
    "SEA",
    1.5,
    6.5,
-   -155,
-   130,
+   -180,
+   150,
    "",
    {
-    "plAway": 154,
-    "plHome": -185,
+    "plAway": 140,
+    "plHome": -166,
     "over": -112,
     "under": -108,
     "gA": "Juuse Saros",
-    "gH": "Niklas Kokko",
+    "gH": "Philipp Grubauer",
     "gsA": "Unconfirmed",
-    "gsH": "Unconfirmed"
+    "gsH": "Likely"
    }
   ]
  ],
- "finals": {},
- "lockBefore": "18:00"
+ "finals": {}
 }
