@@ -82,12 +82,12 @@ const NBA_ROWS = [
 ];
 // tip times ET
 const NBA_GAMES = [
-  ["2026-12-13", "15:00", "BOS", "BKN", 8.5, 212.5, -310, 251, "Peacock"],
-  ["2026-12-13", "15:30", "TOR", "OKC", -4.5, 223.5, 155, -185, ""],
-  ["2026-12-13", "17:00", "DET", "IND", -1.5, 218.5, -104, -114, ""],
-  ["2026-12-13", "18:00", "HOU", "CHI", 10.5, 226.5, -448, 348, ""],
-  ["2026-12-13", "19:00", "LAC", "SAS", -6.5, 221.5, 196, -237, ""],
-  ["2026-12-13", "21:00", "NOP", "SAC", 4.5, 231.5, -166, 140, "Peacock"],
+  ["2026-12-13", "15:00", "BOS", "BKN", 8.5, 212.5, -324, 261, "Peacock"],
+  ["2026-12-13", "15:30", "TOR", "OKC", -5.5, 222.5, 164, -197, ""],
+  ["2026-12-13", "17:00", "DET", "IND", -1.5, 218.5, 103, -121, ""],
+  ["2026-12-13", "18:00", "HOU", "CHI", 10.5, 226.5, -440, 343, ""],
+  ["2026-12-13", "19:00", "LAC", "SAS", -7.5, 220.5, 228, -279, ""],
+  ["2026-12-13", "21:00", "NOP", "SAC", 4.5, 231.5, -179, 150, "Peacock"],
 ];
 const NBA_VENUES={NYK:"Madison Square Garden",MIN:"Target Center",CHI:"United Center",DEN:"Ball Arena",PHX:"Mortgage Matchup Center",ATL:"State Farm Arena",DAL:"American Airlines Center",CLE:"Rocket Arena",MIL:"Fiserv Forum",BOS:"TD Garden",CHA:"Spectrum Center",IND:"Gainbridge Fieldhouse",UTA:"Delta Center",GSW:"Chase Center",SAC:"Golden 1 Center",PHI:"Xfinity Mobile Arena",OKC:"Paycom Center",DET:"Little Caesars Arena",NYK:"Madison Square Garden",SAS:"Frost Bank Center",ORL:"Kia Center",WAS:"Capital One Arena",BKN:"Barclays Center",MIA:"Kaseya Center",TOR:"Scotiabank Arena",MEM:"FedExForum",NOP:"Smoothie King Center",HOU:"Toyota Center",LAL:"Crypto.com Arena",POR:"Moda Center",LAC:"Intuit Dome"};
 
@@ -95,25 +95,25 @@ const NBA_VENUES={NYK:"Madison Square Garden",MIN:"Target Center",CHI:"United Ce
 const CBB_ROWS = /*CBBROWS*/;
 // tip times ET. [date, time, away, home, homeSpread, total, mlAway, mlHome, tv, extra]; null moneyline = not posted
 const CBB_GAMES = [
-  ["2026-12-13", "12:00", "Alcorn State", "Florida Gulf Coast", -20.5, 152.5, 1780, -3600, ""],
-  ["2026-12-13", "12:00", "Western Carolina", "Virginia", -27.5, 148.5, 3800, -10000, ""],
+  ["2026-12-13", "12:00", "Alcorn State", "Florida Gulf Coast", -19.5, 154.5, 1560, -2900, ""],
+  ["2026-12-13", "12:00", "Western Carolina", "Virginia", -27.5, 148.5, 2700, -7800, ""],
   ["2026-12-13", "13:00", "Navy", "West Florida", -4.5, 133.5, 176, -215, ""],
-  ["2026-12-13", "13:00", "Radford", "Virginia Tech", -19.5, 144.5, 1780, -3600, ""],
-  ["2026-12-13", "13:00", "East Carolina", "App State", -5.5, 139.5, 188, -230, ""],
-  ["2026-12-13", "14:00", "Monmouth", "Robert Morris", 1.5, 136.5, -115, -105, ""],
+  ["2026-12-13", "13:00", "Radford", "Virginia Tech", -19.5, 142.5, 1560, -2900, ""],
+  ["2026-12-13", "13:00", "East Carolina", "App State", -4.5, 139.5, 180, -220, ""],
+  ["2026-12-13", "14:00", "Monmouth", "Robert Morris", 1.5, 137.5, -110, -110, ""],
   ["2026-12-13", "14:00", "USC", "Texas Tech", -5.5, 144.5, 200, -245, "", {"venue": "Dickies Arena, Fort Worth", "hfa": 0, "note": "Coast to Coast Challenge — neutral site"}],
-  ["2026-12-13", "14:00", "American", "Maryland Eastern Shore", 13.5, 130.5, null, null, ""],
-  ["2026-12-13", "14:00", "Alabama A&M", "Georgia", -29.5, 151.5, 4900, -10000, ""],
-  ["2026-12-13", "15:00", "LSU New Orleans", "Grambling State", -4.5, 146.5, 174, -213, ""],
-  ["2026-12-13", "15:00", "Coppin State", "West Virginia", -39.5, 135.5, null, null, ""],
-  ["2026-12-13", "15:00", "Abilene Christian", "Utah", -12.5, 140.5, 588, -810, ""],
-  ["2026-12-13", "15:30", "LSU", "Houston", -11.5, 145.5, 551, -750, "", {"venue": "Toyota Center, Houston", "hfa": 0, "note": "Houston Hoopfest — neutral site"}],
-  ["2026-12-13", "16:00", "Drexel", "NJIT", 4.5, 133.5, -188, 155, ""],
-  ["2026-12-13", "16:00", "Alabama State", "Auburn", -36.5, 144.5, null, null, ""],
-  ["2026-12-13", "16:00", "Lipscomb", "Eastern Kentucky", -1.5, 156.5, -109, -111, ""],
-  ["2026-12-13", "16:00", "Northeastern", "Vermont", -3.5, 148.5, 144, -175, ""],
-  ["2026-12-13", "16:00", "Eastern Washington", "Portland", -3.5, 155.5, 144, -175, ""],
-  ["2026-12-13", "16:30", "Texas State", "North Texas", 3.5, 133.5, -170, 140, ""],
+  ["2026-12-13", "14:00", "American", "Maryland Eastern Shore", 12.5, 131.5, -1000, 700, ""],
+  ["2026-12-13", "14:00", "Alabama A&M", "Georgia", -28.5, 150.5, 4900, -10000, ""],
+  ["2026-12-13", "15:00", "LSU New Orleans", "Grambling State", -4.5, 147.5, 164, -200, ""],
+  ["2026-12-13", "15:00", "Coppin State", "West Virginia", -38.5, 132.5, null, null, ""],
+  ["2026-12-13", "15:00", "Abilene Christian", "Utah", -12.5, 141.5, 588, -810, ""],
+  ["2026-12-13", "15:30", "LSU", "Houston", -10.5, 143.5, 507, -680, "", {"venue": "Toyota Center, Houston", "hfa": 0, "note": "Houston Hoopfest — neutral site"}],
+  ["2026-12-13", "16:00", "Drexel", "NJIT", 3.5, 134.5, -177, 146, ""],
+  ["2026-12-13", "16:00", "Alabama State", "Auburn", -36.5, 141.5, null, null, ""],
+  ["2026-12-13", "16:00", "Lipscomb", "Eastern Kentucky", 1.5, 159.5, -114, -106, ""],
+  ["2026-12-13", "16:00", "Northeastern", "Vermont", -3.5, 146.5, 144, -175, ""],
+  ["2026-12-13", "16:00", "Eastern Washington", "Portland", -3.5, 156.5, 129, -156, ""],
+  ["2026-12-13", "16:30", "Texas State", "North Texas", 3.5, 133.5, -177, null, ""],
   ["2026-12-13", "17:00", "UT Arlington", "Arkansas", -23.5, 156.5, 1920, -4000, ""],
   ["2026-12-13", "17:00", "North Dakota State", "Illinois State", -12.5, 148.5, 597, -820, ""],
   ["2026-12-13", "17:00", "Central Connecticut", "Loyola MD", 1.5, 129.5, -120, 100, ""],
@@ -286,10 +286,10 @@ const NHL_GOALIES = [
 // puck drop ET. [date, time, away, home, homePuckLine(-1.5/+1.5), total, mlAway, mlHome, tv, extra]
 // extra: plAway/plHome puck line prices, over/under prices, gA/gH starting goalies, gsA/gsH status (Confirmed/Likely/Unconfirmed)
 const NHL_GAMES = [
-  ["2026-12-13", "13:00", "BOS", "CAR", -1.5, 6.5, 310, -395, "", {"plAway": 130, "plHome": -155, "over": 102, "under": -122, "gA": "Jeremy Swayman", "gH": "Brandon Bussi", "gsA": "Unconfirmed", "gsH": "Unconfirmed"}],
+  ["2026-12-13", "13:00", "BOS", "CAR", -1.5, 6.5, 330, -425, "", {"plAway": 136, "plHome": -162, "over": -102, "under": -118, "gA": "Jeremy Swayman", "gH": "Brandon Bussi", "gsA": "Unconfirmed", "gsH": "Unconfirmed"}],
   ["2026-12-13", "18:00", "CBJ", "NYR", -1.5, 5.5, 120, -142, "", {"plAway": -218, "plHome": 180, "over": -135, "under": 114, "gA": "Cam Talbot", "gH": "Joonas Korpisalo", "gsA": "Unconfirmed", "gsH": "Unconfirmed"}],
-  ["2026-12-13", "19:00", "ANA", "TOR", -1.5, 6.5, 110, -130, "", {"plAway": -218, "plHome": 180, "over": -142, "under": 120, "gA": "Ville Husso", "gH": "Anthony Stolarz", "gsA": "Unconfirmed", "gsH": "Unconfirmed"}],
-  ["2026-12-13", "20:00", "TB", "STL", 1.5, 6.5, -130, 110, "", {"plAway": 190, "plHome": -230, "over": 105, "under": -125, "gA": "Andrei Vasilevskiy", "gH": "Joel Hofer", "gsA": "Unconfirmed", "gsH": "Unconfirmed"}],
+  ["2026-12-13", "19:00", "ANA", "TOR", -1.5, 6.5, 110, -130, "", {"plAway": -225, "plHome": 185, "over": -142, "under": 120, "gA": "Ville Husso", "gH": "Anthony Stolarz", "gsA": "Unconfirmed", "gsH": "Unconfirmed"}],
+  ["2026-12-13", "20:00", "TB", "STL", 1.5, 6.5, -125, 105, "", {"plAway": 200, "plHome": -245, "over": 105, "under": -125, "gA": "Andrei Vasilevskiy", "gH": "Joel Hofer", "gsA": "Unconfirmed", "gsH": "Unconfirmed"}],
 ];
 const NHL_VENUES={ANA:"Honda Center",BOS:"TD Garden",BUF:"KeyBank Center",CGY:"Scotiabank Saddledome",CAR:"Lenovo Center",CHI:"United Center",COL:"Ball Arena",CBJ:"Nationwide Arena",DAL:"American Airlines Center",DET:"Little Caesars Arena",EDM:"Rogers Place",FLA:"Amerant Bank Arena",LA:"Crypto.com Arena",MIN:"Grand Casino Arena",MTL:"Bell Centre",NSH:"Bridgestone Arena",NJ:"Prudential Center",NYI:"UBS Arena",NYR:"Madison Square Garden",OTT:"Canadian Tire Centre",PHI:"Xfinity Mobile Arena",PIT:"PPG Paints Arena",SJ:"SAP Center",SEA:"Climate Pledge Arena",STL:"Enterprise Center",TB:"Benchmark International Arena",TOR:"Scotiabank Arena",UTA:"Delta Center",VAN:"Rogers Arena",VGK:"T-Mobile Arena",WSH:"Capital One Arena",WPG:"Canada Life Centre"};
 
@@ -305,15 +305,15 @@ const LEAGUES = {
     cfg:{basePts:28.0, plays:68, regress:0.40, sdMargin:15.5, sdTotal:15.0, srScale:2.5, passScale:0.65, wModel:0.30, hfa:2.5, keys:[3,7], calibrateTotals:true},
     footer:"Lines: DraftKings via ESPN, Dec 10. Team stats (EPA per play, success rate, pass EPA) through conference championship week. Army–Navy and bowl games at neutral sites get no home edge; College Football Playoff first-round games are on campus. Bowl lines can move a lot on opt-outs and transfers, which the model does not see. Finished games drop off once they end.",
   },
-  nba: { key:"nba", label:"NBA", weekLabel:"Sun Dec 13", dataDate:"2026-12-07", linesAt:"2026-12-13T13:48Z",
+  nba: { key:"nba", label:"NBA", weekLabel:"Sun Dec 13", dataDate:"2026-12-07", linesAt:"2026-12-13T16:43Z",
     cfg:{basePts:115, plays:100, regress:0.85, sdMargin:12.5, sdTotal:18.0, wModel:0.40, hfa:2.0, keys:[], anchorTotals:false, wTotal:0.25},
     footer:"Lines from DraftKings via ESPN, Dec 13. Finished games drop off once they end.",
   },
-  nhl: { key:"nhl", label:"NHL", beta:true, weekLabel:"Sun Dec 13", dataDate:"2026-12-12", xgDate:"2026-11-23", linesAt:"2026-12-13T13:48Z",
+  nhl: { key:"nhl", label:"NHL", beta:true, weekLabel:"Sun Dec 13", dataDate:"2026-12-12", xgDate:"2026-11-23", linesAt:"2026-12-13T16:43Z",
     cfg:{regressGP:8, wShots:0.5, hfa:0.20, wModel:0.65, goaliePrior:600, maxGoals:12, tieBoost:1.35, wXG:0.75, otGoals:0.08},
     footer:"Beta. Lines from DraftKings via ESPN, Dec 13. Starting goalies from Daily Faceoff. Finished games drop off once they end.",
   },
-  cbb: { key:"cbb", label:"CBB", weekLabel:"Sun Dec 13", dataDate:"2026-12-11", linesAt:"2026-12-13T13:48Z",
+  cbb: { key:"cbb", label:"CBB", weekLabel:"Sun Dec 13", dataDate:"2026-12-11", linesAt:"2026-12-13T16:43Z",
     cfg:{basePts:70, plays:68, regress:1.0, sdMargin:10.5, sdGrow:0.12, sdTotal:12.0, wModel:0.35, bigStart:20, bigK:0.027, wTotal:0.33, hfa:3.2, keys:[]},
     footer:"Lines from DraftKings via ESPN, Dec 13. Games without a posted line are left off. Finished games drop off once they end.",
   },
