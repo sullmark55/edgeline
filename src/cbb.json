@@ -1,325 +1,128 @@
 {
-"label": "Sun Dec 13",
-"footer": "Lines from DraftKings via ESPN, Dec 13. Games without a posted line are left off. Finished games drop off once they end.",
-"games": [
-[
-"2026-12-13",
-"12:00",
-"Alcorn State",
-"Florida Gulf Coast",
--19.5,
-154.5,
-1560,
--2900,
-""
-],
-[
-"2026-12-13",
-"12:00",
-"Western Carolina",
-"Virginia",
--27.5,
-148.5,
-2700,
--7800,
-""
-],
-[
-"2026-12-13",
-"13:00",
-"Navy",
-"West Florida",
--4.5,
-133.5,
-176,
--215,
-""
-],
-[
-"2026-12-13",
-"13:00",
-"Radford",
-"Virginia Tech",
--19.5,
-142.5,
-1560,
--2900,
-""
-],
-[
-"2026-12-13",
-"13:00",
-"East Carolina",
-"App State",
--4.5,
-139.5,
-180,
--220,
-""
-],
-[
-"2026-12-13",
-"14:00",
-"Monmouth",
-"Robert Morris",
-1.5,
-137.5,
--110,
--110,
-""
-],
-[
-"2026-12-13",
-"14:00",
-"USC",
-"Texas Tech",
--5.5,
-144.5,
-200,
--245,
-"",
-{
-"venue": "Dickies Arena, Fort Worth",
-"hfa": 0,
-"note": "Coast to Coast Challenge \u2014 neutral site"
-}
-],
-[
-"2026-12-13",
-"14:00",
-"American",
-"Maryland Eastern Shore",
-12.5,
-131.5,
--1000,
-700,
-""
-],
-[
-"2026-12-13",
-"14:00",
-"Alabama A&M",
-"Georgia",
--28.5,
-150.5,
-4900,
--10000,
-""
-],
-[
-"2026-12-13",
-"15:00",
-"LSU New Orleans",
-"Grambling State",
--4.5,
-147.5,
-164,
--200,
-""
-],
-[
-"2026-12-13",
-"15:00",
-"Coppin State",
-"West Virginia",
--38.5,
-132.5,
-null,
-null,
-""
-],
-[
-"2026-12-13",
-"15:00",
-"Abilene Christian",
-"Utah",
--12.5,
-141.5,
-588,
--810,
-""
-],
-[
-"2026-12-13",
-"15:30",
-"LSU",
-"Houston",
--10.5,
-143.5,
-507,
--680,
-"",
-{
-"venue": "Toyota Center, Houston",
-"hfa": 0,
-"note": "Houston Hoopfest \u2014 neutral site"
-}
-],
-[
-"2026-12-13",
-"16:00",
-"Drexel",
-"NJIT",
-3.5,
-134.5,
--177,
-146,
-""
-],
-[
-"2026-12-13",
-"16:00",
-"Alabama State",
-"Auburn",
--36.5,
-141.5,
-null,
-null,
-""
-],
-[
-"2026-12-13",
-"16:00",
-"Lipscomb",
-"Eastern Kentucky",
-1.5,
-159.5,
--114,
--106,
-""
-],
-[
-"2026-12-13",
-"16:00",
-"Northeastern",
-"Vermont",
--3.5,
-146.5,
-144,
--175,
-""
-],
-[
-"2026-12-13",
-"16:00",
-"Eastern Washington",
-"Portland",
--3.5,
-156.5,
-129,
--156,
-""
-],
-[
-"2026-12-13",
-"16:30",
-"Texas State",
-"North Texas",
-3.5,
-133.5,
--177,
-null,
-""
-],
-[
-"2026-12-13",
-"17:00",
-"UT Arlington",
-"Arkansas",
--23.5,
-156.5,
-1920,
--4000,
-""
-],
-[
-"2026-12-13",
-"17:00",
-"North Dakota State",
-"Illinois State",
--12.5,
-148.5,
-597,
--820,
-""
-],
-[
-"2026-12-13",
-"17:00",
-"Central Connecticut",
-"Loyola MD",
-1.5,
-129.5,
--120,
-100,
-""
-],
-[
-"2026-12-13",
-"17:00",
-"Pepperdine",
-"Sacramento State",
-4.5,
-153.5,
--182,
-150,
-""
-],
-[
-"2026-12-13",
-"17:00",
-"Le Moyne",
-"Fairfield",
--6.5,
-140.5,
-197,
--241,
-""
-],
-[
-"2026-12-13",
-"18:00",
-"Western Illinois",
-"Iowa",
--33.5,
-132.5,
-null,
-null,
-""
-],
-[
-"2026-12-13",
-"18:00",
-"North Carolina Central",
-"Iowa State",
--40.5,
-136.5,
-null,
-null,
-""
-],
-[
-"2026-12-13",
-"19:00",
-"Loyola Marymount",
-"McNeese",
--3.5,
-145.5,
-120,
--146,
-""
-],
-[
-"2026-12-13",
-"20:00",
-"UCLA",
-"Washington",
-9.5,
-145.5,
--485,
-376,
-""
-]
-],
-"finals": {}
+ "label": "Mon Dec 14",
+ "footer": "Lines from DraftKings via ESPN, Dec 14. Games without a posted line are left off. Finished games drop off once they end.",
+ "finals": {},
+ "games": [
+  [
+   "2026-12-14",
+   "11:00",
+   "Queens",
+   "Sacred Heart",
+   5.5,
+   166.5,
+   -247,
+   201,
+   ""
+  ],
+  [
+   "2026-12-14",
+   "19:00",
+   "Towson",
+   "Howard",
+   1.5,
+   137.5,
+   -114,
+   -105,
+   ""
+  ],
+  [
+   "2026-12-14",
+   "19:00",
+   "Northwestern State",
+   "Tennessee Martin",
+   -9.5,
+   130.5,
+   365,
+   -469,
+   ""
+  ],
+  [
+   "2026-12-14",
+   "19:00",
+   "Stetson",
+   "Cincinnati",
+   -30.5,
+   147.5,
+   5900,
+   null,
+   ""
+  ],
+  [
+   "2026-12-14",
+   "19:30",
+   "Charleston",
+   "Belmont",
+   1.5,
+   154.5,
+   -115,
+   -105,
+   ""
+  ],
+  [
+   "2026-12-14",
+   "20:30",
+   "Winthrop",
+   "Wyoming",
+   -21.5,
+   160.5,
+   1700,
+   -3300,
+   ""
+  ],
+  [
+   "2026-12-14",
+   "21:00",
+   "Denver",
+   "Utah Tech",
+   -1.5,
+   145.5,
+   117,
+   -141,
+   ""
+  ],
+  [
+   "2026-12-14",
+   "21:00",
+   "Santa Clara",
+   "McNeese",
+   4.5,
+   153.5,
+   -200,
+   164,
+   ""
+  ],
+  [
+   "2026-12-14",
+   "21:00",
+   "Cal Baptist",
+   "UC Davis",
+   -3.5,
+   142.5,
+   128,
+   -155,
+   ""
+  ],
+  [
+   "2026-12-14",
+   "22:00",
+   "Arizona State",
+   "Oregon State",
+   -1.5,
+   154.5,
+   -101,
+   -119,
+   ""
+  ],
+  [
+   "2026-12-14",
+   "22:00",
+   "Northern Colorado",
+   "Stanford",
+   -21.5,
+   140.5,
+   2000,
+   -4500,
+   ""
+  ]
+ ]
 }
