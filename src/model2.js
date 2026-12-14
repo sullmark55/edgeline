@@ -101,15 +101,15 @@ const CBB_ROWS = /*CBBROWS*/;
 // tip times ET. [date, time, away, home, homeSpread, total, mlAway, mlHome, tv, extra]; null moneyline = not posted
 const CBB_GAMES = [
   ["2026-12-14", "11:00", "Queens", "Sacred Heart", 5.5, 166.5, -247, 201, ""],
-  ["2026-12-14", "19:00", "Towson", "Howard", 1.5, 137.5, -114, -105, ""],
-  ["2026-12-14", "19:00", "Northwestern State", "Tennessee Martin", -9.5, 130.5, 365, -469, ""],
-  ["2026-12-14", "19:00", "Stetson", "Cincinnati", -30.5, 147.5, 5900, null, ""],
-  ["2026-12-14", "19:30", "Charleston", "Belmont", 1.5, 154.5, -115, -105, ""],
-  ["2026-12-14", "20:30", "Winthrop", "Wyoming", -21.5, 160.5, 1700, -3300, ""],
-  ["2026-12-14", "21:00", "Denver", "Utah Tech", -1.5, 145.5, 117, -141, ""],
-  ["2026-12-14", "21:00", "Santa Clara", "McNeese", 4.5, 153.5, -200, 164, ""],
-  ["2026-12-14", "21:00", "Cal Baptist", "UC Davis", -3.5, 142.5, 128, -155, ""],
-  ["2026-12-14", "22:00", "Arizona State", "Oregon State", -1.5, 154.5, -101, -119, ""],
+  ["2026-12-14", "19:00", "Towson", "Howard", 1.5, 136.5, -119, -101, ""],
+  ["2026-12-14", "19:00", "Northwestern State", "Tennessee Martin", -8.5, 131.5, 353, -452, ""],
+  ["2026-12-14", "19:00", "Stetson", "Cincinnati", -29.5, 147.5, 5900, null, ""],
+  ["2026-12-14", "19:30", "Charleston", "Belmont", 1.5, 152.5, -110, -110, ""],
+  ["2026-12-14", "20:30", "Winthrop", "Wyoming", -22.5, 162.5, 1860, -3800, ""],
+  ["2026-12-14", "21:00", "Denver", "Utah Tech", -1.5, 145.5, 111, -134, ""],
+  ["2026-12-14", "21:00", "Santa Clara", "McNeese", 3.5, 153.5, -183, 151, ""],
+  ["2026-12-14", "21:00", "Cal Baptist", "UC Davis", -2.5, 142.5, 128, -155, ""],
+  ["2026-12-14", "22:00", "Arizona State", "Oregon State", -1.5, 155.5, -113, -107, ""],
   ["2026-12-14", "22:00", "Northern Colorado", "Stanford", -21.5, 140.5, 2000, -4500, ""],
 ];
 
@@ -302,7 +302,7 @@ const LEAGUES = {
     cfg:{regressGP:8, wShots:0.5, hfa:0.20, wModel:0.65, goaliePrior:600, maxGoals:12, tieBoost:1.35, wXG:0.75, otGoals:0.08},
     footer:"Beta. Lines from DraftKings via ESPN, Dec 14. Starting goalies from daily.hockey and NHL.com (Daily Faceoff unavailable). Finished games drop off once they end.",
   },
-  cbb: { key:"cbb", label:"CBB", weekLabel:"Mon Dec 14", dataDate:"2026-12-11", linesAt:"2026-12-14T13:45Z",
+  cbb: { key:"cbb", label:"CBB", weekLabel:"Mon Dec 14", dataDate:"2026-12-11", linesAt:"2026-12-14T16:37Z",
     cfg:{basePts:70, plays:68, regress:1.0, sdMargin:10.5, sdGrow:0.12, sdTotal:12.0, wModel:0.35, bigStart:20, bigK:0.027, wTotal:0.33, hfa:3.2, keys:[]},
     footer:"Lines from DraftKings via ESPN, Dec 14. Games without a posted line are left off. Finished games drop off once they end.",
   },
