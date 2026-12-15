@@ -1,128 +1,443 @@
 {
- "label": "Mon Dec 14",
- "footer": "Lines from DraftKings via ESPN, Dec 14. Games without a posted line are left off. Finished games drop off once they end.",
- "finals": {},
+ "label": "Tue Dec 15",
+ "footer": "Lines from DraftKings via ESPN, Dec 15. Games without a posted line are left off. Finished games drop off once they end.",
  "games": [
   [
-   "2026-12-14",
-   "11:00",
-   "Queens",
-   "Sacred Heart",
-   5.5,
-   166.5,
-   -247,
-   201,
-   ""
+   "2026-12-15",
+   "17:00",
+   "Siena",
+   "Monmouth",
+   6.5,
+   167.5,
+   -264,
+   215,
+   "FloCollege"
   ],
   [
-   "2026-12-14",
-   "19:00",
-   "Towson",
-   "Howard",
+   "2026-12-15",
+   "17:00",
+   "North Alabama",
+   "Morehead State",
    1.5,
-   136.5,
-   -119,
-   -101,
-   ""
+   151.5,
+   -122,
+   101,
+   "ESPN+"
   ],
   [
-   "2026-12-14",
+   "2026-12-15",
+   "18:00",
+   "Stony Brook",
+   "Ohio State",
+   -19.5,
+   143.5,
+   1700,
+   -3300,
+   "BTN"
+  ],
+  [
+   "2026-12-15",
    "19:00",
-   "Northwestern State",
-   "Tennessee Martin",
+   "Northern Kentucky",
+   "East Tennessee State",
+   -6.5,
+   144.5,
+   251,
+   -313,
+   "ESPN+"
+  ],
+  [
+   "2026-12-15",
+   "19:00",
+   "Indiana State",
+   "Illinois Chicago",
+   -11.5,
+   139.5,
+   564,
+   -770,
+   "ESPN+"
+  ],
+  [
+   "2026-12-15",
+   "19:00",
+   "Iona",
+   "Charlotte",
+   -13.5,
+   134.5,
+   730,
+   -1060,
+   "ESPN+"
+  ],
+  [
+   "2026-12-15",
+   "19:00",
+   "Delaware",
+   "Duquesne",
    -8.5,
-   131.5,
-   353,
-   -452,
-   ""
+   135.5,
+   284,
+   -357,
+   "ESPN+"
   ],
   [
-   "2026-12-14",
+   "2026-12-15",
    "19:00",
-   "Stetson",
-   "Cincinnati",
-   -29.5,
-   147.5,
-   5900,
-   null,
-   ""
-  ],
-  [
-   "2026-12-14",
-   "19:30",
-   "Charleston",
-   "Belmont",
-   1.5,
-   152.5,
-   -110,
-   -110,
-   ""
-  ],
-  [
-   "2026-12-14",
-   "20:30",
-   "Winthrop",
-   "Wyoming",
+   "UNC Greensboro",
+   "Seton Hall",
    -22.5,
-   162.5,
-   1860,
-   -3800,
-   ""
-  ],
-  [
-   "2026-12-14",
-   "21:00",
-   "Denver",
-   "Utah Tech",
-   -1.5,
-   145.5,
-   111,
-   -134,
-   ""
-  ],
-  [
-   "2026-12-14",
-   "21:00",
-   "Santa Clara",
-   "McNeese",
-   3.5,
-   153.5,
-   -183,
-   151,
-   ""
-  ],
-  [
-   "2026-12-14",
-   "21:00",
-   "Cal Baptist",
-   "UC Davis",
-   -2.5,
-   142.5,
-   128,
-   -155,
-   ""
-  ],
-  [
-   "2026-12-14",
-   "22:00",
-   "Arizona State",
-   "Oregon State",
-   -1.5,
-   155.5,
-   -113,
-   -107,
-   ""
-  ],
-  [
-   "2026-12-14",
-   "22:00",
-   "Northern Colorado",
-   "Stanford",
-   -21.5,
-   140.5,
+   135.5,
    2000,
    -4500,
+   "ESPN+"
+  ],
+  [
+   "2026-12-15",
+   "19:00",
+   "Youngstown State",
+   "Ole Miss",
+   -26.5,
+   146.5,
+   4000,
+   -10000,
+   "SECN+"
+  ],
+  [
+   "2026-12-15",
+   "19:00",
+   "Delaware State",
+   "UConn",
+   -42.5,
+   139.5,
+   null,
+   null,
+   "truTV"
+  ],
+  [
+   "2026-12-15",
+   "19:00",
+   "North Carolina Central",
+   "High Point",
+   -31.5,
+   146.5,
+   null,
+   null,
+   "ESPN+"
+  ],
+  [
+   "2026-12-15",
+   "19:00",
+   "Central Connecticut",
+   "VCU",
+   -28.5,
+   138.5,
+   4500,
+   -10000,
+   "ESPN+"
+  ],
+  [
+   "2026-12-15",
+   "19:00",
+   "North Carolina",
+   "NC State",
+   -1.5,
+   151.5,
+   -104,
+   -116,
+   "ESPN2",
+   {
+    "venue": "First Horizon Coliseum, Greensboro",
+    "hfa": 0,
+    "note": "Tobacco Road Classic — neutral site"
+   }
+  ],
+  [
+   "2026-12-15",
+   "19:00",
+   "UT Rio Grande Valley",
+   "Dayton",
+   -12.5,
+   140.5,
+   576,
+   -790,
+   "ESPN+"
+  ],
+  [
+   "2026-12-15",
+   "19:00",
+   "Drexel",
+   "Pittsburgh",
+   -20.5,
+   136.5,
+   1860,
+   -3800,
+   "ACCNX"
+  ],
+  [
+   "2026-12-15",
+   "19:00",
+   "Campbell",
+   "Duke",
+   -32.5,
+   150.5,
+   null,
+   null,
+   "ACCN"
+  ],
+  [
+   "2026-12-15",
+   "19:30",
+   "Incarnate Word",
+   "Texas Tech",
+   -35.5,
+   138.5,
+   null,
+   null,
+   "ESPN+"
+  ],
+  [
+   "2026-12-15",
+   "19:30",
+   "East Texas A&M",
+   "Central Arkansas",
+   -12.5,
+   143.5,
+   630,
+   -880,
+   "ESPN+"
+  ],
+  [
+   "2026-12-15",
+   "19:30",
+   "Mississippi Valley State",
+   "Mississippi State",
+   -32.5,
+   146.5,
+   null,
+   null,
+   "SECN+"
+  ],
+  [
+   "2026-12-15",
+   "20:00",
+   "Milwaukee",
+   "Little Rock",
+   -3.5,
+   150.5,
+   152,
+   -185,
+   "ESPN+"
+  ],
+  [
+   "2026-12-15",
+   "20:00",
+   "Drake",
+   "Evansville",
+   3.5,
+   143.5,
+   -168,
+   139,
+   "ESPN+"
+  ],
+  [
+   "2026-12-15",
+   "20:00",
+   "Jackson State",
+   "Tulsa",
+   -24.5,
+   146.5,
+   2600,
+   -7000,
+   "ESPN+"
+  ],
+  [
+   "2026-12-15",
+   "20:00",
+   "Middle Tennessee",
+   "Auburn",
+   -22.5,
+   144.5,
+   2100,
+   -4600,
+   "SECN+",
+   {
+    "venue": "Von Braun Center, Huntsville",
+    "hfa": 0,
+    "note": "Huntsville, AL — neutral site"
+   }
+  ],
+  [
+   "2026-12-15",
+   "20:00",
+   "UC San Diego",
+   "St. Thomas",
+   -5.5,
+   156.5,
+   203,
+   -250,
    ""
+  ],
+  [
+   "2026-12-15",
+   "20:00",
+   "Morgan State",
+   "Maryland",
+   -31.5,
+   150.5,
+   null,
+   null,
+   "BTN"
+  ],
+  [
+   "2026-12-15",
+   "20:00",
+   "Florida A&M",
+   "Saint Louis",
+   -40.5,
+   159.5,
+   null,
+   null,
+   "ESPN+"
+  ],
+  [
+   "2026-12-15",
+   "20:00",
+   "Mount St. Mary's",
+   "Creighton",
+   -32.5,
+   151.5,
+   null,
+   null,
+   "ESPN+"
+  ],
+  [
+   "2026-12-15",
+   "20:30",
+   "Pacific",
+   "New Mexico State",
+   -1.5,
+   135.5,
+   -101,
+   -119,
+   "ESPN+"
+  ],
+  [
+   "2026-12-15",
+   "20:45",
+   "Sam Houston",
+   "Nebraska Omaha",
+   5.5,
+   151.5,
+   -217,
+   178,
+   ""
+  ],
+  [
+   "2026-12-15",
+   "21:00",
+   "Mercer",
+   "New Mexico",
+   -21.5,
+   162.5,
+   2000,
+   -4400,
+   ""
+  ],
+  [
+   "2026-12-15",
+   "21:00",
+   "Weber State",
+   "BYU",
+   -33.5,
+   170.5,
+   null,
+   null,
+   "ESPN+"
+  ],
+  [
+   "2026-12-15",
+   "21:00",
+   "Clemson",
+   "South Carolina",
+   -3.5,
+   134.5,
+   134,
+   -162,
+   "ESPN2"
+  ],
+  [
+   "2026-12-15",
+   "21:00",
+   "Cal Poly",
+   "Colorado",
+   -16.5,
+   156.5,
+   1160,
+   -1900,
+   "ESPN+"
+  ],
+  [
+   "2026-12-15",
+   "21:00",
+   "Gardner Webb",
+   "Wake Forest",
+   -28.5,
+   149.5,
+   4000,
+   -10000,
+   "ACCN"
+  ],
+  [
+   "2026-12-15",
+   "22:00",
+   "Austin Peay",
+   "Seattle",
+   -14.5,
+   145.5,
+   770,
+   -1120,
+   "ESPN+"
   ]
- ]
+ ],
+ "finals": {
+  "Queens|Sacred Heart": [
+   89,
+   85
+  ],
+  "Northwestern State|Tennessee Martin": [
+   72,
+   65
+  ],
+  "Stetson|Cincinnati": [
+   64,
+   89
+  ],
+  "Charleston|Belmont": [
+   74,
+   81
+  ],
+  "Winthrop|Wyoming": [
+   79,
+   88
+  ],
+  "Denver|Utah Tech": [
+   78,
+   89
+  ],
+  "Santa Clara|McNeese": [
+   84,
+   86
+  ],
+  "Cal Baptist|UC Davis": [
+   53,
+   71
+  ],
+  "Arizona State|Oregon State": [
+   81,
+   83
+  ],
+  "Northern Colorado|Stanford": [
+   80,
+   92
+  ]
+ }
 }
