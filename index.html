@@ -754,7 +754,7 @@ const NHL_GOALIES = [
 // extra: plAway/plHome puck line prices, over/under prices, gA/gH starting goalies, gsA/gsH status (Confirmed/Likely/Unconfirmed)
 const NHL_GAMES = [
   ["2026-12-15", "19:00", "CAR", "CBJ", 1.5, 6.5, -250, 205, "", {"plAway": 105, "plHome": -125, "over": 110, "under": -130, "gA": "Pyotr Kochetkov", "gH": "Jet Greaves", "gsA": "Unconfirmed", "gsH": "Unconfirmed"}],
-  ["2026-12-15", "19:00", "FLA", "BOS", -1.5, 6.5, 102, -122, "", {"plAway": -245, "plHome": 200, "over": -102, "under": -118, "gA": "Akira Schmid", "gH": "Jeremy Swayman", "gsA": "Unconfirmed", "gsH": "Unconfirmed"}],
+  ["2026-12-15", "19:00", "FLA", "BOS", -1.5, 6.5, 102, -122, "", {"plAway": -245, "plHome": 200, "over": -102, "under": -118, "gA": "Jacob Markstrom", "gH": "Jeremy Swayman", "gsA": "Confirmed", "gsH": "Unconfirmed"}],
   ["2026-12-15", "19:00", "TB", "PIT", 1.5, 6.5, -130, 110, "", {"plAway": 190, "plHome": -230, "over": 110, "under": -130, "gA": "Andrei Vasilevskiy", "gH": "Sergei Murashov", "gsA": "Unconfirmed", "gsH": "Unconfirmed"}],
   ["2026-12-15", "19:00", "NYR", "NJ", -1.5, 6.5, 180, -218, "", {"plAway": -135, "plHome": 114, "over": 100, "under": -120, "gA": "Dylan Garand", "gH": "Connor Hellebuyck", "gsA": "Unconfirmed", "gsH": "Unconfirmed"}],
   ["2026-12-15", "19:00", "CGY", "BUF", -1.5, 6.5, 136, -162, "", {"plAway": -192, "plHome": 160, "over": 102, "under": -122, "gA": "Devin Cooley", "gH": "Colten Ellis", "gsA": "Unconfirmed", "gsH": "Unconfirmed"}],
@@ -785,7 +785,7 @@ const LEAGUES = {
   },
   nhl: { key:"nhl", label:"NHL", beta:true, weekLabel:"Tue Dec 15", dataDate:"2026-12-15", xgDate:"2026-11-23", linesAt:"2026-12-15T13:52Z",
     cfg:{regressGP:8, wShots:0.5, hfa:0.20, wModel:0.65, goaliePrior:600, maxGoals:12, tieBoost:1.35, wXG:0.75, otGoals:0.08},
-    footer:"Beta. Lines from DraftKings via ESPN, Dec 15. Starting goalies from Daily Faceoff. Finished games drop off once they end.",
+    footer:"Beta. Lines from DraftKings via ESPN, Dec 15. Starting goalies from Daily Faceoff (FLA: Florida Hockey Now). Finished games drop off once they end.",
   },
   cbb: { key:"cbb", label:"CBB", weekLabel:"Tue Dec 15", dataDate:"2026-12-11", linesAt:"2026-12-15T13:52Z",
     cfg:{basePts:70, plays:68, regress:1.0, sdMargin:10.5, sdGrow:0.12, sdTotal:12.0, wModel:0.35, bigStart:20, bigK:0.027, wTotal:0.33, hfa:3.2, keys:[]},
