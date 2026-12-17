@@ -1,632 +1,338 @@
 {
- "label": "Wed Dec 16",
- "footer": "Lines from DraftKings via ESPN, Dec 16. Games without a posted line are left off. Finished games drop off once they end.",
+ "label": "Thu Dec 17",
+ "footer": "Lines from DraftKings via ESPN (Jackson State–Oklahoma from Bleacher Nation), Dec 17. Games without a posted line are left off. Finished games drop off once they end.",
  "games": [
   [
-   "2026-12-16",
+   "2026-12-17",
    "18:00",
-   "Norfolk State",
-   "Columbia",
-   -10.5,
-   143.5,
-   458,
-   -610,
-   "ESPN+"
-  ],
-  [
-   "2026-12-16",
-   "18:00",
-   "Alabama State",
-   "West Florida",
-   -3.5,
-   139.5,
-   146,
-   -177,
-   "ESPN+"
-  ],
-  [
-   "2026-12-16",
-   "18:00",
-   "West Georgia",
-   "Georgia",
-   -29.5,
-   161.5,
-   null,
-   null,
-   "SECN"
-  ],
-  [
-   "2026-12-16",
-   "18:30",
-   "Saint Peter's",
-   "Rutgers",
-   -22.5,
-   135.5,
-   2100,
-   -4900,
-   "BTN"
-  ],
-  [
-   "2026-12-16",
-   "18:30",
-   "Dartmouth",
-   "Temple",
-   -10.5,
-   151.5,
-   399,
-   -518,
-   "ESPN+"
-  ],
-  [
-   "2026-12-16",
-   "18:30",
-   "Tennessee Martin",
-   "Penn State",
-   -8.5,
-   147.5,
-   281,
-   -353,
-   "B1G+"
-  ],
-  [
-   "2026-12-16",
-   "18:30",
-   "Akron",
-   "Buffalo",
-   4.5,
-   141.5,
-   -182,
-   150,
-   "ESPN+"
-  ],
-  [
-   "2026-12-16",
-   "18:30",
-   "Sacred Heart",
-   "Georgetown",
-   -22.5,
-   162.5,
-   2100,
-   -5000,
-   "ESPN+"
-  ],
-  [
-   "2026-12-16",
-   "19:00",
-   "Oakland",
-   "Toledo",
-   -5.5,
-   153.5,
-   186,
-   -227,
-   "ESPN+"
-  ],
-  [
-   "2026-12-16",
-   "19:00",
-   "Stetson",
-   "Wright State",
-   -17.5,
-   148.5,
-   1240,
-   -2100,
-   "ESPN+"
-  ],
-  [
-   "2026-12-16",
-   "19:00",
-   "UNC Asheville",
-   "Queens",
+   "Illinois State",
+   "Murray State",
    -9.5,
-   164.5,
-   324,
-   -412,
-   "ESPN+"
-  ],
-  [
-   "2026-12-16",
-   "19:00",
-   "Northern Arizona",
-   "West Virginia",
-   -28.5,
-   135.5,
-   null,
-   null,
-   "ESPN+"
-  ],
-  [
-   "2026-12-16",
-   "19:00",
-   "Florida International",
-   "UCF",
-   -17.5,
-   167.5,
-   1240,
-   -2100,
-   "ESPN+"
-  ],
-  [
-   "2026-12-16",
-   "19:00",
-   "Alcorn State",
-   "Miami",
-   -47.5,
-   160.5,
-   null,
-   null,
-   "ACCNX"
-  ],
-  [
-   "2026-12-16",
-   "19:00",
-   "Longwood",
-   "Elon",
-   -2.5,
-   156.5,
-   110,
-   -133,
-   ""
-  ],
-  [
-   "2026-12-16",
-   "19:00",
-   "Maryland Eastern Shore",
-   "Saint Joseph's",
-   -27.5,
-   133.5,
-   4100,
-   -10000,
-   ""
-  ],
-  [
-   "2026-12-16",
-   "19:00",
-   "Old Dominion",
-   "Marshall",
-   -2.5,
-   140.5,
-   109,
-   -132,
-   ""
-  ],
-  [
-   "2026-12-16",
-   "19:00",
-   "Georgia State",
-   "James Madison",
-   -7.5,
-   148.5,
-   280,
-   -351,
-   ""
-  ],
-  [
-   "2026-12-16",
-   "19:00",
-   "Coastal Carolina",
-   "Georgia Southern",
-   -2.5,
-   153.5,
-   121,
-   -146,
-   ""
-  ],
-  [
-   "2026-12-16",
-   "19:00",
-   "Charleston Southern",
-   "North Florida",
-   -3.5,
-   163.5,
-   137,
-   -166,
-   ""
-  ],
-  [
-   "2026-12-16",
-   "19:00",
-   "Albany",
-   "St. Bonaventure",
-   -20.5,
-   142.5,
-   1620,
-   -3100,
-   ""
-  ],
-  [
-   "2026-12-16",
-   "19:00",
-   "Miami (OH)",
-   "Bowling Green",
-   1.5,
-   156.5,
-   -133,
-   110,
-   ""
-  ],
-  [
-   "2026-12-16",
-   "19:00",
-   "Ohio",
-   "Ball State",
-   4.5,
-   150.5,
-   -201,
-   165,
-   ""
-  ],
-  [
-   "2026-12-16",
-   "19:00",
-   "Canisius",
-   "Syracuse",
-   -31.5,
-   143.5,
-   null,
-   null,
-   ""
-  ],
-  [
-   "2026-12-16",
-   "19:00",
-   "Jacksonville",
-   "Florida State",
-   -23.5,
-   157.5,
-   2300,
-   -5800,
-   "ACCN"
-  ],
-  [
-   "2026-12-16",
-   "19:00",
-   "Alabama",
-   "South Florida",
-   7.5,
-   176.5,
-   -320,
-   257,
+   152.5,
+   341,
+   -436,
    "ESPN2"
   ],
   [
-   "2026-12-16",
+   "2026-12-17",
    "19:00",
-   "USC Upstate",
-   "Butler",
-   -22.5,
-   155.5,
-   2300,
-   -5500,
-   ""
-  ],
-  [
-   "2026-12-16",
-   "19:30",
-   "South Carolina State",
-   "Chattanooga",
-   -13.5,
-   146.5,
-   670,
-   -940,
-   ""
-  ],
-  [
-   "2026-12-16",
-   "19:30",
-   "Lipscomb",
-   "Western Kentucky",
-   -14.5,
-   162.5,
-   830,
-   -1220,
-   ""
-  ],
-  [
-   "2026-12-16",
-   "20:00",
-   "Winthrop",
-   "North Texas",
-   -14.5,
-   157.5,
-   830,
-   -1240,
-   ""
-  ],
-  [
-   "2026-12-16",
-   "20:00",
-   "Bellarmine",
-   "Southern Indiana",
-   2.5,
-   138.5,
-   -146,
-   121,
-   ""
-  ],
-  [
-   "2026-12-16",
-   "20:00",
-   "Mercyhurst",
-   "Northwestern",
-   -16.5,
-   132.5,
-   1060,
-   -1700,
-   ""
-  ],
-  [
-   "2026-12-16",
-   "20:00",
-   "Oral Roberts",
-   "Oklahoma State",
-   -24.5,
-   155.5,
-   2600,
-   -7000,
-   ""
-  ],
-  [
-   "2026-12-16",
-   "20:00",
-   "UL Monroe",
-   "Louisiana",
-   -8.5,
+   "Coppin State",
+   "Liberty",
+   -21.5,
    134.5,
-   330,
-   -420,
+   1740,
+   -3500,
    ""
   ],
   [
-   "2026-12-16",
-   "20:00",
-   "South Alabama",
-   "Arkansas State",
-   -6.5,
-   159.5,
-   234,
-   -290,
+   "2026-12-17",
+   "19:00",
+   "Manhattan",
+   "Wagner",
+   -1.5,
+   136.5,
+   -102,
+   -118,
    ""
   ],
   [
-   "2026-12-16",
-   "20:00",
-   "Morehead State",
-   "Tennessee",
-   -31.5,
-   142.5,
+   "2026-12-17",
+   "19:00",
+   "Mount St. Mary's",
+   "Nebraska",
+   -34.5,
+   144.5,
+   null,
+   null,
+   "BTN"
+  ],
+  [
+   "2026-12-17",
+   "19:00",
+   "Holy Cross",
+   "Texas A&M",
+   -41.5,
+   161.5,
    null,
    null,
    "SECN"
   ],
   [
-   "2026-12-16",
-   "20:30",
-   "San Francisco",
-   "Texas State",
-   -8.5,
-   137.5,
-   321,
-   -408,
+   "2026-12-17",
+   "19:30",
+   "Middle Tennessee",
+   "UAB",
+   -5.5,
+   149.5,
+   181,
+   -221,
    ""
   ],
   [
-   "2026-12-16",
-   "20:30",
-   "Texas Southern",
-   "Minnesota",
-   -30.5,
+   "2026-12-17",
+   "20:00",
+   "Green Bay",
+   "North Dakota",
+   -1.5,
+   148.5,
+   -106,
+   -114,
+   ""
+  ],
+  [
+   "2026-12-17",
+   "20:00",
+   "North Carolina A&T",
+   "Howard",
+   -6.5,
+   144.5,
+   219,
+   -271,
+   ""
+  ],
+  [
+   "2026-12-17",
+   "20:00",
+   "Grambling State",
+   "Duke",
+   -35.5,
    147.5,
-   null,
-   null,
-   "BTN"
-  ],
-  [
-   "2026-12-16",
-   "20:30",
-   "Louisiana Tech",
-   "Troy",
-   2.5,
-   134.5,
-   -145,
-   120,
-   "ESPN+"
-  ],
-  [
-   "2026-12-16",
-   "21:00",
-   "Utah Valley",
-   "Boise State",
-   -16.5,
-   161.5,
-   1020,
-   -1620,
-   ""
-  ],
-  [
-   "2026-12-16",
-   "21:00",
-   "LIU",
-   "Louisville",
-   -34.5,
-   151.5,
    null,
    null,
    "ACCN"
   ],
   [
-   "2026-12-16",
-   "21:00",
-   "Portland",
-   "Utah",
-   -10.5,
-   149.5,
-   452,
-   -596,
+   "2026-12-17",
+   "20:30",
+   "Nicholls",
+   "Houston Christian",
+   -9.5,
+   143.5,
+   349,
+   -446,
    ""
   ],
   [
-   "2026-12-16",
+   "2026-12-17",
    "21:00",
-   "Memphis",
-   "Texas",
-   -15.5,
-   161.5,
-   920,
-   -1400,
-   "ESPN2"
-  ],
-  [
-   "2026-12-16",
-   "22:30",
-   "Southern",
-   "Oregon",
-   -29.5,
-   155.5,
-   4700,
+   "Bethune Cookman",
+   "Iowa",
+   -26.5,
+   140.5,
+   4300,
    -10000,
    "BTN"
+  ],
+  [
+   "2026-12-17",
+   "21:00",
+   "Jackson State",
+   "Oklahoma",
+   -27.5,
+   144.5,
+   null,
+   null,
+   "SECN"
+  ],
+  [
+   "2026-12-17",
+   "21:00",
+   "Idaho State",
+   "UC Davis",
+   -5.5,
+   146.5,
+   185,
+   -226,
+   ""
+  ],
+  [
+   "2026-12-17",
+   "21:30",
+   "Cleveland State",
+   "Oregon State",
+   -21.5,
+   158.5,
+   2000,
+   -4500,
+   ""
   ]
  ],
  "finals": {
-  "Campbell|Duke": [
-   69,
-   80
+  "Norfolk State|Columbia": [
+   77,
+   89
   ],
-  "Delaware State|UConn": [
-   54,
+  "West Georgia|Georgia": [
+   71,
+   90
+  ],
+  "Saint Peter's|Rutgers": [
+   67,
+   85
+  ],
+  "Dartmouth|Temple": [
+   66,
+   81
+  ],
+  "Tennessee Martin|Penn State": [
+   67,
+   85
+  ],
+  "Akron|Buffalo": [
+   85,
+   73
+  ],
+  "Sacred Heart|Georgetown": [
+   79,
    97
   ],
-  "Incarnate Word|Texas Tech": [
-   35,
-   79
+  "Oakland|Toledo": [
+   83,
+   84
   ],
-  "Youngstown State|Ole Miss": [
-   64,
+  "Stetson|Wright State": [
+   79,
    94
   ],
-  "Weber State|BYU": [
-   57,
-   106
+  "UNC Asheville|Queens": [
+   58,
+   76
   ],
-  "Siena|Monmouth": [
-   78,
+  "Northern Arizona|West Virginia": [
+   65,
+   82
+  ],
+  "Florida International|UCF": [
+   85,
+   76
+  ],
+  "Alcorn State|Miami": [
+   56,
+   119
+  ],
+  "Longwood|Elon": [
+   85,
+   90
+  ],
+  "Maryland Eastern Shore|Saint Joseph's": [
+   41,
    77
   ],
-  "North Alabama|Morehead State": [
-   69,
-   80
+  "Old Dominion|Marshall": [
+   75,
+   88
   ],
-  "Stony Brook|Ohio State": [
-   76,
-   99
-  ],
-  "Northern Kentucky|East Tennessee State": [
+  "Georgia State|James Madison": [
    66,
+   71
+  ],
+  "Coastal Carolina|Georgia Southern": [
+   90,
+   77
+  ],
+  "Charleston Southern|North Florida": [
+   86,
+   91
+  ],
+  "Albany|St. Bonaventure": [
+   60,
+   77
+  ],
+  "Miami (OH)|Bowling Green": [
+   86,
+   83
+  ],
+  "Ohio|Ball State": [
+   83,
+   78
+  ],
+  "Canisius|Syracuse": [
+   47,
+   104
+  ],
+  "Jacksonville|Florida State": [
+   71,
    84
   ],
-  "Indiana State|Illinois Chicago": [
+  "Alabama|South Florida": [
+   102,
+   91
+  ],
+  "USC Upstate|Butler": [
+   48,
+   88
+  ],
+  "South Carolina State|Chattanooga": [
+   63,
+   74
+  ],
+  "Lipscomb|Western Kentucky": [
+   81,
+   97
+  ],
+  "Winthrop|North Texas": [
+   67,
+   74
+  ],
+  "Bellarmine|Southern Indiana": [
+   67,
+   74
+  ],
+  "Mercyhurst|Northwestern": [
+   67,
+   75
+  ],
+  "Oral Roberts|Oklahoma State": [
    64,
    79
   ],
-  "Iona|Charlotte": [
-   71,
-   84
-  ],
-  "Delaware|Duquesne": [
-   71,
-   68
-  ],
-  "UNC Greensboro|Seton Hall": [
-   61,
-   76
-  ],
-  "North Carolina Central|High Point": [
+  "UL Monroe|Louisiana": [
    58,
-   86
+   56
   ],
-  "Central Connecticut|VCU": [
-   38,
-   67
+  "South Alabama|Arkansas State": [
+   53,
+   83
   ],
-  "North Carolina|NC State": [
-   86,
-   84
+  "Morehead State|Tennessee": [
+   41,
+   82
   ],
-  "UT Rio Grande Valley|Dayton": [
-   55,
-   67
-  ],
-  "Drexel|Pittsburgh": [
-   67,
-   93
-  ],
-  "East Texas A&M|Central Arkansas": [
-   87,
-   93
-  ],
-  "Mississippi Valley State|Mississippi State": [
-   47,
-   85
-  ],
-  "Milwaukee|Little Rock": [
-   69,
-   84
-  ],
-  "Drake|Evansville": [
-   79,
-   74
-  ],
-  "Jackson State|Tulsa": [
-   66,
-   86
-  ],
-  "Middle Tennessee|Auburn": [
+  "San Francisco|Texas State": [
    64,
+   52
+  ],
+  "Texas Southern|Minnesota": [
+   55,
+   72
+  ],
+  "Louisiana Tech|Troy": [
+   73,
+   70
+  ],
+  "Utah Valley|Boise State": [
+   53,
    87
   ],
-  "UC San Diego|St. Thomas": [
-   63,
-   81
+  "LIU|Louisville": [
+   57,
+   73
   ],
-  "Morgan State|Maryland": [
-   51,
-   95
+  "Portland|Utah": [
+   68,
+   75
   ],
-  "Florida A&M|Saint Louis": [
-   51,
-   93
+  "Memphis|Texas": [
+   76,
+   88
   ],
-  "Mount St. Mary's|Creighton": [
-   53,
-   85
+  "Southern|Oregon": [
+   85,
+   100
   ],
-  "Sam Houston|Nebraska Omaha": [
-   71,
-   67
-  ],
-  "Mercer|New Mexico": [
-   77,
-   92
-  ],
-  "Clemson|South Carolina": [
-   66,
+  "Alabama State|West Florida": [
+   58,
    57
-  ],
-  "Pacific|New Mexico State": [
-   52,
-   55
-  ],
-  "Cal Poly|Colorado": [
-   79,
-   99
-  ],
-  "Gardner Webb|Wake Forest": [
-   61,
-   96
-  ],
-  "Austin Peay|Seattle": [
-   61,
-   81
   ]
  }
 }
