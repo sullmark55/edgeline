@@ -1,1 +1,5 @@
-{"cfb": {"UConn|Florida Atlantic": [42, 17]}}
+{"nba": {"CLE|DET": [109, 118]},
+ "cbb": {"Southern Indiana|Vanderbilt": [66, 93],
+         "Missouri|Indiana": [57, 92],
+         "Drake|Davidson": [45, 56],
+         "Northern Iowa|Southern Illinois": [63, 66]}}
