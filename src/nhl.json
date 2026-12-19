@@ -1,6 +1,6 @@
 {
  "label": "Sat Dec 19",
- "footer": "Beta. Lines from DraftKings via ESPN, Dec 19. Starting goalies from Daily Faceoff. Finished games drop off once they end.",
+ "footer": "Beta. Lines from DraftKings via ESPN, Dec 19 4:54 PM CT. Starting goalies from Daily Faceoff. Finished games drop off once they end.",
  "games": [
   [
    "2026-12-19",
@@ -72,18 +72,18 @@
    "TOR",
    1.5,
    6.5,
-   -148,
-   124,
+   -135,
+   114,
    "",
    {
-    "plAway": 180,
-    "plHome": -218,
+    "plAway": 185,
+    "plHome": -225,
     "over": 110,
     "under": -130,
-    "gA": "Andrei Vasilevskiy",
+    "gA": "Dennis Hildeby",
     "gH": "Anthony Stolarz",
-    "gsA": "Unconfirmed",
-    "gsH": "Unconfirmed"
+    "gsA": "Confirmed",
+    "gsH": "Likely"
    }
   ],
   [
@@ -93,18 +93,18 @@
    "WSH",
    -1.5,
    6.5,
-   145,
-   -175,
+   150,
+   -180,
    "",
    {
     "plAway": -175,
     "plHome": 145,
-    "over": -105,
-    "under": -115,
+    "over": -102,
+    "under": -118,
     "gA": "Joel Hofer",
     "gH": "Logan Thompson",
     "gsA": "Unconfirmed",
-    "gsH": "Unconfirmed"
+    "gsH": "Confirmed"
    }
   ],
   [
@@ -112,20 +112,20 @@
    "19:00",
    "LA",
    "CBJ",
-   -1.5,
+   1.5,
    5.5,
-   -105,
-   -115,
+   -112,
+   -108,
    "",
    {
-    "plAway": -278,
-    "plHome": 225,
+    "plAway": 230,
+    "plHome": -285,
     "over": -125,
     "under": 105,
     "gA": "Anton Forsberg",
-    "gH": "Cam Talbot",
-    "gsA": "Unconfirmed",
-    "gsH": "Unconfirmed"
+    "gH": "Jet Greaves",
+    "gsA": "Confirmed",
+    "gsH": "Confirmed"
    }
   ],
   [
@@ -134,18 +134,18 @@
    "MTL",
    "MIN",
    -1.5,
-   5.5,
-   130,
-   -155,
+   6.5,
+   140,
+   -166,
    "",
    {
-    "plAway": -205,
-    "plHome": 170,
-    "over": -130,
-    "under": 110,
+    "plAway": -185,
+    "plHome": 154,
+    "over": 114,
+    "under": -135,
     "gA": "Jacob Fowler",
     "gH": "Jesper Wallstedt",
-    "gsA": "Unconfirmed",
+    "gsA": "Confirmed",
     "gsH": "Confirmed"
    }
   ],
@@ -156,18 +156,18 @@
    "WPG",
    1.5,
    5.5,
-   -142,
-   120,
+   -148,
+   124,
    "",
    {
     "plAway": 180,
     "plHome": -218,
-    "over": -118,
-    "under": -102,
+    "over": -122,
+    "under": 102,
     "gA": "Jake Oettinger",
     "gH": "Stuart Skinner",
-    "gsA": "Unconfirmed",
-    "gsH": "Unconfirmed"
+    "gsA": "Confirmed",
+    "gsH": "Confirmed"
    }
   ],
   [
@@ -187,11 +187,19 @@
     "under": 114,
     "gA": "Yaroslav Askarov",
     "gH": "Leevi Merilainen",
-    "gsA": "Unconfirmed",
-    "gsH": "Unconfirmed"
+    "gsA": "Confirmed",
+    "gsH": "Likely"
    }
   ]
  ],
- "finals": {},
- "lockBefore": "18:00"
+ "finals": {
+  "BOS|NJ": [
+   2,
+   5
+  ],
+  "CGY|FLA": [
+   1,
+   4
+  ]
+ }
 }
