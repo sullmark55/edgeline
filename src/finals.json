@@ -1,1 +1,3 @@
-{"nhl": {"STL|WSH": [5, 2]}}
+{"nfl": {"CHI|BUF": [28, 34], "CIN|CAR": [20, 45], "JAX|HOU": [16, 10], "MIA|GB": [7, 28]},
+ "cfb": {"Texas Tech|Miami": [33, 35]},
+ "cbb": {"New Haven|Boston College": [46, 82], "Houston|Florida State": [81, 70]}}
