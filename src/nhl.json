@@ -1,6 +1,6 @@
 {
  "label": "Sun Dec 20",
- "footer": "Beta. Lines from DraftKings via ESPN, Dec 20. Starting goalies from Daily Faceoff. Finished games drop off once they end.",
+ "footer": "Beta. Lines from DraftKings via ESPN, Dec 20 4:55 PM CT. Starting goalies from Daily Faceoff. Finished games drop off once they end.",
  "games": [
   [
    "2026-12-20",
@@ -72,12 +72,12 @@
    "BUF",
    -1.5,
    6.5,
-   136,
-   -162,
+   140,
+   -166,
    "",
    {
-    "plAway": -185,
-    "plHome": 154,
+    "plAway": -180,
+    "plHome": 150,
     "over": 100,
     "under": -120,
     "gA": "Anton Forsberg",
@@ -93,14 +93,14 @@
    "NJ",
    -1.5,
    6.5,
-   136,
-   -162,
+   130,
+   -155,
    "",
    {
     "plAway": -185,
     "plHome": 154,
-    "over": 105,
-    "under": -125,
+    "over": 100,
+    "under": -120,
     "gA": "Justus Annunen",
     "gH": "Connor Hellebuyck",
     "gsA": "Unconfirmed",
@@ -113,15 +113,15 @@
    "NYR",
    "NYI",
    -1.5,
-   5.5,
+   6.5,
    100,
    -120,
    "",
    {
     "plAway": -238,
     "plHome": 195,
-    "over": -135,
-    "under": 114,
+    "over": 114,
+    "under": -135,
     "gA": "Dylan Garand",
     "gH": "Ilya Sorokin",
     "gsA": "Unconfirmed",
@@ -141,8 +141,8 @@
    {
     "plAway": -205,
     "plHome": 170,
-    "over": -110,
-    "under": -110,
+    "over": -105,
+    "under": -115,
     "gA": "Ville Husso",
     "gH": "Devon Levi",
     "gsA": "Unconfirmed",
@@ -156,14 +156,14 @@
    "COL",
    -1.5,
    6.5,
-   260,
-   -325,
+   310,
+   -395,
    "",
    {
-    "plAway": 110,
-    "plHome": -130,
-    "over": -135,
-    "under": 114,
+    "plAway": 124,
+    "plHome": -148,
+    "over": -142,
+    "under": 120,
     "gA": "Joey Daccord",
     "gH": "Ilya Nabokov",
     "gsA": "Unconfirmed",
@@ -171,6 +171,5 @@
    }
   ]
  ],
- "finals": {},
- "lockBefore": "18:00"
+ "finals": {}
 }
