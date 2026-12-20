@@ -1,16 +1,16 @@
 {
  "label": "Sun Dec 20",
- "footer": "Lines from DraftKings via ESPN (plus Bleacher Nation and 1390 The Gambler for late games), Dec 20. Games without a posted line are left off. Finished games drop off once they end.",
+ "footer": "Lines from DraftKings via ESPN, Dec 20. Games without a posted line are left off. Finished games drop off once they end.",
  "games": [
   [
    "2026-12-20",
    "12:00",
    "Siena",
    "Colgate",
-   3.5,
-   160.5,
-   -168,
-   138,
+   4.5,
+   163.5,
+   -197,
+   162,
    ""
   ],
   [
@@ -18,10 +18,10 @@
    "12:00",
    "Army",
    "Rutgers",
-   -22.5,
+   -21.5,
    150.5,
-   null,
-   null,
+   2000,
+   -4500,
    ""
   ],
   [
@@ -29,10 +29,10 @@
    "12:00",
    "New Haven",
    "Boston College",
-   -24.5,
-   127.5,
-   3000,
-   -9900,
+   -25.5,
+   128.5,
+   3800,
+   -10000,
    ""
   ],
   [
@@ -41,9 +41,9 @@
    "Boston University",
    "UMass Lowell",
    1.5,
-   139.5,
-   -121,
-   100,
+   140.5,
+   -116,
+   -104,
    ""
   ],
   [
@@ -53,7 +53,7 @@
    "New Hampshire",
    -1.5,
    143.5,
-   100,
+   101,
    -121,
    ""
   ],
@@ -62,10 +62,10 @@
    "13:00",
    "Delaware",
    "Bryant",
-   1.5,
+   2.5,
    136.5,
-   -136,
-   112,
+   -146,
+   121,
    ""
   ],
   [
@@ -74,9 +74,9 @@
    "Northwestern",
    "Oklahoma State",
    -15.5,
-   149.5,
-   920,
-   -1400,
+   148.5,
+   930,
+   -1420,
    ""
   ],
   [
@@ -85,7 +85,7 @@
    "Houston",
    "Florida State",
    12.5,
-   149.5,
+   148.5,
    -880,
    630,
    ""
@@ -97,8 +97,8 @@
    "Florida International",
    -10.5,
    156.5,
-   null,
-   null,
+   484,
+   -650,
    ""
   ],
   [
@@ -108,8 +108,8 @@
    "Duquesne",
    -16.5,
    141.5,
-   1180,
-   -1940,
+   1080,
+   -1720,
    ""
   ],
   [
@@ -118,9 +118,9 @@
    "Idaho State",
    "North Dakota State",
    -7.5,
-   153.5,
-   279,
-   -351,
+   154.5,
+   270,
+   -338,
    ""
   ],
   [
@@ -129,9 +129,9 @@
    "Vermont",
    "Robert Morris",
    1.5,
-   133.5,
-   -128,
-   106,
+   134.5,
+   -119,
+   -101,
    ""
   ],
   [
@@ -141,8 +141,8 @@
    "Dartmouth",
    -3.5,
    154.5,
-   148,
-   -180,
+   142,
+   -172,
    ""
   ],
   [
@@ -150,8 +150,8 @@
    "14:00",
    "Alcorn State",
    "Minnesota",
-   -36.5,
-   150.5,
+   -35.5,
+   149.5,
    null,
    null,
    ""
@@ -161,10 +161,10 @@
    "14:00",
    "Central Connecticut",
    "Fordham",
-   -17.5,
+   -18.5,
    134.5,
-   1240,
-   -2100,
+   1520,
+   -2800,
    ""
   ],
   [
@@ -172,10 +172,10 @@
    "14:00",
    "Gardner Webb",
    "Georgia",
-   -30.5,
-   151.5,
-   null,
-   null,
+   -29.5,
+   152.5,
+   4800,
+   -10000,
    ""
   ],
   [
@@ -184,7 +184,7 @@
    "UConn",
    "Virginia",
    3.5,
-   144.5,
+   142.5,
    -166,
    137,
    ""
@@ -195,9 +195,9 @@
    "Southern",
    "California",
    -23.5,
-   157.5,
-   2600,
-   -7600,
+   156.5,
+   3000,
+   -10000,
    ""
   ],
   [
@@ -206,8 +206,41 @@
    "Jackson State",
    "Saint Louis",
    -30.5,
-   158.5,
-   4700,
+   157.5,
+   2900,
+   -9400,
+   ""
+  ],
+  [
+   "2026-12-20",
+   "16:00",
+   "Bethune Cookman",
+   "North Texas",
+   -10.5,
+   142.5,
+   455,
+   -600,
+   ""
+  ],
+  [
+   "2026-12-20",
+   "16:00",
+   "Northern Kentucky",
+   "Harvard",
+   -7.5,
+   139.5,
+   247,
+   -307,
+   ""
+  ],
+  [
+   "2026-12-20",
+   "16:00",
+   "Fairleigh Dickinson",
+   "Nebraska",
+   -33.5,
+   148.5,
+   null,
    null,
    ""
   ],
@@ -224,13 +257,46 @@
   ],
   [
    "2026-12-20",
-   "16:00",
-   "Fairleigh Dickinson",
-   "Nebraska",
-   -33.5,
+   "16:30",
+   "Portland State",
+   "Oregon",
+   -13.5,
+   155.5,
+   780,
+   -1140,
+   ""
+  ],
+  [
+   "2026-12-20",
+   "17:00",
+   "Utah Tech",
+   "Cal State Fullerton",
+   -9.5,
+   168.5,
+   353,
+   -452,
+   ""
+  ],
+  [
+   "2026-12-20",
+   "18:00",
+   "North Dakota",
+   "Montana State",
+   -10.5,
    149.5,
-   null,
-   null,
+   488,
+   -650,
+   ""
+  ],
+  [
+   "2026-12-20",
+   "18:00",
+   "Colorado State",
+   "Florida Atlantic",
+   4.5,
+   156.5,
+   -229,
+   187,
    ""
   ],
   [
@@ -238,16 +304,76 @@
    "19:00",
    "Nebraska Omaha",
    "Kent State",
-   -9.5,
+   -10.5,
    144.5,
-   371,
-   -505,
-   "YouTube",
+   398,
+   -517,
+   "",
    {
     "venue": "Don Haskins Center, El Paso",
     "hfa": 0,
     "note": "El Paso event — neutral site"
    }
+  ],
+  [
+   "2026-12-20",
+   "19:00",
+   "San Diego",
+   "Arizona State",
+   -13.5,
+   140.5,
+   690,
+   -980,
+   ""
+  ],
+  [
+   "2026-12-20",
+   "19:30",
+   "Illinois",
+   "Missouri",
+   19.5,
+   170.5,
+   -2900,
+   1540,
+   "",
+   {
+    "venue": "Enterprise Center, St. Louis",
+    "hfa": 0,
+    "note": "Braggin' Rights — neutral site"
+   }
+  ],
+  [
+   "2026-12-20",
+   "20:30",
+   "Nevada",
+   "Loyola Chicago",
+   6.5,
+   141.5,
+   -309,
+   248,
+   ""
+  ],
+  [
+   "2026-12-20",
+   "21:00",
+   "Howard",
+   "UTEP",
+   -7.5,
+   140.5,
+   249,
+   -310,
+   ""
+  ],
+  [
+   "2026-12-20",
+   "22:00",
+   "UC Irvine",
+   "Hawai'i",
+   -1.5,
+   141.5,
+   -101,
+   -120,
+   ""
   ]
  ],
  "finals": {}
