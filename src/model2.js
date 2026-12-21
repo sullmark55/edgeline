@@ -344,10 +344,10 @@ const NHL_GOALIES = [
 // extra: plAway/plHome puck line prices, over/under prices, gA/gH starting goalies, gsA/gsH status (Confirmed/Likely/Unconfirmed)
 const NHL_GAMES = [
   ["2026-12-21", "14:00", "WSH", "TOR", 1.5, 6.5, -148, 124, "", {"plAway": 170, "plHome": -205, "over": 102, "under": -122, "gA": "Logan Thompson", "gH": "Anthony Stolarz", "gsA": "Unconfirmed", "gsH": "Unconfirmed"}],
-  ["2026-12-21", "19:00", "STL", "FLA", -1.5, 6.5, 164, -198, "", {"plAway": -155, "plHome": 130, "over": 100, "under": -120, "gA": "Joel Hofer", "gH": "Jacob Markstrom", "gsA": "Unconfirmed", "gsH": "Unconfirmed"}],
-  ["2026-12-21", "19:00", "CBJ", "PHI", 1.5, 5.5, -115, -105, "", {"plAway": 220, "plHome": -270, "over": -130, "under": 110, "gA": "Jet Greaves", "gH": "Joseph Woll", "gsA": "Unconfirmed", "gsH": "Unconfirmed"}],
-  ["2026-12-21", "21:00", "UTA", "VAN", 1.5, 6.5, -278, 225, "", {"plAway": -112, "plHome": -108, "over": -105, "under": -115, "gA": "Karel Vejmelka", "gH": "Leevi Merilainen", "gsA": "Unconfirmed", "gsH": "Unconfirmed"}],
-  ["2026-12-21", "22:00", "CAR", "VGK", 1.5, 6.5, -162, 136, "", {"plAway": 160, "plHome": -192, "over": -102, "under": -118, "gA": "Pyotr Kochetkov", "gH": "Carter Hart", "gsA": "Unconfirmed", "gsH": "Unconfirmed"}],
+  ["2026-12-21", "19:00", "STL", "FLA", -1.5, 6.5, 185, -225, "", {"plAway": -135, "plHome": 114, "over": -122, "under": 102, "gA": "Joel Hofer", "gH": "Jacob Markstrom", "gsA": "Unconfirmed", "gsH": "Unconfirmed"}],
+  ["2026-12-21", "19:00", "CBJ", "PHI", 1.5, 5.5, -112, -108, "", {"plAway": 220, "plHome": -270, "over": -130, "under": 110, "gA": "Jet Greaves", "gH": "Joseph Woll", "gsA": "Unconfirmed", "gsH": "Unconfirmed"}],
+  ["2026-12-21", "21:00", "UTA", "VAN", 1.5, 6.5, -290, 235, "", {"plAway": -112, "plHome": -108, "over": -105, "under": -115, "gA": "Karel Vejmelka", "gH": "Leevi Merilainen", "gsA": "Unconfirmed", "gsH": "Unconfirmed"}],
+  ["2026-12-21", "22:00", "CAR", "VGK", 1.5, 6.5, -162, 136, "", {"plAway": 154, "plHome": -185, "over": 102, "under": -122, "gA": "Pyotr Kochetkov", "gH": "Carter Hart", "gsA": "Unconfirmed", "gsH": "Unconfirmed"}],
 ];
 const NHL_VENUES={ANA:"Honda Center",BOS:"TD Garden",BUF:"KeyBank Center",CGY:"Scotiabank Saddledome",CAR:"Lenovo Center",CHI:"United Center",COL:"Ball Arena",CBJ:"Nationwide Arena",DAL:"American Airlines Center",DET:"Little Caesars Arena",EDM:"Rogers Place",FLA:"Amerant Bank Arena",LA:"Crypto.com Arena",MIN:"Grand Casino Arena",MTL:"Bell Centre",NSH:"Bridgestone Arena",NJ:"Prudential Center",NYI:"UBS Arena",NYR:"Madison Square Garden",OTT:"Canadian Tire Centre",PHI:"Xfinity Mobile Arena",PIT:"PPG Paints Arena",SJ:"SAP Center",SEA:"Climate Pledge Arena",STL:"Enterprise Center",TB:"Benchmark International Arena",TOR:"Scotiabank Arena",UTA:"Delta Center",VAN:"Rogers Arena",VGK:"T-Mobile Arena",WSH:"Capital One Arena",WPG:"Canada Life Centre"};
 
@@ -367,9 +367,9 @@ const LEAGUES = {
     cfg:{basePts:115, plays:100, regress:0.85, sdMargin:12.5, sdTotal:18.0, wModel:0.40, hfa:2.0, keys:[], anchorTotals:false, wTotal:0.25},
     footer:"Lines from DraftKings via ESPN, FanDuel via RawChili and FantasyData consensus, Dec 21. Finished games drop off once they end.",
   },
-  nhl: { key:"nhl", label:"NHL", beta:true, weekLabel:"Mon Dec 21", dataDate:"2026-12-20", xgDate:"2026-11-23", linesAt:"2026-12-21T13:44Z",
+  nhl: { key:"nhl", label:"NHL", beta:true, weekLabel:"Mon Dec 21", dataDate:"2026-12-20", xgDate:"2026-11-23", linesAt:"2026-12-21T22:54Z",
     cfg:{regressGP:8, wShots:0.5, hfa:0.20, wModel:0.65, goaliePrior:600, maxGoals:12, tieBoost:1.35, wXG:0.75, otGoals:0.08},
-    footer:"Beta. Lines from DraftKings via ESPN, Dec 21. Starting goalies from Daily Faceoff. Finished games drop off once they end.",
+    footer:"Beta. Lines from DraftKings via ESPN, Dec 21 4:55 PM CT. Starting goalies from Daily Faceoff. Finished games drop off once they end.",
   },
   cbb: { key:"cbb", label:"CBB", weekLabel:"Mon Dec 21", dataDate:"2026-12-17", linesAt:"2026-12-21T16:43Z",
     cfg:{basePts:70, plays:68, regress:1.0, sdMargin:10.5, sdGrow:0.12, sdTotal:12.0, wModel:0.35, bigStart:20, bigK:0.027, wTotal:0.33, hfa:3.2, keys:[]},
