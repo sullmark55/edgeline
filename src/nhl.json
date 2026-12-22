@@ -1,10 +1,1383 @@
-{"label":"Mon Dec 21",
-"footer":"Beta. Lines from DraftKings via ESPN, Dec 21 4:55 PM CT. Starting goalies from Daily Faceoff. Finished games drop off once they end.",
-"games":[
-["2026-12-21","14:00","WSH","TOR",1.5,6.5,-148,124,"",{"plAway":170,"plHome":-205,"over":102,"under":-122,"gA":"Logan Thompson","gH":"Anthony Stolarz","gsA":"Unconfirmed","gsH":"Unconfirmed"}],
-["2026-12-21","19:00","STL","FLA",-1.5,6.5,185,-225,"",{"plAway":-135,"plHome":114,"over":-122,"under":102,"gA":"Joel Hofer","gH":"Jacob Markstrom","gsA":"Unconfirmed","gsH":"Unconfirmed"}],
-["2026-12-21","19:00","CBJ","PHI",1.5,5.5,-112,-108,"",{"plAway":220,"plHome":-270,"over":-130,"under":110,"gA":"Jet Greaves","gH":"Joseph Woll","gsA":"Unconfirmed","gsH":"Unconfirmed"}],
-["2026-12-21","21:00","UTA","VAN",1.5,6.5,-290,235,"",{"plAway":-112,"plHome":-108,"over":-105,"under":-115,"gA":"Karel Vejmelka","gH":"Leevi Merilainen","gsA":"Unconfirmed","gsH":"Unconfirmed"}],
-["2026-12-21","22:00","CAR","VGK",1.5,6.5,-162,136,"",{"plAway":154,"plHome":-185,"over":102,"under":-122,"gA":"Pyotr Kochetkov","gH":"Carter Hart","gsA":"Unconfirmed","gsH":"Unconfirmed"}]
-],
-"finals":{}}
+{
+ "label": "Tue Dec 22",
+ "dataDate": "2026-12-22",
+ "footer": "Beta. Lines from DraftKings via ESPN, Dec 22. Starting goalies from Daily Faceoff. Finished games drop off once they end.",
+ "teams": [
+  [
+   "CAR",
+   "Hurricanes",
+   35,
+   4.06,
+   2.06,
+   33.9,
+   22.9,
+   24.6,
+   84.0
+  ],
+  [
+   "NJ",
+   "Devils",
+   37,
+   4.0,
+   2.78,
+   31.4,
+   26.0,
+   21.6,
+   75.0
+  ],
+  [
+   "COL",
+   "Avalanche",
+   36,
+   3.81,
+   2.81,
+   31.4,
+   27.0,
+   23.9,
+   83.7
+  ],
+  [
+   "ANA",
+   "Ducks",
+   38,
+   3.61,
+   3.68,
+   26.8,
+   25.4,
+   31.6,
+   74.8
+  ],
+  [
+   "WSH",
+   "Capitals",
+   33,
+   3.58,
+   3.39,
+   28.8,
+   25.6,
+   25.3,
+   78.4
+  ],
+  [
+   "EDM",
+   "Oilers",
+   39,
+   3.56,
+   2.62,
+   25.4,
+   26.6,
+   28.6,
+   80.6
+  ],
+  [
+   "MIN",
+   "Wild",
+   38,
+   3.47,
+   2.53,
+   29.2,
+   25.0,
+   24.4,
+   76.0
+  ],
+  [
+   "VGK",
+   "Golden Knights",
+   35,
+   3.43,
+   2.91,
+   29.1,
+   25.5,
+   29.3,
+   80.9
+  ],
+  [
+   "SEA",
+   "Kraken",
+   35,
+   3.37,
+   3.66,
+   24.7,
+   30.9,
+   20.0,
+   71.0
+  ],
+  [
+   "BOS",
+   "Bruins",
+   36,
+   3.33,
+   3.17,
+   27.1,
+   28.7,
+   22.5,
+   79.7
+  ],
+  [
+   "FLA",
+   "Panthers",
+   36,
+   3.28,
+   2.81,
+   28.7,
+   26.1,
+   22.4,
+   84.0
+  ],
+  [
+   "STL",
+   "Blues",
+   37,
+   3.27,
+   3.22,
+   26.0,
+   30.1,
+   21.1,
+   77.0
+  ],
+  [
+   "BUF",
+   "Sabres",
+   36,
+   3.25,
+   3.22,
+   27.2,
+   27.6,
+   14.4,
+   74.5
+  ],
+  [
+   "NSH",
+   "Predators",
+   36,
+   3.22,
+   2.89,
+   27.4,
+   28.5,
+   23.5,
+   90.0
+  ],
+  [
+   "UTA",
+   "Mammoth",
+   38,
+   3.18,
+   3.24,
+   28.4,
+   25.8,
+   26.4,
+   75.2
+  ],
+  [
+   "TB",
+   "Lightning",
+   36,
+   3.17,
+   2.94,
+   28.6,
+   24.8,
+   19.1,
+   77.7
+  ],
+  [
+   "OTT",
+   "Senators",
+   38,
+   3.16,
+   2.74,
+   25.6,
+   26.2,
+   11.5,
+   81.1
+  ],
+  [
+   "WPG",
+   "Jets",
+   38,
+   3.05,
+   3.13,
+   26.9,
+   29.4,
+   21.4,
+   75.5
+  ],
+  [
+   "DAL",
+   "Stars",
+   35,
+   3.03,
+   2.66,
+   26.8,
+   24.1,
+   25.6,
+   86.7
+  ],
+  [
+   "PIT",
+   "Penguins",
+   36,
+   3.03,
+   3.39,
+   27.7,
+   28.0,
+   17.3,
+   79.1
+  ],
+  [
+   "LA",
+   "Kings",
+   34,
+   2.91,
+   3.32,
+   28.4,
+   28.1,
+   23.3,
+   73.5
+  ],
+  [
+   "MTL",
+   "Canadiens",
+   37,
+   2.86,
+   3.0,
+   27.2,
+   27.2,
+   17.0,
+   78.8
+  ],
+  [
+   "NYI",
+   "Islanders",
+   36,
+   2.86,
+   2.81,
+   27.1,
+   29.6,
+   15.6,
+   81.7
+  ],
+  [
+   "TOR",
+   "Maple Leafs",
+   37,
+   2.84,
+   3.3,
+   26.8,
+   29.4,
+   24.2,
+   79.8
+  ],
+  [
+   "NYR",
+   "Rangers",
+   37,
+   2.78,
+   3.16,
+   25.9,
+   27.8,
+   22.9,
+   83.1
+  ],
+  [
+   "SJ",
+   "Sharks",
+   39,
+   2.77,
+   3.69,
+   27.6,
+   30.2,
+   22.6,
+   69.5
+  ],
+  [
+   "PHI",
+   "Flyers",
+   38,
+   2.74,
+   3.11,
+   25.2,
+   27.3,
+   18.6,
+   77.6
+  ],
+  [
+   "CBJ",
+   "Blue Jackets",
+   34,
+   2.62,
+   3.24,
+   26.8,
+   28.7,
+   17.5,
+   76.4
+  ],
+  [
+   "DET",
+   "Red Wings",
+   36,
+   2.58,
+   3.03,
+   28.3,
+   24.9,
+   22.2,
+   73.3
+  ],
+  [
+   "VAN",
+   "Canucks",
+   38,
+   2.53,
+   4.32,
+   23.1,
+   29.6,
+   19.8,
+   58.4
+  ],
+  [
+   "CHI",
+   "Blackhawks",
+   36,
+   2.5,
+   3.81,
+   22.9,
+   30.0,
+   21.0,
+   81.6
+  ],
+  [
+   "CGY",
+   "Flames",
+   37,
+   2.49,
+   3.59,
+   28.0,
+   30.2,
+   18.5,
+   81.8
+  ]
+ ],
+ "goalies": [
+  [
+   "Jesper Wallstedt",
+   "MIN",
+   31,
+   30,
+   777,
+   0.907,
+   12.2
+  ],
+  [
+   "Yaroslav Askarov",
+   "SJ",
+   27,
+   26,
+   733,
+   0.887,
+   -3.5
+  ],
+  [
+   "Joel Hofer",
+   "STL",
+   27,
+   27,
+   795,
+   0.918,
+   21.2
+  ],
+  [
+   "Leevi Merilainen",
+   "VAN",
+   27,
+   25,
+   748,
+   0.881,
+   -7.9
+  ],
+  [
+   "Jake Oettinger",
+   "DAL",
+   27,
+   26,
+   615,
+   0.907,
+   9.7
+  ],
+  [
+   "Juuse Saros",
+   "NSH",
+   27,
+   26,
+   758,
+   0.908,
+   12.2
+  ],
+  [
+   "Logan Thompson",
+   "WSH",
+   27,
+   27,
+   655,
+   0.893,
+   1.0
+  ],
+  [
+   "Karel Vejmelka",
+   "UTA",
+   27,
+   26,
+   653,
+   0.885,
+   -5.2
+  ],
+  [
+   "Spencer Knight",
+   "CHI",
+   26,
+   26,
+   741,
+   0.884,
+   -5.7
+  ],
+  [
+   "Ilya Sorokin",
+   "NYI",
+   26,
+   25,
+   735,
+   0.918,
+   19.7
+  ],
+  [
+   "Jeremy Swayman",
+   "BOS",
+   26,
+   26,
+   701,
+   0.886,
+   -4.0
+  ],
+  [
+   "Stuart Skinner",
+   "WPG",
+   25,
+   25,
+   681,
+   0.893,
+   0.8
+  ],
+  [
+   "Andrei Vasilevskiy",
+   "TB",
+   25,
+   25,
+   581,
+   0.897,
+   3.0
+  ],
+  [
+   "Dylan Garand",
+   "NYR",
+   23,
+   20,
+   565,
+   0.901,
+   4.2
+  ],
+  [
+   "Devon Levi",
+   "EDM",
+   23,
+   23,
+   604,
+   0.907,
+   8.5
+  ],
+  [
+   "Jacob Markstrom",
+   "FLA",
+   23,
+   23,
+   593,
+   0.901,
+   5.3
+  ],
+  [
+   "Linus Ullmark",
+   "OTT",
+   23,
+   23,
+   556,
+   0.928,
+   20.3
+  ],
+  [
+   "Joseph Woll",
+   "PHI",
+   23,
+   23,
+   646,
+   0.895,
+   2.0
+  ],
+  [
+   "Jacob Fowler",
+   "MTL",
+   22,
+   22,
+   624,
+   0.909,
+   10.6
+  ],
+  [
+   "Dustin Wolf",
+   "CGY",
+   22,
+   19,
+   608,
+   0.882,
+   -6.1
+  ],
+  [
+   "Pyotr Kochetkov",
+   "CAR",
+   21,
+   21,
+   437,
+   0.913,
+   9.4
+  ],
+  [
+   "Darcy Kuemper",
+   "LA",
+   21,
+   21,
+   562,
+   0.888,
+   -2.1
+  ],
+  [
+   "Ukko-Pekka Luukkonen",
+   "BUF",
+   21,
+   20,
+   546,
+   0.888,
+   -1.8
+  ],
+  [
+   "Arturs Silovs",
+   "PIT",
+   21,
+   21,
+   551,
+   0.88,
+   -6.3
+  ],
+  [
+   "Mackenzie Blackwood",
+   "COL",
+   20,
+   19,
+   512,
+   0.906,
+   7.5
+  ],
+  [
+   "Connor Hellebuyck",
+   "NJ",
+   20,
+   20,
+   498,
+   0.912,
+   10.0
+  ],
+  [
+   "Cam Talbot",
+   "CBJ",
+   20,
+   18,
+   509,
+   0.896,
+   2.2
+  ],
+  [
+   "Sergei Bobrovsky",
+   "TOR",
+   19,
+   19,
+   557,
+   0.883,
+   -5.6
+  ],
+  [
+   "Joey Daccord",
+   "SEA",
+   19,
+   16,
+   468,
+   0.874,
+   -8.3
+  ],
+  [
+   "Lukas Dostal",
+   "ANA",
+   19,
+   18,
+   442,
+   0.848,
+   -19.1
+  ],
+  [
+   "John Gibson",
+   "DET",
+   19,
+   18,
+   410,
+   0.856,
+   -14.6
+  ],
+  [
+   "Philipp Grubauer",
+   "SEA",
+   19,
+   16,
+   504,
+   0.895,
+   1.6
+  ],
+  [
+   "Carter Hart",
+   "VGK",
+   19,
+   19,
+   475,
+   0.884,
+   -3.5
+  ],
+  [
+   "Adin Hill",
+   "VGK",
+   19,
+   18,
+   478,
+   0.904,
+   5.8
+  ],
+  [
+   "Anthony Stolarz",
+   "TOR",
+   19,
+   19,
+   558,
+   0.907,
+   8.5
+  ],
+  [
+   "Jet Greaves",
+   "CBJ",
+   18,
+   17,
+   483,
+   0.888,
+   -1.6
+  ],
+  [
+   "Devin Cooley",
+   "CGY",
+   17,
+   17,
+   471,
+   0.894,
+   1.1
+  ],
+  [
+   "Daniil Tarasov",
+   "DET",
+   16,
+   14,
+   367,
+   0.894,
+   0.8
+  ],
+  [
+   "Nico Daws",
+   "NJ",
+   4,
+   4,
+   86,
+   0.872,
+   -1.7
+  ],
+  [
+   "Nico Daws",
+   "WPG",
+   12,
+   9,
+   308,
+   0.916,
+   7.4
+  ],
+  [
+   "Brandon Bussi",
+   "CAR",
+   15,
+   15,
+   388,
+   0.907,
+   6.1
+  ],
+  [
+   "Sebastian Cossa",
+   "UTA",
+   15,
+   13,
+   342,
+   0.871,
+   -6.9
+  ],
+  [
+   "Jakub Dobes",
+   "MTL",
+   15,
+   15,
+   377,
+   0.873,
+   -7.1
+  ],
+  [
+   "Ville Husso",
+   "ANA",
+   15,
+   12,
+   319,
+   0.868,
+   -7.4
+  ],
+  [
+   "Kevin Lankinen",
+   "VAN",
+   15,
+   12,
+   350,
+   0.837,
+   -20.1
+  ],
+  [
+   "Sergei Murashov",
+   "PIT",
+   15,
+   15,
+   447,
+   0.897,
+   2.5
+  ],
+  [
+   "Alex Nedeljkovic",
+   "SJ",
+   15,
+   13,
+   437,
+   0.883,
+   -3.6
+  ],
+  [
+   "Daniel Vladar",
+   "PHI",
+   15,
+   15,
+   391,
+   0.88,
+   -5.6
+  ],
+  [
+   "Jake Allen",
+   "NJ",
+   14,
+   13,
+   375,
+   0.88,
+   -4.4
+  ],
+  [
+   "Samuel Ersson",
+   "OTT",
+   14,
+   11,
+   327,
+   0.881,
+   -3.6
+  ],
+  [
+   "Anton Forsberg",
+   "LA",
+   14,
+   12,
+   351,
+   0.903,
+   3.0
+  ],
+  [
+   "Tristan Jarry",
+   "EDM",
+   14,
+   14,
+   378,
+   0.91,
+   6.0
+  ],
+  [
+   "Akira Schmid",
+   "FLA",
+   14,
+   13,
+   348,
+   0.885,
+   -2.3
+  ],
+  [
+   "Colten Ellis",
+   "BUF",
+   13,
+   12,
+   307,
+   0.876,
+   -4.7
+  ],
+  [
+   "Semyon Varlamov",
+   "NYI",
+   13,
+   11,
+   324,
+   0.895,
+   1.1
+  ],
+  [
+   "Jordan Binnington",
+   "STL",
+   12,
+   11,
+   354,
+   0.85,
+   -15.6
+  ],
+  [
+   "Michael DiPietro",
+   "BOS",
+   12,
+   10,
+   325,
+   0.92,
+   9.2
+  ],
+  [
+   "Scott Wedgewood",
+   "COL",
+   12,
+   12,
+   320,
+   0.891,
+   -0.3
+  ],
+  [
+   "Justus Annunen",
+   "NSH",
+   11,
+   9,
+   249,
+   0.871,
+   -5.0
+  ],
+  [
+   "Dennis Hildeby",
+   "TB",
+   11,
+   10,
+   273,
+   0.883,
+   -2.4
+  ],
+  [
+   "Joonas Korpisalo",
+   "NYR",
+   11,
+   11,
+   320,
+   0.888,
+   -1.3
+  ],
+  [
+   "Casey DeSmith",
+   "DAL",
+   10,
+   9,
+   220,
+   0.873,
+   -4.2
+  ],
+  [
+   "Laurent Brossoit",
+   "ANA",
+   8,
+   8,
+   200,
+   0.87,
+   -4.3
+  ],
+  [
+   "Drew Commesso",
+   "CHI",
+   8,
+   6,
+   195,
+   0.908,
+   3.1
+  ],
+  [
+   "Charlie Lindgren",
+   "WSH",
+   8,
+   6,
+   185,
+   0.849,
+   -7.9
+  ],
+  [
+   "Michal Postava",
+   "DET",
+   6,
+   4,
+   116,
+   0.948,
+   6.6
+  ],
+  [
+   "Clay Stevenson",
+   "WPG",
+   5,
+   4,
+   123,
+   0.87,
+   -2.7
+  ],
+  [
+   "Clay Stevenson",
+   "WSH",
+   1,
+   1,
+   16,
+   0.938,
+   0.7
+  ],
+  [
+   "Filip Gustavsson",
+   "MIN",
+   5,
+   5,
+   96,
+   0.875,
+   -1.6
+  ],
+  [
+   "Alex Lyon",
+   "BUF",
+   5,
+   4,
+   136,
+   0.897,
+   0.7
+  ],
+  [
+   "Ilya Nabokov",
+   "COL",
+   5,
+   5,
+   137,
+   0.898,
+   0.8
+  ],
+  [
+   "Igor Shesterkin",
+   "NYR",
+   5,
+   5,
+   109,
+   0.927,
+   3.8
+  ],
+  [
+   "Arvid Soderblom",
+   "CHI",
+   5,
+   4,
+   133,
+   0.842,
+   -6.6
+  ],
+  [
+   "Jonas Johansson",
+   "OTT",
+   4,
+   4,
+   105,
+   0.848,
+   -4.6
+  ],
+  [
+   "Niklas Kokko",
+   "SEA",
+   4,
+   3,
+   106,
+   0.887,
+   -0.5
+  ],
+  [
+   "Calvin Pickard",
+   "MIN",
+   3,
+   3,
+   76,
+   0.855,
+   -2.8
+  ],
+  [
+   "Nikita Tolopilo",
+   "VAN",
+   2,
+   2,
+   48,
+   0.875,
+   -0.8
+  ],
+  [
+   "Matt Tomkins",
+   "EDM",
+   2,
+   2,
+   50,
+   0.88,
+   -0.6
+  ],
+  [
+   "Cooper Black",
+   "FLA",
+   1,
+   1,
+   21,
+   0.857,
+   -0.7
+  ],
+  [
+   "Carter George",
+   "LA",
+   1,
+   1,
+   29,
+   0.897,
+   0.1
+  ],
+  [
+   "Aleksei Kolosov",
+   "PHI",
+   1,
+   1,
+   24,
+   0.958,
+   1.6
+  ],
+  [
+   "Spencer Martin",
+   "NYR",
+   1,
+   0,
+   18,
+   0.833,
+   -1.0
+  ],
+  [
+   "Matt Murray",
+   "NSH",
+   1,
+   1,
+   20,
+   0.9,
+   0.2
+  ],
+  [
+   "James Reimer",
+   "NYR",
+   1,
+   1,
+   8,
+   0.625,
+   -2.1
+  ],
+  [
+   "Arsenii Sergeev",
+   "CGY",
+   1,
+   1,
+   34,
+   0.853,
+   -1.3
+  ],
+  [
+   "Mads Sogaard",
+   "TB",
+   1,
+   1,
+   27,
+   0.889,
+   -0.1
+  ]
+ ],
+ "games": [
+  [
+   "2026-12-22",
+   "19:00",
+   "STL",
+   "TB",
+   -1.5,
+   6.5,
+   200,
+   -245,
+   "",
+   {
+    "plAway": -125,
+    "plHome": 105,
+    "over": 114,
+    "under": -135,
+    "gA": "Joel Hofer",
+    "gH": "Dennis Hildeby",
+    "gsA": "Confirmed",
+    "gsH": "Unconfirmed"
+   }
+  ],
+  [
+   "2026-12-22",
+   "19:00",
+   "BOS",
+   "NYI",
+   1.5,
+   6.5,
+   -110,
+   -110,
+   "",
+   {
+    "plAway": 235,
+    "plHome": -290,
+    "over": 105,
+    "under": -125,
+    "gA": "Jeremy Swayman",
+    "gH": "Semyon Varlamov",
+    "gsA": "Unconfirmed",
+    "gsH": "Likely"
+   }
+  ],
+  [
+   "2026-12-22",
+   "19:00",
+   "NJ",
+   "NYR",
+   1.5,
+   6.5,
+   -162,
+   136,
+   "",
+   {
+    "plAway": 160,
+    "plHome": -192,
+    "over": -110,
+    "under": -110,
+    "gA": "Connor Hellebuyck",
+    "gH": "Dylan Garand",
+    "gsA": "Unconfirmed",
+    "gsH": "Unconfirmed"
+   }
+  ],
+  [
+   "2026-12-22",
+   "19:00",
+   "BUF",
+   "PIT",
+   1.5,
+   6.5,
+   -118,
+   -102,
+   "",
+   {
+    "plAway": 200,
+    "plHome": -245,
+    "over": -125,
+    "under": 105,
+    "gA": "Colten Ellis",
+    "gH": "Arturs Silovs",
+    "gsA": "Unconfirmed",
+    "gsH": "Unconfirmed"
+   }
+  ],
+  [
+   "2026-12-22",
+   "19:00",
+   "MTL",
+   "CBJ",
+   1.5,
+   6.5,
+   -162,
+   136,
+   "",
+   {
+    "plAway": 154,
+    "plHome": -185,
+    "over": 114,
+    "under": -135,
+    "gA": "Jacob Fowler",
+    "gH": "Cam Talbot",
+    "gsA": "Unconfirmed",
+    "gsH": "Unconfirmed"
+   }
+  ],
+  [
+   "2026-12-22",
+   "19:00",
+   "TOR",
+   "DET",
+   -1.5,
+   5.5,
+   130,
+   -155,
+   "",
+   {
+    "plAway": -205,
+    "plHome": 170,
+    "over": -135,
+    "under": 114,
+    "gA": "Anthony Stolarz",
+    "gH": "Michal Postava",
+    "gsA": "Likely",
+    "gsH": "Confirmed"
+   }
+  ],
+  [
+   "2026-12-22",
+   "20:00",
+   "WPG",
+   "NSH",
+   -1.5,
+   5.5,
+   130,
+   -155,
+   "",
+   {
+    "plAway": -205,
+    "plHome": 170,
+    "over": -135,
+    "under": 114,
+    "gA": "Stuart Skinner",
+    "gH": "Juuse Saros",
+    "gsA": "Unconfirmed",
+    "gsH": "Unconfirmed"
+   }
+  ],
+  [
+   "2026-12-22",
+   "20:00",
+   "CGY",
+   "DAL",
+   -1.5,
+   5.5,
+   200,
+   -245,
+   "",
+   {
+    "plAway": -130,
+    "plHome": 110,
+    "over": -115,
+    "under": -105,
+    "gA": "Devin Cooley",
+    "gH": "Jake Oettinger",
+    "gsA": "Unconfirmed",
+    "gsH": "Unconfirmed"
+   }
+  ],
+  [
+   "2026-12-22",
+   "20:00",
+   "LA",
+   "MIN",
+   -1.5,
+   5.5,
+   160,
+   -192,
+   "",
+   {
+    "plAway": -162,
+    "plHome": 136,
+    "over": -135,
+    "under": 114,
+    "gA": "Anton Forsberg",
+    "gH": "Jesper Wallstedt",
+    "gsA": "Unconfirmed",
+    "gsH": "Confirmed"
+   }
+  ],
+  [
+   "2026-12-22",
+   "21:30",
+   "VGK",
+   "ANA",
+   1.5,
+   6.5,
+   -122,
+   102,
+   "",
+   {
+    "plAway": 195,
+    "plHome": -238,
+    "over": -130,
+    "under": 110,
+    "gA": "Adin Hill",
+    "gH": "Ville Husso",
+    "gsA": "Unconfirmed",
+    "gsH": "Unconfirmed"
+   }
+  ],
+  [
+   "2026-12-22",
+   "21:40",
+   "SJ",
+   "SEA",
+   1.5,
+   6.5,
+   -122,
+   102,
+   "",
+   {
+    "plAway": 205,
+    "plHome": -250,
+    "over": -125,
+    "under": 105,
+    "gA": "Alex Nedeljkovic",
+    "gH": "Philipp Grubauer",
+    "gsA": "Unconfirmed",
+    "gsH": "Unconfirmed"
+   }
+  ]
+ ],
+ "finals": {
+  "WSH|TOR": [
+   3,
+   0
+  ],
+  "CAR|VGK": [
+   1,
+   4
+  ],
+  "UTA|VAN": [
+   1,
+   5
+  ]
+ },
+ "lockBefore": "18:00"
+}
