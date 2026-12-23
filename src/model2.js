@@ -118,15 +118,21 @@ const NBA_ROWS = [
 ];
 // tip times ET
 const NBA_GAMES = [
-  ["2026-12-23", "19:00", "CHA", "ORL", -3.5, 207.5, 125, -148, ""],
-  ["2026-12-23", "19:30", "POR", "BOS", -10.5, 217.5, 324, -413, "Peacock"],
-  ["2026-12-23", "19:30", "SAS", "BKN", 11.5, 216.5, -524, 398, ""],
-  ["2026-12-23", "19:30", "CHI", "MIA", -8.5, 237.5, 268, -333, ""],
-  ["2026-12-23", "19:30", "UTA", "NYK", -8.5, 223.5, 247, -304, ""],
-  ["2026-12-23", "19:30", "HOU", "PHI", 5.5, 224.5, -225, 186, "Prime Video"],
-  ["2026-12-23", "20:00", "MIN", "MIL", 10.5, 229.5, -449, 348, ""],
-  ["2026-12-23", "21:00", "IND", "PHX", -3.5, 225.5, 125, -148, ""],
-  ["2026-12-23", "22:00", "DEN", "LAL", -4.5, 233.5, 160, -191, "Prime Video"],
+  ["2026-12-23", "19:00", "DET", "ATL", -1.5, 217.5, 110, -130, ""],
+  ["2026-12-23", "19:00", "CHA", "ORL", -2.5, 206.5, 135, -161, ""],
+  ["2026-12-23", "19:00", "CLE", "WAS", 7.5, 227.5, -297, 241, ""],
+  ["2026-12-23", "19:30", "POR", "BOS", -9.5, 217.5, 339, -434, "Peacock"],
+  ["2026-12-23", "19:30", "SAS", "BKN", 11.5, 218.5, -515, 392, ""],
+  ["2026-12-23", "19:30", "CHI", "MIA", -8.5, 236.5, 276, -345, ""],
+  ["2026-12-23", "19:30", "UTA", "NYK", -8.5, 221.5, 206, -250, ""],
+  ["2026-12-23", "19:30", "HOU", "PHI", 4.5, 226.5, -218, 181, "Prime Video"],
+  ["2026-12-23", "20:00", "TOR", "MEM", -6.5, 217.5, 217, -264, ""],
+  ["2026-12-23", "20:00", "MIN", "MIL", 10.5, 230.5, -449, 348, ""],
+  ["2026-12-23", "20:00", "OKC", "NOP", -1.5, 225.5, -105, -113, ""],
+  ["2026-12-23", "21:00", "IND", "PHX", -2.5, 224.5, 124, -148, ""],
+  ["2026-12-23", "22:00", "DEN", "LAL", -4.5, 236.5, 155, -185, "Prime Video"],
+  ["2026-12-23", "22:00", "DAL", "SAC", 5.5, 223.5, -238, 196, ""],
+  ["2026-12-23", "22:30", "GSW", "LAC", 4.5, 225.5, -187, 156, ""],
 ];
 const NBA_VENUES={NYK:"Madison Square Garden",MIN:"Target Center",CHI:"United Center",DEN:"Ball Arena",PHX:"Mortgage Matchup Center",ATL:"State Farm Arena",DAL:"American Airlines Center",CLE:"Rocket Arena",MIL:"Fiserv Forum",BOS:"TD Garden",CHA:"Spectrum Center",IND:"Gainbridge Fieldhouse",UTA:"Delta Center",GSW:"Chase Center",SAC:"Golden 1 Center",PHI:"Xfinity Mobile Arena",OKC:"Paycom Center",DET:"Little Caesars Arena",NYK:"Madison Square Garden",SAS:"Frost Bank Center",ORL:"Kia Center",WAS:"Capital One Arena",BKN:"Barclays Center",MIA:"Kaseya Center",TOR:"Scotiabank Arena",MEM:"FedExForum",NOP:"Smoothie King Center",HOU:"Toyota Center",LAL:"Crypto.com Arena",POR:"Moda Center",LAC:"Intuit Dome"};
 
@@ -134,15 +140,15 @@ const NBA_VENUES={NYK:"Madison Square Garden",MIN:"Target Center",CHI:"United Ce
 const CBB_ROWS = /*CBBROWS*/;
 // tip times ET. [date, time, away, home, homeSpread, total, mlAway, mlHome, tv, extra]; null moneyline = not posted
 const CBB_GAMES = [
-  ["2026-12-23", "13:00", "NJIT", "Wagner", -2.5, 131.5, 127, -154, ""],
+  ["2026-12-23", "13:00", "NJIT", "Wagner", -3.5, 130.5, 134, -163, ""],
   ["2026-12-23", "14:00", "Ohio", "Robert Morris", 6.5, 147.5, -265, 215, ""],
-  ["2026-12-23", "15:00", "Georgetown", "UConn", -15.5, 148.5, 930, -1420, ""],
-  ["2026-12-23", "15:30", "New Mexico", "Boise State", 2.5, 163.5, -150, 124, ""],
-  ["2026-12-23", "18:00", "Marquette", "Butler", 8.5, 146.5, -335, 268, ""],
-  ["2026-12-23", "18:00", "Santa Clara", "Oregon State", -2.5, 167.5, 115, -139, ""],
-  ["2026-12-23", "19:00", "Southeastern Louisiana", "Dayton", -17.5, 142.5, 1260, -2100, ""],
-  ["2026-12-23", "20:00", "Idaho", "Arizona State", -21.5, 145.5, 2000, -4500, ""],
-  ["2026-12-23", "20:00", "St. John's", "Seton Hall", 8.5, 142.5, -339, 271, ""],
+  ["2026-12-23", "15:00", "Georgetown", "UConn", -14.5, 148.5, 840, -1240, ""],
+  ["2026-12-23", "15:30", "New Mexico", "Boise State", 3.5, 163.5, -158, 131, ""],
+  ["2026-12-23", "18:00", "Marquette", "Butler", 7.5, 146.5, -335, 268, ""],
+  ["2026-12-23", "18:00", "Santa Clara", "Oregon State", -2.5, 167.5, 120, -144, ""],
+  ["2026-12-23", "19:00", "Southeastern Louisiana", "Dayton", -16.5, 142.5, 1260, -2100, ""],
+  ["2026-12-23", "20:00", "Idaho", "Arizona State", -20.5, 145.5, 2000, -4500, ""],
+  ["2026-12-23", "20:00", "St. John's", "Seton Hall", 8.5, 141.5, -370, 294, ""],
 ];
 
 // NHL (beta): team stats per game (Kalshi team stats page) and goalie stats (hockey-reference).
@@ -323,7 +329,7 @@ const LEAGUES = {
     cfg:{basePts:28.0, plays:68, regress:0.40, sdMargin:15.5, sdTotal:15.0, srScale:2.5, passScale:0.65, wModel:0.30, hfa:2.5, keys:[3,7], calibrateTotals:true},
     footer:"Lines: DraftKings via ESPN, Dec 23 at 9:05 AM CT. Team stats (EPA per play, success rate, pass EPA) through conference championship week. Army–Navy and bowl games at neutral sites get no home edge; College Football Playoff first-round games are on campus. Bowl lines can move a lot on opt-outs and transfers, which the model does not see. Finished games drop off once they end.",
   },
-  nba: { key:"nba", label:"NBA", weekLabel:"Wed Dec 23", dataDate:"2026-12-22", linesAt:"2026-12-23T13:47Z",
+  nba: { key:"nba", label:"NBA", weekLabel:"Wed Dec 23", dataDate:"2026-12-22", linesAt:"2026-12-23T16:39Z",
     cfg:{basePts:115, plays:100, regress:0.85, sdMargin:12.5, sdTotal:18.0, wModel:0.40, hfa:2.0, keys:[], anchorTotals:false, wTotal:0.25},
     footer:"Lines from DraftKings via ESPN, Dec 23. Finished games drop off once they end.",
   },
@@ -331,7 +337,7 @@ const LEAGUES = {
     cfg:{regressGP:8, wShots:0.5, hfa:0.20, wModel:0.65, goaliePrior:600, maxGoals:12, tieBoost:1.35, wXG:0.75, otGoals:0.08},
     footer:"Beta. Lines from DraftKings via ESPN, Dec 23. Starting goalies from Daily Faceoff. Finished games drop off once they end.",
   },
-  cbb: { key:"cbb", label:"CBB", weekLabel:"Wed Dec 23", dataDate:"2026-12-17", linesAt:"2026-12-23T13:47Z",
+  cbb: { key:"cbb", label:"CBB", weekLabel:"Wed Dec 23", dataDate:"2026-12-17", linesAt:"2026-12-23T16:39Z",
     cfg:{basePts:70, plays:68, regress:1.0, sdMargin:10.5, sdGrow:0.12, sdTotal:12.0, wModel:0.35, bigStart:20, bigK:0.027, wTotal:0.33, hfa:3.2, keys:[]},
     footer:"Lines from DraftKings via ESPN, Dec 23. Games without a posted line are left off. Finished games drop off once they end.",
   },
