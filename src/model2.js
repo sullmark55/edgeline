@@ -118,11 +118,14 @@ const NBA_ROWS = [
 ];
 // tip times ET
 const NBA_GAMES = [
-  ["2026-12-25", "12:00", "SAS", "NYK", 4.5, 213.5, -185, 155, "ABC/ESPN"],
-  ["2026-12-25", "14:30", "MIA", "BOS", -6.5, 226.5, 191, -230, "ABC/ESPN"],
-  ["2026-12-25", "17:00", "PHI", "LAL", 1.5, 219.5, -110, -108, "ABC/ESPN"],
-  ["2026-12-25", "20:00", "OKC", "MIN", -4.5, 223.5, 155, -185, "ABC/ESPN"],
-  ["2026-12-25", "22:30", "DEN", "GSW", 4.5, 234.5, -191, 160, "ABC/ESPN"],
+  ["2026-12-26", "13:00", "POR", "WAS", 5.5, 223.5, -224, 186, ""],
+  ["2026-12-26", "15:30", "CHA", "ATL", -4.5, 214.5, 149, -178, ""],
+  ["2026-12-26", "17:00", "IND", "UTA", 2.5, 233.5, -148, 125, ""],
+  ["2026-12-26", "18:00", "NOP", "BKN", -2.5, 225.5, 119, -141, ""],
+  ["2026-12-26", "19:00", "TOR", "ORL", -3.5, 216.5, 125, -148, ""],
+  ["2026-12-26", "20:00", "PHX", "DAL", -3.5, 222.5, 135, -161, ""],
+  ["2026-12-26", "20:00", "DET", "CHI", 3.5, 226.5, -159, null, ""],
+  ["2026-12-26", "22:30", "MEM", "LAC", 8.5, 220.5, -344, 276, ""],
 ];
 const NBA_VENUES={NYK:"Madison Square Garden",MIN:"Target Center",CHI:"United Center",DEN:"Ball Arena",PHX:"Mortgage Matchup Center",ATL:"State Farm Arena",DAL:"American Airlines Center",CLE:"Rocket Arena",MIL:"Fiserv Forum",BOS:"TD Garden",CHA:"Spectrum Center",IND:"Gainbridge Fieldhouse",UTA:"Delta Center",GSW:"Chase Center",SAC:"Golden 1 Center",PHI:"Xfinity Mobile Arena",OKC:"Paycom Center",DET:"Little Caesars Arena",NYK:"Madison Square Garden",SAS:"Frost Bank Center",ORL:"Kia Center",WAS:"Capital One Arena",BKN:"Barclays Center",MIA:"Kaseya Center",TOR:"Scotiabank Arena",MEM:"FedExForum",NOP:"Smoothie King Center",HOU:"Toyota Center",LAL:"Crypto.com Arena",POR:"Moda Center",LAC:"Intuit Dome"};
 
@@ -136,38 +139,38 @@ const CBB_GAMES = [
 // NHL (beta): team stats per game (Kalshi team stats page) and goalie stats (hockey-reference).
 // [abbr, nickname, gp, goalsFor/gp, goalsAgainst/gp, shotsFor/gp, shotsAgainst/gp, PP%, PK%]
 const NHL_TEAMS = [
-  ["NJ", "Devils", 37, 4.0, 2.78, 31.4, 26.0, 21.6, 75.0],
   ["CAR", "Hurricanes", 36, 3.97, 2.11, 34.0, 23.0, 25.0, 84.4],
+  ["NJ", "Devils", 38, 3.95, 2.79, 31.3, 25.8, 20.8, 74.5],
   ["COL", "Avalanche", 36, 3.81, 2.81, 31.4, 27.0, 23.9, 83.7],
-  ["ANA", "Ducks", 38, 3.61, 3.68, 26.8, 25.4, 31.6, 74.8],
+  ["ANA", "Ducks", 39, 3.59, 3.62, 26.9, 25.4, 31.1, 74.6],
   ["EDM", "Oilers", 39, 3.56, 2.62, 25.4, 26.6, 28.6, 80.6],
   ["WSH", "Capitals", 34, 3.56, 3.29, 28.9, 25.6, 25.0, 78.6],
-  ["MIN", "Wild", 38, 3.47, 2.53, 29.3, 25.0, 24.4, 76.0],
-  ["VGK", "Golden Knights", 37, 3.41, 2.86, 29.2, 25.9, 28.7, 78.9],
-  ["SEA", "Kraken", 35, 3.37, 3.66, 24.7, 30.9, 20.0, 71.0],
-  ["STL", "Blues", 38, 3.37, 3.26, 26.1, 30.4, 23.0, 75.9],
-  ["BOS", "Bruins", 36, 3.33, 3.17, 27.1, 28.7, 22.5, 79.7],
+  ["MIN", "Wild", 39, 3.46, 2.69, 29.3, 25.0, 24.0, 73.8],
+  ["VGK", "Golden Knights", 38, 3.34, 2.87, 29.1, 26.0, 28.8, 79.4],
+  ["SEA", "Kraken", 36, 3.33, 3.69, 24.8, 30.7, 20.4, 69.6],
   ["FLA", "Panthers", 37, 3.32, 2.92, 29.0, 26.2, 23.3, 82.4],
-  ["BUF", "Sabres", 36, 3.25, 3.22, 27.2, 27.6, 14.4, 74.5],
-  ["NSH", "Predators", 36, 3.22, 2.89, 27.4, 28.5, 23.5, 90.0],
-  ["TB", "Lightning", 36, 3.17, 2.94, 28.6, 24.8, 19.1, 77.7],
+  ["STL", "Blues", 39, 3.31, 3.21, 26.2, 30.4, 22.8, 76.4],
+  ["BOS", "Bruins", 37, 3.3, 3.22, 26.9, 28.6, 23.0, 78.4],
+  ["BUF", "Sabres", 37, 3.27, 3.22, 27.1, 27.7, 14.2, 75.4],
+  ["NSH", "Predators", 37, 3.19, 2.86, 27.5, 28.8, 23.1, 89.0],
   ["OTT", "Senators", 38, 3.16, 2.74, 25.6, 26.2, 11.5, 81.1],
   ["UTA", "Mammoth", 39, 3.13, 3.28, 28.5, 25.7, 25.8, 74.6],
-  ["WPG", "Jets", 38, 3.05, 3.13, 26.9, 29.4, 21.4, 75.5],
-  ["DAL", "Stars", 35, 3.03, 2.66, 26.8, 24.1, 25.6, 86.7],
-  ["PIT", "Penguins", 36, 3.03, 3.39, 27.7, 28.0, 17.3, 79.1],
-  ["LA", "Kings", 34, 2.91, 3.32, 28.4, 28.1, 23.3, 73.5],
-  ["MTL", "Canadiens", 37, 2.86, 3.0, 27.2, 27.3, 17.0, 78.8],
-  ["NYI", "Islanders", 36, 2.86, 2.81, 27.1, 29.6, 15.6, 81.7],
-  ["NYR", "Rangers", 37, 2.78, 3.16, 25.9, 27.8, 22.9, 83.1],
-  ["SJ", "Sharks", 39, 2.77, 3.69, 27.6, 30.3, 22.6, 69.5],
-  ["TOR", "Maple Leafs", 38, 2.76, 3.29, 26.8, 29.5, 24.0, 80.0],
+  ["TB", "Lightning", 37, 3.11, 2.89, 28.7, 24.9, 18.8, 77.9],
+  ["LA", "Kings", 35, 3.09, 3.31, 28.3, 28.1, 25.5, 74.0],
+  ["DAL", "Stars", 36, 3.08, 2.64, 27.1, 24.1, 24.5, 86.3],
+  ["PIT", "Penguins", 37, 3.03, 3.41, 27.9, 27.8, 16.7, 79.6],
+  ["WPG", "Jets", 39, 3.03, 3.1, 27.2, 29.4, 22.1, 75.9],
+  ["NYI", "Islanders", 37, 2.92, 2.78, 27.1, 29.3, 17.3, 81.1],
+  ["MTL", "Canadiens", 38, 2.87, 3.03, 27.0, 27.3, 16.7, 78.2],
+  ["SJ", "Sharks", 40, 2.83, 3.65, 27.5, 30.2, 23.7, 69.4],
+  ["NYR", "Rangers", 38, 2.79, 3.13, 25.7, 27.8, 23.4, 83.6],
+  ["TOR", "Maple Leafs", 39, 2.77, 3.36, 26.7, 29.6, 23.5, 79.5],
   ["PHI", "Flyers", 39, 2.74, 3.13, 25.0, 27.3, 19.3, 77.8],
-  ["CBJ", "Blue Jackets", 35, 2.66, 3.23, 26.8, 28.5, 17.3, 75.6],
+  ["CBJ", "Blue Jackets", 36, 2.69, 3.22, 26.9, 28.3, 18.3, 76.1],
+  ["DET", "Red Wings", 37, 2.68, 3.03, 28.4, 24.9, 22.8, 73.9],
   ["VAN", "Canucks", 39, 2.59, 4.23, 23.0, 29.7, 20.5, 59.5],
-  ["DET", "Red Wings", 36, 2.58, 3.03, 28.3, 24.9, 22.2, 73.3],
   ["CHI", "Blackhawks", 36, 2.5, 3.81, 22.9, 30.0, 21.0, 81.6],
-  ["CGY", "Flames", 37, 2.49, 3.59, 28.0, 30.2, 18.5, 81.8],
+  ["CGY", "Flames", 38, 2.47, 3.63, 27.9, 30.4, 18.8, 82.5],
 ];
 // MoneyPuck team expected goals (flurry + score/venue adjusted), loaded with nhl_moneypuck.py.
 // [abbr, gp, evSec, evXGF, evXGA, ppSec, ppXGF, ppXGA, pkSec, pkXGF, pkXGA, goalsFor, goalsAgainst]  (5on5 = ev, 5on4 = pp, 4on5 = pk)
@@ -297,6 +300,17 @@ const NHL_GOALIES = [
 // puck drop ET. [date, time, away, home, homePuckLine(-1.5/+1.5), total, mlAway, mlHome, tv, extra]
 // extra: plAway/plHome puck line prices, over/under prices, gA/gH starting goalies, gsA/gsH status (Confirmed/Likely/Unconfirmed)
 const NHL_GAMES = [
+  ["2026-12-26", "18:00", "TB", "FLA", -1.5, 5.5, 105, -125, "", {"plAway": -245, "plHome": 200, "over": -125, "under": 105, "gA": "Andrei Vasilevskiy", "gH": "Jacob Markstrom", "gsA": "Unconfirmed", "gsH": "Unconfirmed"}],
+  ["2026-12-26", "19:00", "NYI", "BOS", -1.5, 6.5, 105, -125, "", {"plAway": -225, "plHome": 185, "over": 110, "under": -130, "gA": "Semyon Varlamov", "gH": "Jeremy Swayman", "gsA": "Unconfirmed", "gsH": "Unconfirmed"}],
+  ["2026-12-26", "19:00", "NJ", "BUF", 1.5, 6.5, -142, 120, "", {"plAway": 170, "plHome": -205, "over": -112, "under": -108, "gA": "Connor Hellebuyck", "gH": "Colten Ellis", "gsA": "Unconfirmed", "gsH": "Unconfirmed"}],
+  ["2026-12-26", "19:00", "TOR", "MTL", -1.5, 6.5, 160, -192, "", {"plAway": -162, "plHome": 136, "over": 110, "under": -130, "gA": "Anthony Stolarz", "gH": "Jakub Dobes", "gsA": "Unconfirmed", "gsH": "Unconfirmed"}],
+  ["2026-12-26", "19:00", "PIT", "CAR", -1.5, 6.5, 275, -345, "", {"plAway": 110, "plHome": -130, "over": -115, "under": -105, "gA": "Sergei Murashov", "gH": "Pyotr Kochetkov", "gsA": "Unconfirmed", "gsH": "Unconfirmed"}],
+  ["2026-12-26", "19:00", "DET", "NSH", -1.5, 5.5, 124, -148, "", {"plAway": -198, "plHome": 164, "over": -130, "under": 110, "gA": "Michal Postava", "gH": "Juuse Saros", "gsA": "Unconfirmed", "gsH": "Unconfirmed"}],
+  ["2026-12-26", "19:00", "WPG", "MIN", -1.5, 6.5, 164, -198, "", {"plAway": -155, "plHome": 130, "over": 110, "under": -130, "gA": "Stuart Skinner", "gH": "Jesper Wallstedt", "gsA": "Unconfirmed", "gsH": "Unconfirmed"}],
+  ["2026-12-26", "20:00", "CBJ", "WSH", -1.5, 6.5, 160, -192, "", {"plAway": -155, "plHome": 130, "over": 105, "under": -125, "gA": "Jet Greaves", "gH": "Logan Thompson", "gsA": "Unconfirmed", "gsH": "Unconfirmed"}],
+  ["2026-12-26", "22:00", "VAN", "CGY", -1.5, 6.5, 150, -180, "", {"plAway": -162, "plHome": 136, "over": -105, "under": -115, "gA": "Leevi Merilainen", "gH": "Dustin Wolf", "gsA": "Unconfirmed", "gsH": "Unconfirmed"}],
+  ["2026-12-26", "22:00", "UTA", "LA", 1.5, 6.5, -122, 102, "", {"plAway": 205, "plHome": -250, "over": 105, "under": -125, "gA": "Karel Vejmelka", "gH": "Anton Forsberg", "gsA": "Unconfirmed", "gsH": "Unconfirmed"}],
+  ["2026-12-26", "22:00", "VGK", "SJ", 1.5, 6.5, -166, 140, "", {"plAway": 142, "plHome": -170, "over": -105, "under": -115, "gA": "Carter Hart", "gH": "Alex Nedeljkovic", "gsA": "Unconfirmed", "gsH": "Unconfirmed"}],
 ];
 const NHL_VENUES={ANA:"Honda Center",BOS:"TD Garden",BUF:"KeyBank Center",CGY:"Scotiabank Saddledome",CAR:"Lenovo Center",CHI:"United Center",COL:"Ball Arena",CBJ:"Nationwide Arena",DAL:"American Airlines Center",DET:"Little Caesars Arena",EDM:"Rogers Place",FLA:"Amerant Bank Arena",LA:"Crypto.com Arena",MIN:"Grand Casino Arena",MTL:"Bell Centre",NSH:"Bridgestone Arena",NJ:"Prudential Center",NYI:"UBS Arena",NYR:"Madison Square Garden",OTT:"Canadian Tire Centre",PHI:"Xfinity Mobile Arena",PIT:"PPG Paints Arena",SJ:"SAP Center",SEA:"Climate Pledge Arena",STL:"Enterprise Center",TB:"Benchmark International Arena",TOR:"Scotiabank Arena",UTA:"Delta Center",VAN:"Rogers Arena",VGK:"T-Mobile Arena",WSH:"Capital One Arena",WPG:"Canada Life Centre"};
 
@@ -312,17 +326,17 @@ const LEAGUES = {
     cfg:{basePts:28.0, plays:68, regress:0.40, sdMargin:15.5, sdTotal:15.0, srScale:2.5, passScale:0.65, wModel:0.30, hfa:2.5, keys:[3,7], calibrateTotals:true},
     footer:"Lines: DraftKings via ESPN, Dec 23 at 9:05 AM CT. Team stats (EPA per play, success rate, pass EPA) through conference championship week. Army–Navy and bowl games at neutral sites get no home edge; College Football Playoff first-round games are on campus. Bowl lines can move a lot on opt-outs and transfers, which the model does not see. Finished games drop off once they end.",
   },
-  nba: { key:"nba", label:"NBA", weekLabel:"Fri Dec 25", dataDate:"2026-12-22", linesAt:"2026-12-25T16:39Z",
+  nba: { key:"nba", label:"NBA", weekLabel:"Sat Dec 26", dataDate:"2026-12-22", linesAt:"2026-12-26T13:40Z",
     cfg:{basePts:115, plays:100, regress:0.85, sdMargin:12.5, sdTotal:18.0, wModel:0.40, hfa:2.0, keys:[], anchorTotals:false, wTotal:0.25},
-    footer:"Lines from DraftKings via ESPN (moneylines) and FantasyData (spreads, totals), Dec 25. Finished games drop off once they end.",
+    footer:"Lines from DraftKings via ESPN and Oddspedia (DET-CHI), Dec 26. Finished games drop off once they end.",
   },
-  nhl: { key:"nhl", label:"NHL", beta:true, weekLabel:"Fri Dec 25", dataDate:"2026-12-24", xgDate:"2026-11-23", linesAt:"2026-12-22T22:54Z",
+  nhl: { key:"nhl", label:"NHL", beta:true, weekLabel:"Sat Dec 26", dataDate:"2026-12-26", xgDate:"2026-11-23", linesAt:"2026-12-26T13:40Z",
     cfg:{regressGP:8, wShots:0.5, hfa:0.20, wModel:0.65, goaliePrior:600, maxGoals:12, tieBoost:1.35, wXG:0.75, otGoals:0.08},
-    footer:"Beta. Lines from DraftKings via ESPN, Dec 25. Starting goalies from Daily Faceoff. Finished games drop off once they end.",
+    footer:"Beta. Lines from DraftKings via ESPN, Dec 26. Starting goalies from Daily Faceoff. Finished games drop off once they end.",
   },
-  cbb: { key:"cbb", label:"CBB", weekLabel:"Fri Dec 25", dataDate:"2026-12-17", linesAt:"2026-12-23T16:39Z",
+  cbb: { key:"cbb", label:"CBB", weekLabel:"Sat Dec 26", dataDate:"2026-12-17", linesAt:"2026-12-23T16:39Z",
     cfg:{basePts:70, plays:68, regress:1.0, sdMargin:10.5, sdGrow:0.12, sdTotal:12.0, wModel:0.35, bigStart:20, bigK:0.027, wTotal:0.33, hfa:3.2, keys:[]},
-    footer:"Lines from DraftKings via ESPN, Dec 25. Games without a posted line are left off. Finished games drop off once they end.",
+    footer:"Lines from DraftKings via ESPN, Dec 26. Games without a posted line are left off. Finished games drop off once they end.",
   },
 };
 
