@@ -1,1 +1,238 @@
-{"label": "Sat Dec 26", "footer": "Beta. Lines from DraftKings via ESPN, Dec 26. Starting goalies from Daily Faceoff. Finished games drop off once they end.", "games": [["2026-12-26", "18:00", "TB", "FLA", -1.5, 5.5, -105, -115, "", {"plAway": -258, "plHome": 210, "over": -125, "under": 105, "gA": "Andrei Vasilevskiy", "gH": "Jacob Markstrom", "gsA": "Unconfirmed", "gsH": "Unconfirmed"}], ["2026-12-26", "19:00", "NYI", "BOS", -1.5, 6.5, 110, -130, "", {"plAway": -225, "plHome": 185, "over": 105, "under": -125, "gA": "Semyon Varlamov", "gH": "Jeremy Swayman", "gsA": "Unconfirmed", "gsH": "Unconfirmed"}], ["2026-12-26", "19:00", "NJ", "BUF", 1.5, 6.5, -142, 120, "", {"plAway": 170, "plHome": -205, "over": -112, "under": -108, "gA": "Connor Hellebuyck", "gH": "Colten Ellis", "gsA": "Unconfirmed", "gsH": "Unconfirmed"}], ["2026-12-26", "19:00", "TOR", "MTL", -1.5, 6.5, 154, -185, "", {"plAway": -162, "plHome": 136, "over": 110, "under": -130, "gA": "Anthony Stolarz", "gH": "Jakub Dobes", "gsA": "Unconfirmed", "gsH": "Unconfirmed"}], ["2026-12-26", "19:00", "PIT", "CAR", -1.5, 6.5, 275, -345, "", {"plAway": 114, "plHome": -135, "over": -115, "under": -105, "gA": "Sergei Murashov", "gH": "Pyotr Kochetkov", "gsA": "Unconfirmed", "gsH": "Unconfirmed"}], ["2026-12-26", "19:00", "DET", "NSH", -1.5, 6.5, 114, -135, "", {"plAway": -218, "plHome": 180, "over": 114, "under": -135, "gA": "Michal Postava", "gH": "Juuse Saros", "gsA": "Unconfirmed", "gsH": "Unconfirmed"}], ["2026-12-26", "19:00", "WPG", "MIN", -1.5, 6.5, 180, -218, "", {"plAway": -155, "plHome": 130, "over": 110, "under": -130, "gA": "Stuart Skinner", "gH": "Jesper Wallstedt", "gsA": "Unconfirmed", "gsH": "Unconfirmed"}], ["2026-12-26", "20:00", "CBJ", "WSH", -1.5, 6.5, 160, -192, "", {"plAway": -155, "plHome": 130, "over": 105, "under": -125, "gA": "Jet Greaves", "gH": "Logan Thompson", "gsA": "Unconfirmed", "gsH": "Unconfirmed"}], ["2026-12-26", "22:00", "VAN", "CGY", -1.5, 6.5, 150, -180, "", {"plAway": -162, "plHome": 136, "over": -105, "under": -115, "gA": "Leevi Merilainen", "gH": "Dustin Wolf", "gsA": "Unconfirmed", "gsH": "Unconfirmed"}], ["2026-12-26", "22:00", "UTA", "LA", 1.5, 6.5, -122, 102, "", {"plAway": 205, "plHome": -250, "over": 105, "under": -125, "gA": "Karel Vejmelka", "gH": "Anton Forsberg", "gsA": "Unconfirmed", "gsH": "Unconfirmed"}], ["2026-12-26", "22:00", "VGK", "SJ", 1.5, 6.5, -166, 140, "", {"plAway": 150, "plHome": -180, "over": -105, "under": -115, "gA": "Carter Hart", "gH": "Alex Nedeljkovic", "gsA": "Unconfirmed", "gsH": "Unconfirmed"}]], "finals": {}, "lockBefore": "18:00"}
+{
+ "label": "Sat Dec 26",
+ "footer": "Beta. Lines from DraftKings via ESPN, Dec 26 2:36 PM CT. Starting goalies from Daily Faceoff. Finished games drop off once they end.",
+ "games": [
+  [
+   "2026-12-26",
+   "18:00",
+   "TB",
+   "FLA",
+   -1.5,
+   6.5,
+   -110,
+   -110,
+   "",
+   {
+    "plAway": -270,
+    "plHome": 220,
+    "over": 114,
+    "under": -135,
+    "gA": "Andrei Vasilevskiy",
+    "gH": "Jacob Markstrom",
+    "gsA": "Unconfirmed",
+    "gsH": "Confirmed"
+   }
+  ],
+  [
+   "2026-12-26",
+   "19:00",
+   "NYI",
+   "BOS",
+   -1.5,
+   6.5,
+   110,
+   -130,
+   "",
+   {
+    "plAway": -225,
+    "plHome": 185,
+    "over": 102,
+    "under": -122,
+    "gA": "Semyon Varlamov",
+    "gH": "Michael DiPietro",
+    "gsA": "Confirmed",
+    "gsH": "Confirmed"
+   }
+  ],
+  [
+   "2026-12-26",
+   "19:00",
+   "NJ",
+   "BUF",
+   1.5,
+   6.5,
+   -142,
+   120,
+   "",
+   {
+    "plAway": 170,
+    "plHome": -205,
+    "over": -112,
+    "under": -108,
+    "gA": "Connor Hellebuyck",
+    "gH": "Colten Ellis",
+    "gsA": "Confirmed",
+    "gsH": "Likely"
+   }
+  ],
+  [
+   "2026-12-26",
+   "19:00",
+   "TOR",
+   "MTL",
+   -1.5,
+   6.5,
+   124,
+   -148,
+   "",
+   {
+    "plAway": -185,
+    "plHome": 154,
+    "over": 110,
+    "under": -130,
+    "gA": "Anthony Stolarz",
+    "gH": "Jakub Dobes",
+    "gsA": "Likely",
+    "gsH": "Confirmed"
+   }
+  ],
+  [
+   "2026-12-26",
+   "19:00",
+   "PIT",
+   "CAR",
+   -1.5,
+   6.5,
+   295,
+   -375,
+   "",
+   {
+    "plAway": 114,
+    "plHome": -135,
+    "over": -102,
+    "under": -118,
+    "gA": "Arturs Silovs",
+    "gH": "Pyotr Kochetkov",
+    "gsA": "Confirmed",
+    "gsH": "Likely"
+   }
+  ],
+  [
+   "2026-12-26",
+   "19:00",
+   "DET",
+   "NSH",
+   -1.5,
+   6.5,
+   114,
+   -135,
+   "",
+   {
+    "plAway": -218,
+    "plHome": 180,
+    "over": 114,
+    "under": -135,
+    "gA": "Michal Postava",
+    "gH": "Juuse Saros",
+    "gsA": "Unconfirmed",
+    "gsH": "Likely"
+   }
+  ],
+  [
+   "2026-12-26",
+   "19:00",
+   "WPG",
+   "MIN",
+   -1.5,
+   6.5,
+   180,
+   -218,
+   "",
+   {
+    "plAway": -135,
+    "plHome": 114,
+    "over": 110,
+    "under": -130,
+    "gA": "Stuart Skinner",
+    "gH": "Jesper Wallstedt",
+    "gsA": "Likely",
+    "gsH": "Confirmed"
+   }
+  ],
+  [
+   "2026-12-26",
+   "20:00",
+   "CBJ",
+   "WSH",
+   -1.5,
+   6.5,
+   160,
+   -192,
+   "",
+   {
+    "plAway": -155,
+    "plHome": 130,
+    "over": 110,
+    "under": -130,
+    "gA": "Jet Greaves",
+    "gH": "Logan Thompson",
+    "gsA": "Likely",
+    "gsH": "Confirmed"
+   }
+  ],
+  [
+   "2026-12-26",
+   "22:00",
+   "VAN",
+   "CGY",
+   -1.5,
+   6.5,
+   150,
+   -180,
+   "",
+   {
+    "plAway": -162,
+    "plHome": 136,
+    "over": -105,
+    "under": -115,
+    "gA": "Leevi Merilainen",
+    "gH": "Dustin Wolf",
+    "gsA": "Likely",
+    "gsH": "Confirmed"
+   }
+  ],
+  [
+   "2026-12-26",
+   "22:00",
+   "UTA",
+   "LA",
+   1.5,
+   6.5,
+   -130,
+   110,
+   "",
+   {
+    "plAway": 205,
+    "plHome": -250,
+    "over": 110,
+    "under": -130,
+    "gA": "Karel Vejmelka",
+    "gH": "Anton Forsberg",
+    "gsA": "Unconfirmed",
+    "gsH": "Unconfirmed"
+   }
+  ],
+  [
+   "2026-12-26",
+   "22:00",
+   "VGK",
+   "SJ",
+   1.5,
+   6.5,
+   -166,
+   140,
+   "",
+   {
+    "plAway": 145,
+    "plHome": -175,
+    "over": -105,
+    "under": -115,
+    "gA": "Adin Hill",
+    "gH": "Alex Nedeljkovic",
+    "gsA": "Unconfirmed",
+    "gsH": "Unconfirmed"
+   }
+  ]
+ ],
+ "finals": {}
+}
