@@ -310,12 +310,12 @@ const NHL_GOALIES = [
 // extra: plAway/plHome puck line prices, over/under prices, gA/gH starting goalies, gsA/gsH status (Confirmed/Likely/Unconfirmed)
 const NHL_GAMES = [
   ["2026-12-28", "14:00", "VGK", "MIN", -1.5, 6.5, 124, -148, "", {"plAway": -205, "plHome": 170, "over": 105, "under": -125, "gA": "Adin Hill", "gH": "Filip Gustavsson", "gsA": "Unconfirmed", "gsH": "Confirmed"}],
-  ["2026-12-28", "19:00", "DET", "BUF", -1.5, 6.5, 120, -142, "", {"plAway": -218, "plHome": 180, "over": -102, "under": -118, "gA": "Michal Postava", "gH": "Colten Ellis", "gsA": "Unconfirmed", "gsH": "Unconfirmed"}],
-  ["2026-12-28", "19:00", "NSH", "FLA", -1.5, 6.5, 145, -175, "", {"plAway": -175, "plHome": 145, "over": -102, "under": -118, "gA": "Juuse Saros", "gH": "Jacob Markstrom", "gsA": "Unconfirmed", "gsH": "Unconfirmed"}],
-  ["2026-12-28", "19:00", "EDM", "WSH", -1.5, 6.5, 130, -155, "", {"plAway": -198, "plHome": 164, "over": 110, "under": -130, "gA": "Devon Levi", "gH": "Logan Thompson", "gsA": "Unconfirmed", "gsH": "Unconfirmed"}],
-  ["2026-12-28", "19:00", "TB", "CAR", -1.5, 6.5, 180, -218, "", {"plAway": -142, "plHome": 120, "over": 110, "under": -130, "gA": "Andrei Vasilevskiy", "gH": "Pyotr Kochetkov", "gsA": "Unconfirmed", "gsH": "Unconfirmed"}],
-  ["2026-12-28", "20:00", "SJ", "WPG", -1.5, 6.5, 120, -142, "", {"plAway": -205, "plHome": 170, "over": -112, "under": -108, "gA": "Alex Nedeljkovic", "gH": "Stuart Skinner", "gsA": "Unconfirmed", "gsH": "Unconfirmed"}],
-  ["2026-12-28", "21:30", "LA", "VAN", 1.5, 6.5, -238, 195, "", {"plAway": 110, "plHome": -130, "over": 105, "under": -125, "gA": "Anton Forsberg", "gH": "Leevi Merilainen", "gsA": "Unconfirmed", "gsH": "Unconfirmed"}],
+  ["2026-12-28", "19:00", "DET", "BUF", -1.5, 6.5, 110, -130, "", {"plAway": -218, "plHome": 180, "over": 105, "under": -125, "gA": "Michal Postava", "gH": "Colten Ellis", "gsA": "Confirmed", "gsH": "Confirmed"}],
+  ["2026-12-28", "19:00", "NSH", "FLA", -1.5, 6.5, 145, -175, "", {"plAway": -175, "plHome": 145, "over": -102, "under": -118, "gA": "Juuse Saros", "gH": "Akira Schmid", "gsA": "Unconfirmed", "gsH": "Confirmed"}],
+  ["2026-12-28", "19:00", "EDM", "WSH", -1.5, 6.5, 142, -170, "", {"plAway": -192, "plHome": 160, "over": 105, "under": -125, "gA": "Tristan Jarry", "gH": "Logan Thompson", "gsA": "Confirmed", "gsH": "Likely"}],
+  ["2026-12-28", "19:00", "TB", "CAR", -1.5, 5.5, 195, -238, "", {"plAway": -130, "plHome": 110, "over": -130, "under": 110, "gA": "Andrei Vasilevskiy", "gH": "Pyotr Kochetkov", "gsA": "Unconfirmed", "gsH": "Unconfirmed"}],
+  ["2026-12-28", "20:00", "SJ", "WPG", -1.5, 6.5, 120, -142, "", {"plAway": -205, "plHome": 170, "over": -108, "under": -112, "gA": "Alex Nedeljkovic", "gH": "Stuart Skinner", "gsA": "Confirmed", "gsH": "Confirmed"}],
+  ["2026-12-28", "21:30", "LA", "VAN", 1.5, 6.5, -238, 195, "", {"plAway": 110, "plHome": -130, "over": 102, "under": -122, "gA": "Anton Forsberg", "gH": "Kevin Lankinen", "gsA": "Likely", "gsH": "Confirmed"}],
 ];
 const NHL_VENUES={ANA:"Honda Center",BOS:"TD Garden",BUF:"KeyBank Center",CGY:"Scotiabank Saddledome",CAR:"Lenovo Center",CHI:"United Center",COL:"Ball Arena",CBJ:"Nationwide Arena",DAL:"American Airlines Center",DET:"Little Caesars Arena",EDM:"Rogers Place",FLA:"Amerant Bank Arena",LA:"Crypto.com Arena",MIN:"Grand Casino Arena",MTL:"Bell Centre",NSH:"Bridgestone Arena",NJ:"Prudential Center",NYI:"UBS Arena",NYR:"Madison Square Garden",OTT:"Canadian Tire Centre",PHI:"Xfinity Mobile Arena",PIT:"PPG Paints Arena",SJ:"SAP Center",SEA:"Climate Pledge Arena",STL:"Enterprise Center",TB:"Benchmark International Arena",TOR:"Scotiabank Arena",UTA:"Delta Center",VAN:"Rogers Arena",VGK:"T-Mobile Arena",WSH:"Capital One Arena",WPG:"Canada Life Centre"};
 
@@ -335,9 +335,9 @@ const LEAGUES = {
     cfg:{basePts:115, plays:100, regress:0.85, sdMargin:12.5, sdTotal:18.0, wModel:0.40, hfa:2.0, keys:[], anchorTotals:false, wTotal:0.25},
     footer:"Lines from DraftKings via ESPN, Dec 28. Finished games drop off once they end.",
   },
-  nhl: { key:"nhl", label:"NHL", beta:true, weekLabel:"Mon Dec 28", dataDate:"2026-12-28", xgDate:"2026-11-23", linesAt:"2026-12-28T16:45Z",
+  nhl: { key:"nhl", label:"NHL", beta:true, weekLabel:"Mon Dec 28", dataDate:"2026-12-28", xgDate:"2026-11-23", linesAt:"2026-12-28T22:54Z",
     cfg:{regressGP:8, wShots:0.5, hfa:0.20, wModel:0.65, goaliePrior:600, maxGoals:12, tieBoost:1.35, wXG:0.75, otGoals:0.08},
-    footer:"Beta. Lines from DraftKings via ESPN, Dec 28. Starting goalies from Daily Faceoff. Finished games drop off once they end.",
+    footer:"Beta. Lines from DraftKings via ESPN, Dec 28 2:37 PM CT. Starting goalies from Daily Faceoff. Finished games drop off once they end.",
   },
   cbb: { key:"cbb", label:"CBB", weekLabel:"Dec 28–29", dataDate:"2026-12-17", linesAt:"2026-12-28T16:45Z",
     cfg:{basePts:70, plays:68, regress:1.0, sdMargin:10.5, sdGrow:0.12, sdTotal:12.0, wModel:0.35, bigStart:20, bigK:0.027, wTotal:0.33, hfa:3.2, keys:[]},
