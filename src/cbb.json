@@ -1,1 +1,150 @@
-{"label": "Sun Dec 27", "footer": "Lines from DraftKings via ESPN, Dec 27. Games without a posted line are left off. Finished games drop off once they end.", "games": [], "finals": {}}
+{
+ "label": "Dec 28–29",
+ "footer": "Lines from DraftKings via ESPN, Dec 28. Games without a posted line are left off. Finished games drop off once they end.",
+ "games": [
+  [
+   "2026-12-28",
+   "17:00",
+   "Charleston Southern",
+   "Old Dominion",
+   -12.5,
+   144.5,
+   660,
+   -940,
+   ""
+  ],
+  [
+   "2026-12-28",
+   "19:00",
+   "Jackson State",
+   "Ole Miss",
+   -34.5,
+   141.5,
+   null,
+   null,
+   ""
+  ],
+  [
+   "2026-12-28",
+   "19:00",
+   "Gardner Webb",
+   "Kentucky",
+   -30.5,
+   146.5,
+   null,
+   null,
+   ""
+  ],
+  [
+   "2026-12-28",
+   "19:30",
+   "Mississippi Valley State",
+   "Texas Tech",
+   -37.5,
+   132.5,
+   null,
+   null,
+   ""
+  ],
+  [
+   "2026-12-28",
+   "19:30",
+   "Stetson",
+   "Central Arkansas",
+   -14.5,
+   156.5,
+   730,
+   -1060,
+   ""
+  ],
+  [
+   "2026-12-28",
+   "19:30",
+   "Campbell",
+   "Mississippi State",
+   -18.5,
+   153.5,
+   1280,
+   -2200,
+   ""
+  ],
+  [
+   "2026-12-28",
+   "20:00",
+   "Washington State",
+   "LSU",
+   -20.5,
+   152.5,
+   1740,
+   -3500,
+   ""
+  ],
+  [
+   "2026-12-28",
+   "20:00",
+   "UL Monroe",
+   "Oklahoma",
+   -27.5,
+   143.5,
+   null,
+   null,
+   ""
+  ],
+  [
+   "2026-12-28",
+   "21:00",
+   "Incarnate Word",
+   "Arizona",
+   -36.5,
+   151.5,
+   null,
+   null,
+   ""
+  ],
+  [
+   "2026-12-28",
+   "22:00",
+   "Cornell",
+   "Washington",
+   -14.5,
+   159.5,
+   780,
+   -1140,
+   ""
+  ],
+  [
+   "2026-12-29",
+   "12:00",
+   "Virginia",
+   "Clemson",
+   10.5,
+   139.5,
+   null,
+   null,
+   ""
+  ],
+  [
+   "2026-12-29",
+   "20:00",
+   "NC State",
+   "Miami",
+   -10.5,
+   155.5,
+   398,
+   -516,
+   ""
+  ],
+  [
+   "2026-12-29",
+   "22:00",
+   "San Diego State",
+   "UCLA",
+   -9.5,
+   148.5,
+   337,
+   -429,
+   ""
+  ]
+ ],
+ "finals": {}
+}
