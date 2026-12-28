@@ -118,10 +118,10 @@ const NBA_ROWS = [
 ];
 // tip times ET
 const NBA_GAMES = [
-  ["2026-12-28", "19:30", "NOP", "TOR", -6.5, 223.5, 181, -225, ""],
-  ["2026-12-28", "20:00", "CLE", "BOS", -10.5, 223.5, 337, -445, ""],
-  ["2026-12-28", "21:00", "GSW", "PHX", -7, 220, 210, -245, ""],
-  ["2026-12-28", "22:30", "MIN", "DEN", -3, 229.5, 135, -152, ""],
+  ["2026-12-28", "19:30", "NOP", "TOR", -4.5, 223.5, 155, -184, ""],
+  ["2026-12-28", "20:00", "CLE", "BOS", -10.5, 221.5, 319, -405, ""],
+  ["2026-12-28", "21:00", "GSW", "PHX", -9.5, 219.5, 296, -372, ""],
+  ["2026-12-28", "22:30", "MIN", "DEN", -5.5, 231.5, 180, -216, ""],
 ];
 const NBA_VENUES={NYK:"Madison Square Garden",MIN:"Target Center",CHI:"United Center",DEN:"Ball Arena",PHX:"Mortgage Matchup Center",ATL:"State Farm Arena",DAL:"American Airlines Center",CLE:"Rocket Arena",MIL:"Fiserv Forum",BOS:"TD Garden",CHA:"Spectrum Center",IND:"Gainbridge Fieldhouse",UTA:"Delta Center",GSW:"Chase Center",SAC:"Golden 1 Center",PHI:"Xfinity Mobile Arena",OKC:"Paycom Center",DET:"Little Caesars Arena",NYK:"Madison Square Garden",SAS:"Frost Bank Center",ORL:"Kia Center",WAS:"Capital One Arena",BKN:"Barclays Center",MIA:"Kaseya Center",TOR:"Scotiabank Arena",MEM:"FedExForum",NOP:"Smoothie King Center",HOU:"Toyota Center",LAL:"Crypto.com Arena",POR:"Moda Center",LAC:"Intuit Dome"};
 
@@ -140,6 +140,7 @@ const CBB_GAMES = [
   ["2026-12-28", "21:00", "Incarnate Word", "Arizona", -36.5, 151.5, null, null, ""],
   ["2026-12-28", "22:00", "Cornell", "Washington", -14.5, 159.5, 780, -1140, ""],
   ["2026-12-29", "12:00", "Virginia", "Clemson", 10.5, 139.5, null, null, ""],
+  ["2026-12-29", "18:00", "Syracuse", "Florida State", 1.5, 158.5, -120, -101, ""],
   ["2026-12-29", "20:00", "NC State", "Miami", -10.5, 155.5, 398, -516, ""],
   ["2026-12-29", "22:00", "San Diego State", "UCLA", -9.5, 148.5, 337, -429, ""],
 ];
@@ -308,11 +309,11 @@ const NHL_GOALIES = [
 // puck drop ET. [date, time, away, home, homePuckLine(-1.5/+1.5), total, mlAway, mlHome, tv, extra]
 // extra: plAway/plHome puck line prices, over/under prices, gA/gH starting goalies, gsA/gsH status (Confirmed/Likely/Unconfirmed)
 const NHL_GAMES = [
-  ["2026-12-28", "14:00", "VGK", "MIN", -1.5, 6.5, 124, -148, "", {"plAway": -205, "plHome": 170, "over": 102, "under": -122, "gA": "Adin Hill", "gH": "Filip Gustavsson", "gsA": "Unconfirmed", "gsH": "Confirmed"}],
+  ["2026-12-28", "14:00", "VGK", "MIN", -1.5, 6.5, 124, -148, "", {"plAway": -205, "plHome": 170, "over": 105, "under": -125, "gA": "Adin Hill", "gH": "Filip Gustavsson", "gsA": "Unconfirmed", "gsH": "Confirmed"}],
   ["2026-12-28", "19:00", "DET", "BUF", -1.5, 6.5, 120, -142, "", {"plAway": -218, "plHome": 180, "over": -102, "under": -118, "gA": "Michal Postava", "gH": "Colten Ellis", "gsA": "Unconfirmed", "gsH": "Unconfirmed"}],
   ["2026-12-28", "19:00", "NSH", "FLA", -1.5, 6.5, 145, -175, "", {"plAway": -175, "plHome": 145, "over": -102, "under": -118, "gA": "Juuse Saros", "gH": "Jacob Markstrom", "gsA": "Unconfirmed", "gsH": "Unconfirmed"}],
-  ["2026-12-28", "19:00", "EDM", "WSH", -1.5, 6.5, 130, -155, "", {"plAway": -192, "plHome": 160, "over": 110, "under": -130, "gA": "Devon Levi", "gH": "Logan Thompson", "gsA": "Unconfirmed", "gsH": "Unconfirmed"}],
-  ["2026-12-28", "19:00", "TB", "CAR", -1.5, 6.5, 180, -218, "", {"plAway": -148, "plHome": 124, "over": 110, "under": -130, "gA": "Andrei Vasilevskiy", "gH": "Pyotr Kochetkov", "gsA": "Unconfirmed", "gsH": "Unconfirmed"}],
+  ["2026-12-28", "19:00", "EDM", "WSH", -1.5, 6.5, 130, -155, "", {"plAway": -198, "plHome": 164, "over": 110, "under": -130, "gA": "Devon Levi", "gH": "Logan Thompson", "gsA": "Unconfirmed", "gsH": "Unconfirmed"}],
+  ["2026-12-28", "19:00", "TB", "CAR", -1.5, 6.5, 180, -218, "", {"plAway": -142, "plHome": 120, "over": 110, "under": -130, "gA": "Andrei Vasilevskiy", "gH": "Pyotr Kochetkov", "gsA": "Unconfirmed", "gsH": "Unconfirmed"}],
   ["2026-12-28", "20:00", "SJ", "WPG", -1.5, 6.5, 120, -142, "", {"plAway": -205, "plHome": 170, "over": -112, "under": -108, "gA": "Alex Nedeljkovic", "gH": "Stuart Skinner", "gsA": "Unconfirmed", "gsH": "Unconfirmed"}],
   ["2026-12-28", "21:30", "LA", "VAN", 1.5, 6.5, -238, 195, "", {"plAway": 110, "plHome": -130, "over": 105, "under": -125, "gA": "Anton Forsberg", "gH": "Leevi Merilainen", "gsA": "Unconfirmed", "gsH": "Unconfirmed"}],
 ];
@@ -330,15 +331,15 @@ const LEAGUES = {
     cfg:{basePts:28.0, plays:68, regress:0.40, sdMargin:15.5, sdTotal:15.0, srScale:2.5, passScale:0.65, wModel:0.30, hfa:2.5, keys:[3,7], calibrateTotals:true},
     footer:"Lines: DraftKings via ESPN, Dec 23 at 9:05 AM CT. Team stats (EPA per play, success rate, pass EPA) through conference championship week. Army–Navy and bowl games at neutral sites get no home edge; College Football Playoff first-round games are on campus. Bowl lines can move a lot on opt-outs and transfers, which the model does not see. Finished games drop off once they end.",
   },
-  nba: { key:"nba", label:"NBA", weekLabel:"Mon Dec 28", dataDate:"2026-12-25", linesAt:"2026-12-28T13:45Z",
+  nba: { key:"nba", label:"NBA", weekLabel:"Mon Dec 28", dataDate:"2026-12-25", linesAt:"2026-12-28T16:45Z",
     cfg:{basePts:115, plays:100, regress:0.85, sdMargin:12.5, sdTotal:18.0, wModel:0.40, hfa:2.0, keys:[], anchorTotals:false, wTotal:0.25},
-    footer:"Lines from FantasyData consensus, Dec 28. Finished games drop off once they end.",
+    footer:"Lines from DraftKings via ESPN, Dec 28. Finished games drop off once they end.",
   },
-  nhl: { key:"nhl", label:"NHL", beta:true, weekLabel:"Mon Dec 28", dataDate:"2026-12-28", xgDate:"2026-11-23", linesAt:"2026-12-28T13:45Z",
+  nhl: { key:"nhl", label:"NHL", beta:true, weekLabel:"Mon Dec 28", dataDate:"2026-12-28", xgDate:"2026-11-23", linesAt:"2026-12-28T16:45Z",
     cfg:{regressGP:8, wShots:0.5, hfa:0.20, wModel:0.65, goaliePrior:600, maxGoals:12, tieBoost:1.35, wXG:0.75, otGoals:0.08},
     footer:"Beta. Lines from DraftKings via ESPN, Dec 28. Starting goalies from Daily Faceoff. Finished games drop off once they end.",
   },
-  cbb: { key:"cbb", label:"CBB", weekLabel:"Dec 28–29", dataDate:"2026-12-17", linesAt:"2026-12-28T13:45Z",
+  cbb: { key:"cbb", label:"CBB", weekLabel:"Dec 28–29", dataDate:"2026-12-17", linesAt:"2026-12-28T16:45Z",
     cfg:{basePts:70, plays:68, regress:1.0, sdMargin:10.5, sdGrow:0.12, sdTotal:12.0, wModel:0.35, bigStart:20, bigK:0.027, wTotal:0.33, hfa:3.2, keys:[]},
     footer:"Lines from DraftKings via ESPN, Dec 28. Games without a posted line are left off. Finished games drop off once they end.",
   },
