@@ -118,11 +118,15 @@ const NBA_ROWS = [
 ];
 // tip times ET
 const NBA_GAMES = [
-  ["2026-12-29", "19:00", "CHI", "ATL", -4.5, 231.5, 159, -190, ""],
-  ["2026-12-29", "19:00", "ORL", "CHA", -1.5, 206.5, -107, -110, ""],
-  ["2026-12-29", "19:00", "LAC", "IND", -6.5, 224.5, 217, -264, ""],
-  ["2026-12-29", "20:00", "MIA", "DAL", 1.5, 231.5, -117, -101, ""],
-  ["2026-12-29", "20:00", "MIL", "OKC", -12.5, 224.5, 450, -610, ""],
+  ["2026-12-29", "19:00", "CHI", "ATL", -4.5, 231.5, 180, -216, ""],
+  ["2026-12-29", "19:00", "ORL", "CHA", -1.5, 205.5, -103, -115, ""],
+  ["2026-12-29", "19:00", "LAC", "IND", -6.5, 224.5, 226, -277, ""],
+  ["2026-12-29", "20:00", "MIA", "DAL", 1.5, 230.5, -122, 103, ""],
+  ["2026-12-29", "20:00", "SAS", "MEM", 5.5, 217.5, -160, 135, ""],
+  ["2026-12-29", "20:00", "MIL", "OKC", -12.5, 224.5, 453, -620, ""],
+  ["2026-12-29", "22:00", "BKN", "POR", -6.5, 222.5, 262, -325, ""],
+  ["2026-12-29", "22:00", "PHI", "SAC", 8.5, 226.5, -397, 313, ""],
+  ["2026-12-29", "22:30", "HOU", "LAL", 1.5, 225.5, -147, 124, ""],
 ];
 const NBA_VENUES={NYK:"Madison Square Garden",MIN:"Target Center",CHI:"United Center",DEN:"Ball Arena",PHX:"Mortgage Matchup Center",ATL:"State Farm Arena",DAL:"American Airlines Center",CLE:"Rocket Arena",MIL:"Fiserv Forum",BOS:"TD Garden",CHA:"Spectrum Center",IND:"Gainbridge Fieldhouse",UTA:"Delta Center",GSW:"Chase Center",SAC:"Golden 1 Center",PHI:"Xfinity Mobile Arena",OKC:"Paycom Center",DET:"Little Caesars Arena",NYK:"Madison Square Garden",SAS:"Frost Bank Center",ORL:"Kia Center",WAS:"Capital One Arena",BKN:"Barclays Center",MIA:"Kaseya Center",TOR:"Scotiabank Arena",MEM:"FedExForum",NOP:"Smoothie King Center",HOU:"Toyota Center",LAL:"Crypto.com Arena",POR:"Moda Center",LAC:"Intuit Dome"};
 
@@ -379,7 +383,7 @@ const LEAGUES = {
     cfg:{basePts:28.0, plays:68, regress:0.40, sdMargin:15.5, sdTotal:15.0, srScale:2.5, passScale:0.65, wModel:0.30, hfa:2.5, keys:[3,7], calibrateTotals:true},
     footer:"Lines: DraftKings via ESPN, Dec 23 at 9:05 AM CT. Team stats (EPA per play, success rate, pass EPA) through conference championship week. Army–Navy and bowl games at neutral sites get no home edge; College Football Playoff first-round games are on campus. Bowl lines can move a lot on opt-outs and transfers, which the model does not see. Finished games drop off once they end.",
   },
-  nba: { key:"nba", label:"NBA", weekLabel:"Tue Dec 29", dataDate:"2026-12-25", linesAt:"2026-12-29T13:48Z",
+  nba: { key:"nba", label:"NBA", weekLabel:"Tue Dec 29", dataDate:"2026-12-25", linesAt:"2026-12-29T16:43Z",
     cfg:{basePts:115, plays:100, regress:0.85, sdMargin:12.5, sdTotal:18.0, wModel:0.40, hfa:2.0, keys:[], anchorTotals:false, wTotal:0.25},
     footer:"Lines from DraftKings via ESPN, Dec 29. Finished games drop off once they end.",
   },
