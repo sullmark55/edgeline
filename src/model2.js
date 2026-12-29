@@ -5,22 +5,22 @@ const CFB_ROWS = /*CFBROWS*/; // [team, conf, offPPA, defPPA, offSR, defSR, offP
 // Game rows: [dateYYYY-MM-DD, timeET "HH:MM", away, home, homeSpread, total, mlAway, mlHome, tv, extra]
 // homeSpread: home team's line (negative = home favored).
 const NFL_GAMES = [
-  ["2026-12-24", "20:15", "HOU", "PHI", 7, 36.5, -352, 283, "Prime"],
-  ["2026-12-25", "13:00", "GB", "CHI", -3.5, 49.5, 159, -190, "Netflix"],
-  ["2026-12-25", "16:30", "BUF", "DEN", 3, 51.5, -176, 148, "Netflix"],
-  ["2026-12-25", "20:15", "LA", "SEA", -3.5, 40.5, 163, -195, "Fox"],
-  ["2026-12-26", "16:30", "CIN", "IND", 7, 53.5, -334, 269, "NFLN"],
-  ["2026-12-26", "20:00", "WAS", "MIN", -7, 41.5, 248, -304, "NFLN"],
-  ["2026-12-27", "13:00", "CAR", "PIT", 3, 42.5, -153, 129, ""],
-  ["2026-12-27", "13:00", "TB", "ATL", 3, 42.5, -159, 134, ""],
-  ["2026-12-27", "13:00", "ARI", "NO", -6, 44.5, 219, -267, ""],
-  ["2026-12-27", "13:00", "CLE", "BAL", -3, 41.5, 122, -144, ""],
-  ["2026-12-27", "13:00", "LAC", "MIA", 4.5, 41.5, -220, 183, ""],
-  ["2026-12-27", "13:00", "NE", "NYJ", -1.5, 40.5, 103, -122, ""],
-  ["2026-12-27", "16:05", "TEN", "LV", -2.5, 51.5, 130, -154, ""],
-  ["2026-12-27", "16:25", "SF", "KC", 3, 47.5, -177, 148, ""],
-  ["2026-12-27", "20:20", "JAX", "DAL", 3.5, 53.5, -207, 173, "NBC"],
-  ["2026-12-28", "20:15", "NYG", "DET", -6, 48.5, 215, -261, "ESPN"],
+  ["2026-12-31", "20:15", "BAL", "CIN", -8.5, 51.5, 360, -465, "Prime"],
+  ["2027-01-02", "16:30", "WAS", "JAX", -7, 45.5, 248, -304, ""],
+  ["2027-01-02", "20:00", "KC", "LAC", 7, 43.5, -337, 271, ""],
+  ["2027-01-03", "13:00", "LA", "TB", 3.5, 40.5, -189, 159, ""],
+  ["2027-01-03", "13:00", "BUF", "MIA", 17.5, 43.5, -1580, 900, ""],
+  ["2027-01-03", "13:00", "IND", "CLE", -4.5, 40.5, 189, -227, ""],
+  ["2027-01-03", "13:00", "MIN", "NYJ", 4.5, 37.5, -210, 175, ""],
+  ["2027-01-03", "13:00", "NO", "ATL", 3, 44.5, -159, 134, ""],
+  ["2027-01-03", "13:00", "NYG", "DAL", -3, 53.5, 135, -160, "Fox"],
+  ["2027-01-03", "13:00", "PIT", "TEN", 1.5, 37.5, -124, 105, ""],
+  ["2027-01-03", "13:00", "SEA", "CAR", 3, 45.5, -172, 145, ""],
+  ["2027-01-03", "16:05", "LV", "ARI", 5.5, 46.5, -272, 223, ""],
+  ["2027-01-03", "16:25", "DET", "CHI", -4.5, 50.5, 168, -201, ""],
+  ["2027-01-03", "16:25", "PHI", "SF", -17.5, 41.5, 900, -1580, ""],
+  ["2027-01-03", "20:20", "DEN", "NE", 3, 38.5, -153, 129, "NBC"],
+  ["2027-01-04", "20:15", "HOU", "GB", -3.5, 42.5, 151, -180, "ESPN"],
 ];
 const NFL_VENUES={"BAL": "M&T Bank Stadium", "NO": "Caesars Superdome", "IND": "Lucas Oil Stadium", "CAR": "Bank of America Stadium", "MIA": "Hard Rock Stadium", "WAS": "Northwest Stadium", "PHI": "Lincoln Financial Field", "KC": "GEHA Field at Arrowhead Stadium", "LAC": "SoFi Stadium", "SF": "Levi's Stadium", "NE": "Gillette Stadium", "SEA": "Lumen Field", "CHI": "Soldier Field", "MIN": "U.S. Bank Stadium"};
 
@@ -371,9 +371,9 @@ const NFL_NAMES={ARI:"Cardinals",ATL:"Falcons",BAL:"Ravens",BUF:"Bills",CAR:"Pan
 
 // ===================== MODEL =====================
 const LEAGUES = {
-  nfl: { key:"nfl", label:"NFL", weekLabel:"Week 16", dataDate:"2026-12-22", linesAt:"2026-12-22T13:54Z",
+  nfl: { key:"nfl", label:"NFL", weekLabel:"Week 17", dataDate:"2026-12-29", linesAt:"2026-12-29T14:40Z",
     cfg:{basePts:22.0, plays:62, regress:0.55, sdMargin:13.5, sdTotal:13.0, srScale:2.4, passScale:0.65, wModel:0.40, hfa:1.5, keys:[3,7]},
-    footer:"Lines: DraftKings via ESPN, Dec 22 at 7:54 AM CT. No byes this week. Texans–Eagles is Thursday (Christmas Eve); three games on Christmas Day; two on Saturday. Team ratings do not account for injuries. Finished games drop off once they end.",
+    footer:"Lines: DraftKings via ESPN, Dec 29 morning. No byes this week. Ravens–Bengals is Thursday (New Year's Eve); Commanders–Jaguars and Chiefs–Chargers are Saturday. Team ratings do not account for injuries or late-season rest. Finished games drop off once they end.",
   },
   cfb: { key:"cfb", label:"CFB", weekLabel:"Bowls + CFP", dataDate:"2026-12-06", linesAt:"2026-12-23T15:05Z",
     cfg:{basePts:28.0, plays:68, regress:0.40, sdMargin:15.5, sdTotal:15.0, srScale:2.5, passScale:0.65, wModel:0.30, hfa:2.5, keys:[3,7], calibrateTotals:true},
