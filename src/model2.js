@@ -343,10 +343,10 @@ const NHL_GOALIES = [
 // extra: plAway/plHome puck line prices, over/under prices, gA/gH starting goalies, gsA/gsH status (Confirmed/Likely/Unconfirmed)
 const NHL_GAMES = [
   ["2026-12-30", "16:00", "WSH", "NYI", 1.5, 5.5, -142, 120, "", {"plAway": 180, "plHome": -218, "over": -135, "under": 114, "gA": "Logan Thompson", "gH": "Ilya Sorokin", "gsA": "Confirmed", "gsH": "Likely"}],
-  ["2026-12-30", "19:00", "BUF", "FLA", -1.5, 6.5, 142, -170, "", {"plAway": -175, "plHome": 145, "over": -110, "under": -110, "gA": "Ukko-Pekka Luukkonen", "gH": "Jacob Markstrom", "gsA": "Unconfirmed", "gsH": "Unconfirmed"}],
-  ["2026-12-30", "19:30", "EDM", "BOS", 1.5, 6.5, -135, 114, "", {"plAway": 185, "plHome": -225, "over": 100, "under": -120, "gA": "Devon Levi", "gH": "Michael DiPietro", "gsA": "Unconfirmed", "gsH": "Confirmed"}],
-  ["2026-12-30", "21:30", "SEA", "VAN", 1.5, 6.5, -112, -108, "", {"plAway": 225, "plHome": -278, "over": -110, "under": -110, "gA": "Joey Daccord", "gH": "Leevi Merilainen", "gsA": "Unconfirmed", "gsH": "Unconfirmed"}],
-  ["2026-12-30", "22:00", "TOR", "LA", -1.5, 6.5, 145, -175, "", {"plAway": -162, "plHome": 136, "over": 110, "under": -130, "gA": "Sergei Bobrovsky", "gH": "Anton Forsberg", "gsA": "Unconfirmed", "gsH": "Unconfirmed"}],
+  ["2026-12-30", "19:00", "BUF", "FLA", -1.5, 6.5, 154, -185, "", {"plAway": -155, "plHome": 130, "over": -110, "under": -110, "gA": "Ukko-Pekka Luukkonen", "gH": "Jacob Markstrom", "gsA": "Confirmed", "gsH": "Confirmed"}],
+  ["2026-12-30", "19:30", "EDM", "BOS", 1.5, 6.5, -135, 114, "", {"plAway": 185, "plHome": -225, "over": 110, "under": -130, "gA": "Devon Levi", "gH": "Michael DiPietro", "gsA": "Likely", "gsH": "Confirmed"}],
+  ["2026-12-30", "21:30", "SEA", "VAN", 1.5, 6.5, -112, -108, "", {"plAway": 210, "plHome": -258, "over": -115, "under": -105, "gA": "Joey Daccord", "gH": "Leevi Merilainen", "gsA": "Unconfirmed", "gsH": "Likely"}],
+  ["2026-12-30", "22:00", "TOR", "LA", -1.5, 6.5, 130, -155, "", {"plAway": -180, "plHome": 150, "over": 105, "under": -125, "gA": "Sergei Bobrovsky", "gH": "Anton Forsberg", "gsA": "Unconfirmed", "gsH": "Confirmed"}],
 ];
 const NHL_VENUES={ANA:"Honda Center",BOS:"TD Garden",BUF:"KeyBank Center",CGY:"Scotiabank Saddledome",CAR:"Lenovo Center",CHI:"United Center",COL:"Ball Arena",CBJ:"Nationwide Arena",DAL:"American Airlines Center",DET:"Little Caesars Arena",EDM:"Rogers Place",FLA:"Amerant Bank Arena",LA:"Crypto.com Arena",MIN:"Grand Casino Arena",MTL:"Bell Centre",NSH:"Bridgestone Arena",NJ:"Prudential Center",NYI:"UBS Arena",NYR:"Madison Square Garden",OTT:"Canadian Tire Centre",PHI:"Xfinity Mobile Arena",PIT:"PPG Paints Arena",SJ:"SAP Center",SEA:"Climate Pledge Arena",STL:"Enterprise Center",TB:"Benchmark International Arena",TOR:"Scotiabank Arena",UTA:"Delta Center",VAN:"Rogers Arena",VGK:"T-Mobile Arena",WSH:"Capital One Arena",WPG:"Canada Life Centre"};
 
@@ -366,9 +366,9 @@ const LEAGUES = {
     cfg:{basePts:115, plays:100, regress:0.85, sdMargin:12.5, sdTotal:18.0, wModel:0.40, hfa:2.0, keys:[], anchorTotals:false, wTotal:0.25},
     footer:"Lines from DraftKings via ESPN, Dec 30. Finished games drop off once they end.",
   },
-  nhl: { key:"nhl", label:"NHL", beta:true, weekLabel:"Wed Dec 30", dataDate:"2026-12-30", xgDate:"2026-11-23", linesAt:"2026-12-30T16:46Z",
+  nhl: { key:"nhl", label:"NHL", beta:true, weekLabel:"Wed Dec 30", dataDate:"2026-12-30", xgDate:"2026-11-23", linesAt:"2026-12-30T22:54Z",
     cfg:{regressGP:8, wShots:0.5, hfa:0.20, wModel:0.65, goaliePrior:600, maxGoals:12, tieBoost:1.35, wXG:0.75, otGoals:0.08},
-    footer:"Beta. Lines from DraftKings via ESPN, Dec 30. Starting goalies from Daily Faceoff. Finished games drop off once they end.",
+    footer:"Beta. Lines from DraftKings via ESPN, Dec 30 2:17 PM CT. Starting goalies from Daily Faceoff. Finished games drop off once they end.",
   },
   cbb: { key:"cbb", label:"CBB", weekLabel:"Wed Dec 30", dataDate:"2026-12-29", linesAt:"2026-12-30T16:46Z",
     cfg:{basePts:70, plays:68, regress:1.0, sdMargin:10.5, sdGrow:0.12, sdTotal:12.0, wModel:0.35, bigStart:20, bigK:0.027, wTotal:0.33, hfa:3.2, keys:[]},

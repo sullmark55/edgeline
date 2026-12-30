@@ -1,8 +1,6 @@
 {
  "label": "Wed Dec 30",
- "footer": "Beta. Lines from DraftKings via ESPN, Dec 30. Starting goalies from Daily Faceoff. Finished games drop off once they end.",
- "lockBefore": "18:00",
- "finals": {},
+ "footer": "Beta. Lines from DraftKings via ESPN, Dec 30 2:17 PM CT. Starting goalies from Daily Faceoff. Finished games drop off once they end.",
  "games": [
   [
    "2026-12-30",
@@ -32,18 +30,18 @@
    "FLA",
    -1.5,
    6.5,
-   142,
-   -170,
+   154,
+   -185,
    "",
    {
-    "plAway": -175,
-    "plHome": 145,
+    "plAway": -155,
+    "plHome": 130,
     "over": -110,
     "under": -110,
     "gA": "Ukko-Pekka Luukkonen",
     "gH": "Jacob Markstrom",
-    "gsA": "Unconfirmed",
-    "gsH": "Unconfirmed"
+    "gsA": "Confirmed",
+    "gsH": "Confirmed"
    }
   ],
   [
@@ -59,11 +57,11 @@
    {
     "plAway": 185,
     "plHome": -225,
-    "over": 100,
-    "under": -120,
+    "over": 110,
+    "under": -130,
     "gA": "Devon Levi",
     "gH": "Michael DiPietro",
-    "gsA": "Unconfirmed",
+    "gsA": "Likely",
     "gsH": "Confirmed"
    }
   ],
@@ -78,14 +76,14 @@
    -108,
    "",
    {
-    "plAway": 225,
-    "plHome": -278,
-    "over": -110,
-    "under": -110,
+    "plAway": 210,
+    "plHome": -258,
+    "over": -115,
+    "under": -105,
     "gA": "Joey Daccord",
     "gH": "Leevi Merilainen",
     "gsA": "Unconfirmed",
-    "gsH": "Unconfirmed"
+    "gsH": "Likely"
    }
   ],
   [
@@ -95,19 +93,20 @@
    "LA",
    -1.5,
    6.5,
-   145,
-   -175,
+   130,
+   -155,
    "",
    {
-    "plAway": -162,
-    "plHome": 136,
-    "over": 110,
-    "under": -130,
+    "plAway": -180,
+    "plHome": 150,
+    "over": 105,
+    "under": -125,
     "gA": "Sergei Bobrovsky",
     "gH": "Anton Forsberg",
     "gsA": "Unconfirmed",
-    "gsH": "Unconfirmed"
+    "gsH": "Confirmed"
    }
   ]
- ]
+ ],
+ "finals": {}
 }
