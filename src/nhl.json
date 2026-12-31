@@ -389,8 +389,8 @@
    225,
    "",
    {
-    "plAway": -105,
-    "plHome": -115,
+    "plAway": -110,
+    "plHome": -110,
     "over": 102,
     "under": -122,
     "gA": "Pyotr Kochetkov",
@@ -404,14 +404,14 @@
    "14:00",
    "MTL",
    "TB",
-   -1.5,
+   1.5,
    5.5,
    -112,
    -108,
    "",
    {
-    "plAway": -278,
-    "plHome": 225,
+    "plAway": 235,
+    "plHome": -290,
     "over": -105,
     "under": -115,
     "gA": "Jacob Fowler",
@@ -452,8 +452,8 @@
    -155,
    "",
    {
-    "plAway": -192,
-    "plHome": 160,
+    "plAway": -198,
+    "plHome": 164,
     "over": -105,
     "under": -115,
     "gA": "Joel Hofer",
@@ -526,11 +526,6 @@
    }
   ]
  ],
- "finals": {
-  "WSH|NYI": [
-   4,
-   2
-  ]
- },
+ "finals": {},
  "lockBefore": "18:00"
 }

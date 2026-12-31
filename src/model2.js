@@ -337,10 +337,10 @@ const NHL_GOALIES = [
 // extra: plAway/plHome puck line prices, over/under prices, gA/gH starting goalies, gsA/gsH status (Confirmed/Likely/Unconfirmed)
 const NHL_GAMES = [
   ["2026-12-31", "14:00", "PIT", "OTT", -1.5, 6.5, 170, -205, "", {"plAway": -148, "plHome": 124, "over": 105, "under": -125, "gA": "Arturs Silovs", "gH": "Linus Ullmark", "gsA": "Unconfirmed", "gsH": "Unconfirmed"}],
-  ["2026-12-31", "14:00", "CAR", "DET", 1.5, 6.5, -278, 225, "", {"plAway": -105, "plHome": -115, "over": 102, "under": -122, "gA": "Pyotr Kochetkov", "gH": "Michal Postava", "gsA": "Unconfirmed", "gsH": "Unconfirmed"}],
-  ["2026-12-31", "14:00", "MTL", "TB", -1.5, 5.5, -112, -108, "", {"plAway": -278, "plHome": 225, "over": -105, "under": -115, "gA": "Jacob Fowler", "gH": "Dennis Hildeby", "gsA": "Unconfirmed", "gsH": "Unconfirmed"}],
+  ["2026-12-31", "14:00", "CAR", "DET", 1.5, 6.5, -278, 225, "", {"plAway": -110, "plHome": -110, "over": 102, "under": -122, "gA": "Pyotr Kochetkov", "gH": "Michal Postava", "gsA": "Unconfirmed", "gsH": "Unconfirmed"}],
+  ["2026-12-31", "14:00", "MTL", "TB", 1.5, 5.5, -112, -108, "", {"plAway": 235, "plHome": -290, "over": -105, "under": -115, "gA": "Jacob Fowler", "gH": "Dennis Hildeby", "gsA": "Unconfirmed", "gsH": "Unconfirmed"}],
   ["2026-12-31", "14:00", "WSH", "CBJ", 1.5, 6.5, -118, -102, "", {"plAway": 210, "plHome": -258, "over": -122, "under": 102, "gA": "Charlie Lindgren", "gH": "Jet Greaves", "gsA": "Confirmed", "gsH": "Unconfirmed"}],
-  ["2026-12-31", "15:00", "STL", "VGK", -1.5, 6.5, 130, -155, "", {"plAway": -192, "plHome": 160, "over": -105, "under": -115, "gA": "Joel Hofer", "gH": "Adin Hill", "gsA": "Unconfirmed", "gsH": "Unconfirmed"}],
+  ["2026-12-31", "15:00", "STL", "VGK", -1.5, 6.5, 130, -155, "", {"plAway": -198, "plHome": 164, "over": -105, "under": -115, "gA": "Joel Hofer", "gH": "Adin Hill", "gsA": "Unconfirmed", "gsH": "Unconfirmed"}],
   ["2026-12-31", "18:00", "COL", "UTA", 1.5, 6.5, -130, 110, "", {"plAway": 190, "plHome": -230, "over": 105, "under": -125, "gA": "Scott Wedgewood", "gH": "Karel Vejmelka", "gsA": "Confirmed", "gsH": "Confirmed"}],
   ["2026-12-31", "20:00", "WPG", "CGY", 1.5, 6.5, -135, 114, "", {"plAway": 190, "plHome": -230, "over": 105, "under": -125, "gA": "Stuart Skinner", "gH": "Dustin Wolf", "gsA": "Likely", "gsH": "Unconfirmed"}],
   ["2026-12-31", "21:00", "NYR", "DAL", -1.5, 5.5, 136, -162, "", {"plAway": -205, "plHome": 170, "over": -122, "under": 102, "gA": "Dylan Garand", "gH": "Jake Oettinger", "gsA": "Unconfirmed", "gsH": "Unconfirmed"}],
@@ -363,7 +363,7 @@ const LEAGUES = {
     cfg:{basePts:115, plays:100, regress:0.85, sdMargin:12.5, sdTotal:18.0, wModel:0.40, hfa:2.0, keys:[], anchorTotals:false, wTotal:0.25},
     footer:"Lines from DraftKings via ESPN, Dec 31. Finished games drop off once they end.",
   },
-  nhl: { key:"nhl", label:"NHL", beta:true, weekLabel:"Thu Dec 31", dataDate:"2026-12-31", xgDate:"2026-11-23", linesAt:"2026-12-31T13:45Z",
+  nhl: { key:"nhl", label:"NHL", beta:true, weekLabel:"Thu Dec 31", dataDate:"2026-12-31", xgDate:"2026-11-23", linesAt:"2026-12-31T16:43Z",
     cfg:{regressGP:8, wShots:0.5, hfa:0.20, wModel:0.65, goaliePrior:600, maxGoals:12, tieBoost:1.35, wXG:0.75, otGoals:0.08},
     footer:"Beta. Lines from DraftKings via ESPN, Dec 31. Starting goalies from Daily Faceoff. Finished games drop off once they end.",
   },
