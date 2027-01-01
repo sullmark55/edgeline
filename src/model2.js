@@ -311,7 +311,7 @@ const NHL_GAMES = [
   ["2027-01-01", "15:00", "BOS", "CHI", 1.5, 6.5, -142, 120, "", {"plAway": 170, "plHome": -205, "over": 105, "under": -125, "gA": "Michael DiPietro", "gH": "Spencer Knight", "gsA": "Unconfirmed", "gsH": "Unconfirmed"}],
   ["2027-01-01", "16:00", "NJ", "ANA", 1.5, 6.5, -148, 124, "", {"plAway": 170, "plHome": -205, "over": -130, "under": 110, "gA": "Connor Hellebuyck", "gH": "Laurent Brossoit", "gsA": "Unconfirmed", "gsH": "Confirmed"}],
   ["2027-01-01", "16:00", "PHI", "SJ", -1.5, 6.5, -102, -118, "", {"plAway": -258, "plHome": 210, "over": 105, "under": -125, "gA": "Joseph Woll", "gH": "Alex Nedeljkovic", "gsA": "Unconfirmed", "gsH": "Unconfirmed"}],
-  ["2027-01-01", "18:00", "MIN", "PIT", 1.5, 6.5, -218, 180, "", {"plAway": 114, "plHome": -135, "over": -112, "under": -108, "gA": "Jesper Wallstedt", "gH": "Arturs Silovs", "gsA": "Confirmed", "gsH": "Unconfirmed"}],
+  ["2027-01-01", "18:00", "MIN", "PIT", 1.5, 6.5, -230, 190, "", {"plAway": 110, "plHome": -130, "over": -108, "under": -112, "gA": "Jesper Wallstedt", "gH": "Arturs Silovs", "gsA": "Confirmed", "gsH": "Unconfirmed"}],
 ];
 const NHL_VENUES={ANA:"Honda Center",BOS:"TD Garden",BUF:"KeyBank Center",CGY:"Scotiabank Saddledome",CAR:"Lenovo Center",CHI:"United Center",COL:"Ball Arena",CBJ:"Nationwide Arena",DAL:"American Airlines Center",DET:"Little Caesars Arena",EDM:"Rogers Place",FLA:"Amerant Bank Arena",LA:"Crypto.com Arena",MIN:"Grand Casino Arena",MTL:"Bell Centre",NSH:"Bridgestone Arena",NJ:"Prudential Center",NYI:"UBS Arena",NYR:"Madison Square Garden",OTT:"Canadian Tire Centre",PHI:"Xfinity Mobile Arena",PIT:"PPG Paints Arena",SJ:"SAP Center",SEA:"Climate Pledge Arena",STL:"Enterprise Center",TB:"Benchmark International Arena",TOR:"Scotiabank Arena",UTA:"Delta Center",VAN:"Rogers Arena",VGK:"T-Mobile Arena",WSH:"Capital One Arena",WPG:"Canada Life Centre"};
 
@@ -331,9 +331,9 @@ const LEAGUES = {
     cfg:{basePts:115, plays:100, regress:0.85, sdMargin:12.5, sdTotal:18.0, wModel:0.40, hfa:2.0, keys:[], anchorTotals:false, wTotal:0.25},
     footer:"Lines from DraftKings via ESPN and PickDawgz, Jan 1. Finished games drop off once they end.",
   },
-  nhl: { key:"nhl", label:"NHL", beta:true, weekLabel:"Fri Jan 1", dataDate:"2027-01-01", xgDate:"2026-11-23", linesAt:"2027-01-01T16:38Z",
+  nhl: { key:"nhl", label:"NHL", beta:true, weekLabel:"Fri Jan 1", dataDate:"2027-01-01", xgDate:"2026-11-23", linesAt:"2027-01-01T22:54Z",
     cfg:{regressGP:8, wShots:0.5, hfa:0.20, wModel:0.65, goaliePrior:600, maxGoals:12, tieBoost:1.35, wXG:0.75, otGoals:0.08},
-    footer:"Beta. Lines from DraftKings via ESPN, Jan 1. Starting goalies from Daily Faceoff. Finished games drop off once they end.",
+    footer:"Beta. Lines from DraftKings via ESPN, Jan 1 3:05 PM CT. Starting goalies from Daily Faceoff. Finished games drop off once they end.",
   },
   cbb: { key:"cbb", label:"CBB", weekLabel:"Fri Jan 1", dataDate:"2026-12-29", linesAt:"2027-01-01T13:47Z",
     cfg:{basePts:70, plays:68, regress:1.0, sdMargin:10.5, sdGrow:0.12, sdTotal:12.0, wModel:0.35, bigStart:20, bigK:0.027, wTotal:0.33, hfa:3.2, keys:[]},
