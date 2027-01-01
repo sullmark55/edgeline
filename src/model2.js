@@ -292,6 +292,17 @@ const NHL_GOALIES = [
   ["Niklas Kokko", "SEA", 4, 3, 106, 0.887, -0.5],
   ["Calvin Pickard", "MIN", 3, 3, 76, 0.855, -2.8],
   ["Nikita Tolopilo", "VAN", 2, 2, 48, 0.875, -0.8],
+  ["Matt Tomkins", "EDM", 2, 2, 50, 0.88, -0.6],
+  ["Cooper Black", "FLA", 1, 1, 21, 0.857, -0.7],
+  ["Domenic Divincentiis", "WPG", 1, 0, 10, 1.0, 1.1],
+  ["Carter George", "LA", 1, 1, 29, 0.897, 0.1],
+  ["Aleksei Kolosov", "PHI", 1, 1, 24, 0.958, 1.6],
+  ["Joshua Kotai", "NYI", 1, 0, 6, 0.833, -0.3],
+  ["Spencer Martin", "NYR", 1, 0, 18, 0.833, -1.0],
+  ["Matt Murray", "NSH", 1, 1, 20, 0.9, 0.2],
+  ["James Reimer", "NYR", 1, 1, 8, 0.625, -2.1],
+  ["Arsenii Sergeev", "CGY", 1, 1, 34, 0.853, -1.3],
+  ["Mads Sogaard", "TB", 1, 1, 27, 0.889, -0.1],
 ];
 // puck drop ET. [date, time, away, home, homePuckLine(-1.5/+1.5), total, mlAway, mlHome, tv, extra]
 // extra: plAway/plHome puck line prices, over/under prices, gA/gH starting goalies, gsA/gsH status (Confirmed/Likely/Unconfirmed)
