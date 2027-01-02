@@ -1,54 +1,1329 @@
 {
- "label": "Fri Jan 1",
- "footer": "Beta. Lines from DraftKings via ESPN, Jan 1 3:05 PM CT. Starting goalies from Daily Faceoff. Finished games drop off once they end.",
+ "label": "Sat Jan 2",
+ "dataDate": "2027-01-02",
+ "footer": "Beta. Lines from DraftKings via ESPN, Jan 2. Starting goalies from Daily Faceoff. Finished games drop off once they end.",
+ "teams": [
+  [
+   "CAR",
+   "Hurricanes",
+   40,
+   4.22,
+   2.17,
+   33.8,
+   22.8,
+   25.2,
+   83.1
+  ],
+  [
+   "WSH",
+   "Capitals",
+   38,
+   3.76,
+   3.24,
+   29.5,
+   25.2,
+   25.5,
+   78.4
+  ],
+  [
+   "COL",
+   "Avalanche",
+   39,
+   3.74,
+   2.82,
+   31.5,
+   27.0,
+   24.6,
+   84.7
+  ],
+  [
+   "NJ",
+   "Devils",
+   42,
+   3.69,
+   2.93,
+   30.9,
+   25.7,
+   20.2,
+   75.2
+  ],
+  [
+   "ANA",
+   "Ducks",
+   42,
+   3.55,
+   3.57,
+   26.9,
+   25.9,
+   30.1,
+   75.2
+  ],
+  [
+   "EDM",
+   "Oilers",
+   42,
+   3.55,
+   2.62,
+   25.5,
+   26.8,
+   29.6,
+   80.3
+  ],
+  [
+   "MIN",
+   "Wild",
+   42,
+   3.48,
+   2.69,
+   29.4,
+   25.0,
+   24.0,
+   74.1
+  ],
+  [
+   "VGK",
+   "Golden Knights",
+   42,
+   3.33,
+   2.9,
+   28.4,
+   26.2,
+   28.2,
+   79.2
+  ],
+  [
+   "FLA",
+   "Panthers",
+   41,
+   3.32,
+   2.85,
+   30.1,
+   26.3,
+   22.4,
+   81.7
+  ],
+  [
+   "STL",
+   "Blues",
+   42,
+   3.29,
+   3.24,
+   26.4,
+   29.9,
+   22.2,
+   76.1
+  ],
+  [
+   "BUF",
+   "Sabres",
+   40,
+   3.27,
+   3.23,
+   27.3,
+   27.8,
+   14.2,
+   77.0
+  ],
+  [
+   "BOS",
+   "Bruins",
+   41,
+   3.27,
+   3.15,
+   26.7,
+   28.7,
+   22.8,
+   77.2
+  ],
+  [
+   "SEA",
+   "Kraken",
+   38,
+   3.26,
+   3.61,
+   25.1,
+   30.3,
+   21.0,
+   71.0
+  ],
+  [
+   "OTT",
+   "Senators",
+   41,
+   3.22,
+   2.71,
+   25.6,
+   26.3,
+   12.3,
+   82.1
+  ],
+  [
+   "NSH",
+   "Predators",
+   41,
+   3.17,
+   2.85,
+   28.0,
+   29.1,
+   22.4,
+   89.3
+  ],
+  [
+   "LA",
+   "Kings",
+   38,
+   3.11,
+   3.16,
+   28.1,
+   28.0,
+   24.3,
+   75.5
+  ],
+  [
+   "UTA",
+   "Mammoth",
+   42,
+   3.07,
+   3.21,
+   28.7,
+   25.7,
+   24.6,
+   74.2
+  ],
+  [
+   "DAL",
+   "Stars",
+   39,
+   3.05,
+   2.77,
+   27.0,
+   24.3,
+   25.5,
+   85.0
+  ],
+  [
+   "PIT",
+   "Penguins",
+   41,
+   3.0,
+   3.71,
+   27.4,
+   27.9,
+   17.0,
+   78.2
+  ],
+  [
+   "TB",
+   "Lightning",
+   41,
+   3.0,
+   3.05,
+   28.0,
+   25.6,
+   18.0,
+   77.6
+  ],
+  [
+   "WPG",
+   "Jets",
+   42,
+   2.93,
+   3.17,
+   27.3,
+   29.2,
+   20.2,
+   76.5
+  ],
+  [
+   "NYR",
+   "Rangers",
+   41,
+   2.93,
+   3.15,
+   25.5,
+   27.9,
+   25.0,
+   82.3
+  ],
+  [
+   "MTL",
+   "Canadiens",
+   42,
+   2.9,
+   2.95,
+   27.1,
+   27.1,
+   17.1,
+   79.6
+  ],
+  [
+   "NYI",
+   "Islanders",
+   40,
+   2.85,
+   2.83,
+   26.9,
+   29.5,
+   17.1,
+   80.7
+  ],
+  [
+   "SJ",
+   "Sharks",
+   44,
+   2.8,
+   3.55,
+   27.0,
+   29.8,
+   22.3,
+   71.6
+  ],
+  [
+   "TOR",
+   "Maple Leafs",
+   42,
+   2.79,
+   3.31,
+   27.0,
+   29.5,
+   23.1,
+   80.6
+  ],
+  [
+   "CBJ",
+   "Blue Jackets",
+   40,
+   2.77,
+   3.42,
+   26.6,
+   28.8,
+   18.7,
+   75.0
+  ],
+  [
+   "DET",
+   "Red Wings",
+   41,
+   2.76,
+   3.1,
+   28.0,
+   25.6,
+   21.4,
+   75.2
+  ],
+  [
+   "PHI",
+   "Flyers",
+   42,
+   2.64,
+   3.07,
+   24.9,
+   27.4,
+   18.3,
+   77.6
+  ],
+  [
+   "CGY",
+   "Flames",
+   41,
+   2.59,
+   3.46,
+   27.8,
+   29.9,
+   19.0,
+   83.6
+  ],
+  [
+   "VAN",
+   "Canucks",
+   42,
+   2.55,
+   4.07,
+   22.9,
+   29.5,
+   19.4,
+   61.3
+  ],
+  [
+   "CHI",
+   "Blackhawks",
+   39,
+   2.51,
+   3.72,
+   23.3,
+   29.5,
+   20.0,
+   82.6
+  ]
+ ],
+ "goalies": [
+  [
+   "Jesper Wallstedt",
+   "MIN",
+   33,
+   32,
+   822,
+   0.904,
+   10.0
+  ],
+  [
+   "Joel Hofer",
+   "STL",
+   30,
+   30,
+   873,
+   0.916,
+   21.5
+  ],
+  [
+   "Jake Oettinger",
+   "DAL",
+   30,
+   29,
+   697,
+   0.904,
+   8.4
+  ],
+  [
+   "Juuse Saros",
+   "NSH",
+   30,
+   29,
+   844,
+   0.909,
+   14.4
+  ],
+  [
+   "Logan Thompson",
+   "WSH",
+   30,
+   30,
+   727,
+   0.893,
+   0.7
+  ],
+  [
+   "Karel Vejmelka",
+   "UTA",
+   30,
+   29,
+   728,
+   0.889,
+   -3.2
+  ],
+  [
+   "Leevi Merilainen",
+   "VAN",
+   29,
+   27,
+   803,
+   0.885,
+   -5.1
+  ],
+  [
+   "Stuart Skinner",
+   "WPG",
+   29,
+   29,
+   780,
+   0.89,
+   -1.6
+  ],
+  [
+   "Andrei Vasilevskiy",
+   "TB",
+   29,
+   29,
+   682,
+   0.893,
+   0.8
+  ],
+  [
+   "Spencer Knight",
+   "CHI",
+   28,
+   28,
+   781,
+   0.883,
+   -6.5
+  ],
+  [
+   "Yaroslav Askarov",
+   "SJ",
+   27,
+   26,
+   733,
+   0.887,
+   -3.7
+  ],
+  [
+   "Ilya Sorokin",
+   "NYI",
+   27,
+   26,
+   773,
+   0.918,
+   20.7
+  ],
+  [
+   "Jeremy Swayman",
+   "BOS",
+   27,
+   27,
+   725,
+   0.883,
+   -6.5
+  ],
+  [
+   "Linus Ullmark",
+   "OTT",
+   26,
+   26,
+   637,
+   0.926,
+   21.9
+  ],
+  [
+   "Dustin Wolf",
+   "CGY",
+   26,
+   23,
+   716,
+   0.887,
+   -3.5
+  ],
+  [
+   "Jacob Fowler",
+   "MTL",
+   25,
+   25,
+   697,
+   0.908,
+   11.4
+  ],
+  [
+   "Devon Levi",
+   "EDM",
+   25,
+   25,
+   663,
+   0.91,
+   10.8
+  ],
+  [
+   "Jacob Markstrom",
+   "FLA",
+   25,
+   25,
+   644,
+   0.902,
+   6.7
+  ],
+  [
+   "Dylan Garand",
+   "NYR",
+   24,
+   21,
+   591,
+   0.898,
+   3.0
+  ],
+  [
+   "Pyotr Kochetkov",
+   "CAR",
+   24,
+   24,
+   500,
+   0.91,
+   9.1
+  ],
+  [
+   "Joseph Woll",
+   "PHI",
+   24,
+   24,
+   673,
+   0.896,
+   2.8
+  ],
+  [
+   "Connor Hellebuyck",
+   "NJ",
+   23,
+   23,
+   578,
+   0.901,
+   5.6
+  ],
+  [
+   "Arturs Silovs",
+   "PIT",
+   23,
+   23,
+   603,
+   0.869,
+   -13.7
+  ],
+  [
+   "Jet Greaves",
+   "CBJ",
+   22,
+   20,
+   594,
+   0.886,
+   -3.7
+  ],
+  [
+   "Carter Hart",
+   "VGK",
+   22,
+   22,
+   562,
+   0.884,
+   -4.2
+  ],
+  [
+   "Ukko-Pekka Luukkonen",
+   "BUF",
+   22,
+   21,
+   583,
+   0.89,
+   -0.9
+  ],
+  [
+   "Cam Talbot",
+   "CBJ",
+   22,
+   20,
+   551,
+   0.887,
+   -2.4
+  ],
+  [
+   "Sergei Bobrovsky",
+   "TOR",
+   21,
+   21,
+   609,
+   0.882,
+   -7.1
+  ],
+  [
+   "Lukas Dostal",
+   "ANA",
+   21,
+   19,
+   481,
+   0.85,
+   -19.9
+  ],
+  [
+   "Philipp Grubauer",
+   "SEA",
+   21,
+   18,
+   550,
+   0.895,
+   1.5
+  ],
+  [
+   "Adin Hill",
+   "VGK",
+   21,
+   20,
+   531,
+   0.904,
+   6.5
+  ],
+  [
+   "Darcy Kuemper",
+   "LA",
+   21,
+   21,
+   562,
+   0.888,
+   -2.2
+  ],
+  [
+   "Anthony Stolarz",
+   "TOR",
+   21,
+   21,
+   619,
+   0.908,
+   10.0
+  ],
+  [
+   "Mackenzie Blackwood",
+   "COL",
+   20,
+   19,
+   512,
+   0.906,
+   7.4
+  ],
+  [
+   "Joey Daccord",
+   "SEA",
+   20,
+   17,
+   489,
+   0.873,
+   -9.1
+  ],
+  [
+   "John Gibson",
+   "DET",
+   19,
+   18,
+   410,
+   0.856,
+   -14.6
+  ],
+  [
+   "Anton Forsberg",
+   "LA",
+   18,
+   16,
+   462,
+   0.911,
+   8.0
+  ],
+  [
+   "Alex Nedeljkovic",
+   "SJ",
+   18,
+   16,
+   520,
+   0.892,
+   0.3
+  ],
+  [
+   "Devin Cooley",
+   "CGY",
+   17,
+   17,
+   471,
+   0.894,
+   1.0
+  ],
+  [
+   "Jakub Dobes",
+   "MTL",
+   17,
+   17,
+   435,
+   0.876,
+   -6.9
+  ],
+  [
+   "Ville Husso",
+   "ANA",
+   17,
+   14,
+   370,
+   0.878,
+   -5.0
+  ],
+  [
+   "Kevin Lankinen",
+   "VAN",
+   17,
+   13,
+   377,
+   0.841,
+   -20.2
+  ],
+  [
+   "Sergei Murashov",
+   "PIT",
+   17,
+   17,
+   499,
+   0.888,
+   -2.0
+  ],
+  [
+   "Daniil Tarasov",
+   "DET",
+   17,
+   15,
+   393,
+   0.888,
+   -1.5
+  ],
+  [
+   "Brandon Bussi",
+   "CAR",
+   16,
+   16,
+   409,
+   0.902,
+   4.3
+  ],
+  [
+   "Colten Ellis",
+   "BUF",
+   16,
+   15,
+   389,
+   0.882,
+   -3.9
+  ],
+  [
+   "Semyon Varlamov",
+   "NYI",
+   16,
+   14,
+   393,
+   0.896,
+   1.5
+  ],
+  [
+   "Daniel Vladar",
+   "PHI",
+   16,
+   16,
+   425,
+   0.885,
+   -4.0
+  ],
+  [
+   "Nico Daws",
+   "NJ",
+   4,
+   4,
+   86,
+   0.872,
+   -1.7
+  ],
+  [
+   "Nico Daws",
+   "WPG",
+   12,
+   9,
+   308,
+   0.916,
+   7.3
+  ],
+  [
+   "Jake Allen",
+   "NJ",
+   15,
+   14,
+   391,
+   0.875,
+   -6.7
+  ],
+  [
+   "Sebastian Cossa",
+   "UTA",
+   15,
+   13,
+   342,
+   0.871,
+   -7.0
+  ],
+  [
+   "Michael DiPietro",
+   "BOS",
+   15,
+   13,
+   413,
+   0.923,
+   12.7
+  ],
+  [
+   "Tristan Jarry",
+   "EDM",
+   15,
+   15,
+   408,
+   0.909,
+   6.2
+  ],
+  [
+   "Akira Schmid",
+   "FLA",
+   15,
+   14,
+   380,
+   0.889,
+   -0.9
+  ],
+  [
+   "Scott Wedgewood",
+   "COL",
+   15,
+   15,
+   402,
+   0.891,
+   -0.5
+  ],
+  [
+   "Samuel Ersson",
+   "OTT",
+   14,
+   11,
+   327,
+   0.881,
+   -3.6
+  ],
+  [
+   "Joonas Korpisalo",
+   "NYR",
+   14,
+   14,
+   407,
+   0.892,
+   0.1
+  ],
+  [
+   "Jordan Binnington",
+   "STL",
+   13,
+   12,
+   376,
+   0.854,
+   -15.3
+  ],
+  [
+   "Dennis Hildeby",
+   "TB",
+   13,
+   11,
+   328,
+   0.887,
+   -1.5
+  ],
+  [
+   "Justus Annunen",
+   "NSH",
+   12,
+   10,
+   293,
+   0.881,
+   -3.3
+  ],
+  [
+   "Casey DeSmith",
+   "DAL",
+   11,
+   10,
+   243,
+   0.864,
+   -6.7
+  ],
+  [
+   "Michal Postava",
+   "DET",
+   10,
+   8,
+   241,
+   0.929,
+   9.1
+  ],
+  [
+   "Charlie Lindgren",
+   "WSH",
+   9,
+   7,
+   201,
+   0.846,
+   -9.2
+  ],
+  [
+   "Laurent Brossoit",
+   "ANA",
+   8,
+   8,
+   200,
+   0.87,
+   -4.4
+  ],
+  [
+   "Drew Commesso",
+   "CHI",
+   8,
+   6,
+   195,
+   0.908,
+   3.1
+  ],
+  [
+   "Filip Gustavsson",
+   "MIN",
+   7,
+   6,
+   125,
+   0.84,
+   -6.5
+  ],
+  [
+   "Clay Stevenson",
+   "WPG",
+   5,
+   4,
+   123,
+   0.87,
+   -2.7
+  ],
+  [
+   "Clay Stevenson",
+   "WSH",
+   1,
+   1,
+   16,
+   0.938,
+   0.7
+  ],
+  [
+   "Alex Lyon",
+   "BUF",
+   5,
+   4,
+   136,
+   0.897,
+   0.7
+  ],
+  [
+   "Ilya Nabokov",
+   "COL",
+   5,
+   5,
+   137,
+   0.898,
+   0.8
+  ],
+  [
+   "Igor Shesterkin",
+   "NYR",
+   5,
+   5,
+   109,
+   0.927,
+   3.8
+  ],
+  [
+   "Arvid Soderblom",
+   "CHI",
+   5,
+   4,
+   133,
+   0.842,
+   -6.6
+  ],
+  [
+   "Jonas Johansson",
+   "OTT",
+   4,
+   4,
+   105,
+   0.848,
+   -4.6
+  ],
+  [
+   "Niklas Kokko",
+   "SEA",
+   4,
+   3,
+   106,
+   0.887,
+   -0.5
+  ],
+  [
+   "Calvin Pickard",
+   "MIN",
+   3,
+   3,
+   76,
+   0.855,
+   -2.8
+  ],
+  [
+   "Nikita Tolopilo",
+   "VAN",
+   2,
+   2,
+   48,
+   0.875,
+   -0.8
+  ],
+  [
+   "Matt Tomkins",
+   "EDM",
+   2,
+   2,
+   50,
+   0.88,
+   -0.6
+  ],
+  [
+   "Cooper Black",
+   "FLA",
+   1,
+   1,
+   21,
+   0.857,
+   -0.7
+  ],
+  [
+   "Domenic Divincentiis",
+   "WPG",
+   1,
+   0,
+   10,
+   1.0,
+   1.1
+  ],
+  [
+   "Carter George",
+   "LA",
+   1,
+   1,
+   29,
+   0.897,
+   0.1
+  ],
+  [
+   "Aleksei Kolosov",
+   "PHI",
+   1,
+   1,
+   24,
+   0.958,
+   1.6
+  ],
+  [
+   "Joshua Kotai",
+   "NYI",
+   1,
+   0,
+   6,
+   0.833,
+   -0.3
+  ],
+  [
+   "Spencer Martin",
+   "NYR",
+   1,
+   0,
+   18,
+   0.833,
+   -1.0
+  ],
+  [
+   "Matt Murray",
+   "NSH",
+   1,
+   1,
+   20,
+   0.9,
+   0.2
+  ],
+  [
+   "James Reimer",
+   "NYR",
+   1,
+   1,
+   8,
+   0.625,
+   -2.1
+  ],
+  [
+   "Arsenii Sergeev",
+   "CGY",
+   1,
+   1,
+   34,
+   0.853,
+   -1.3
+  ],
+  [
+   "Mads Sogaard",
+   "TB",
+   1,
+   1,
+   27,
+   0.889,
+   -0.1
+  ]
+ ],
  "games": [
   [
-   "2027-01-01",
-   "14:00",
+   "2027-01-02",
+   "13:00",
+   "MTL",
    "FLA",
-   "NSH",
-   1.5,
+   -1.5,
    6.5,
+   120,
+   -142,
+   "",
+   {
+    "plAway": -218,
+    "plHome": 180,
+    "over": 110,
+    "under": -130,
+    "gA": "Jacob Fowler",
+    "gH": "Jacob Markstrom",
+    "gsA": "Unconfirmed",
+    "gsH": "Confirmed"
+   }
+  ],
+  [
+   "2027-01-02",
+   "15:30",
+   "EDM",
+   "DET",
+   1.5,
+   5.5,
    -142,
    120,
    "",
    {
     "plAway": 180,
     "plHome": -218,
-    "over": 105,
-    "under": -125,
-    "gA": "Jacob Markstrom",
-    "gH": "Juuse Saros",
+    "over": -135,
+    "under": 114,
+    "gA": "Devon Levi",
+    "gH": "Michal Postava",
     "gsA": "Unconfirmed",
-    "gsH": "Unconfirmed"
+    "gsH": "Confirmed"
    }
   ],
   [
-   "2027-01-01",
-   "15:00",
-   "BOS",
-   "CHI",
-   1.5,
+   "2027-01-02",
+   "19:00",
+   "BUF",
+   "TB",
+   -1.5,
    6.5,
-   -142,
-   120,
+   100,
+   -120,
    "",
    {
-    "plAway": 170,
-    "plHome": -205,
-    "over": 105,
-    "under": -125,
-    "gA": "Michael DiPietro",
-    "gH": "Spencer Knight",
+    "plAway": -250,
+    "plHome": 205,
+    "over": 110,
+    "under": -130,
+    "gA": "Ukko-Pekka Luukkonen",
+    "gH": "Andrei Vasilevskiy",
     "gsA": "Unconfirmed",
     "gsH": "Unconfirmed"
    }
   ],
   [
-   "2027-01-01",
-   "16:00",
-   "NJ",
-   "ANA",
+   "2027-01-02",
+   "19:00",
+   "OTT",
+   "WSH",
+   -1.5,
+   5.5,
+   114,
+   -135,
+   "",
+   {
+    "plAway": -238,
+    "plHome": 195,
+    "over": -135,
+    "under": 114,
+    "gA": "Linus Ullmark",
+    "gH": "Charlie Lindgren",
+    "gsA": "Unconfirmed",
+    "gsH": "Unconfirmed"
+   }
+  ],
+  [
+   "2027-01-02",
+   "19:00",
+   "NSH",
+   "CAR",
+   -1.5,
+   6.5,
+   285,
+   -360,
+   "",
+   {
+    "plAway": 114,
+    "plHome": -135,
+    "over": -112,
+    "under": -108,
+    "gA": "Justus Annunen",
+    "gH": "Pyotr Kochetkov",
+    "gsA": "Unconfirmed",
+    "gsH": "Unconfirmed"
+   }
+  ],
+  [
+   "2027-01-02",
+   "19:00",
+   "BOS",
+   "CBJ",
+   -1.5,
+   6.5,
+   120,
+   -142,
+   "",
+   {
+    "plAway": -205,
+    "plHome": 170,
+    "over": -110,
+    "under": -110,
+    "gA": "Jeremy Swayman",
+    "gH": "Cam Talbot",
+    "gsA": "Unconfirmed",
+    "gsH": "Unconfirmed"
+   }
+  ],
+  [
+   "2027-01-02",
+   "19:00",
+   "STL",
+   "MIN",
+   -1.5,
+   6.5,
+   130,
+   -155,
+   "",
+   {
+    "plAway": -192,
+    "plHome": 160,
+    "over": 102,
+    "under": -122,
+    "gA": "Joel Hofer",
+    "gH": "Filip Gustavsson",
+    "gsA": "Unconfirmed",
+    "gsH": "Confirmed"
+   }
+  ],
+  [
+   "2027-01-02",
+   "19:00",
+   "CGY",
+   "WPG",
+   -1.5,
+   6.5,
+   145,
+   -175,
+   "",
+   {
+    "plAway": -180,
+    "plHome": 150,
+    "over": 105,
+    "under": -125,
+    "gA": "Dustin Wolf",
+    "gH": "Stuart Skinner",
+    "gsA": "Unconfirmed",
+    "gsH": "Unconfirmed"
+   }
+  ],
+  [
+   "2027-01-02",
+   "19:00",
+   "TOR",
+   "SJ",
    1.5,
    6.5,
    -148,
@@ -57,56 +1332,141 @@
    {
     "plAway": 170,
     "plHome": -205,
-    "over": -130,
-    "under": 110,
-    "gA": "Connor Hellebuyck",
-    "gH": "Laurent Brossoit",
-    "gsA": "Unconfirmed",
-    "gsH": "Confirmed"
-   }
-  ],
-  [
-   "2027-01-01",
-   "16:00",
-   "PHI",
-   "SJ",
-   -1.5,
-   6.5,
-   -102,
-   -118,
-   "",
-   {
-    "plAway": -258,
-    "plHome": 210,
-    "over": 105,
-    "under": -125,
-    "gA": "Joseph Woll",
+    "over": -105,
+    "under": -115,
+    "gA": "Sergei Bobrovsky",
     "gH": "Alex Nedeljkovic",
     "gsA": "Unconfirmed",
     "gsH": "Unconfirmed"
    }
   ],
   [
-   "2027-01-01",
-   "18:00",
-   "MIN",
-   "PIT",
-   1.5,
+   "2027-01-02",
+   "20:00",
+   "CHI",
+   "DAL",
+   -1.5,
+   5.5,
+   240,
+   -298,
+   "",
+   {
+    "plAway": -112,
+    "plHome": -108,
+    "over": -125,
+    "under": 105,
+    "gA": "Spencer Knight",
+    "gH": "Jake Oettinger",
+    "gsA": "Unconfirmed",
+    "gsH": "Unconfirmed"
+   }
+  ],
+  [
+   "2027-01-02",
+   "21:00",
+   "NJ",
+   "LA",
+   -1.5,
    6.5,
-   -230,
-   190,
+   -110,
+   -110,
+   "",
+   {
+    "plAway": -265,
+    "plHome": 215,
+    "over": -112,
+    "under": -108,
+    "gA": "Connor Hellebuyck",
+    "gH": "Anton Forsberg",
+    "gsA": "Unconfirmed",
+    "gsH": "Unconfirmed"
+   }
+  ],
+  [
+   "2027-01-02",
+   "22:00",
+   "VAN",
+   "UTA",
+   -1.5,
+   6.5,
+   270,
+   -340,
    "",
    {
     "plAway": 110,
     "plHome": -130,
-    "over": -108,
-    "under": -112,
-    "gA": "Jesper Wallstedt",
-    "gH": "Arturs Silovs",
-    "gsA": "Confirmed",
+    "over": 114,
+    "under": -135,
+    "gA": "Leevi Merilainen",
+    "gH": "Karel Vejmelka",
+    "gsA": "Unconfirmed",
+    "gsH": "Unconfirmed"
+   }
+  ],
+  [
+   "2027-01-02",
+   "22:00",
+   "COL",
+   "VGK",
+   1.5,
+   6.5,
+   -135,
+   114,
+   "",
+   {
+    "plAway": 185,
+    "plHome": -225,
+    "over": -102,
+    "under": -118,
+    "gA": "Scott Wedgewood",
+    "gH": "Carter Hart",
+    "gsA": "Unconfirmed",
+    "gsH": "Unconfirmed"
+   }
+  ],
+  [
+   "2027-01-02",
+   "22:00",
+   "NYI",
+   "SEA",
+   1.5,
+   6.5,
+   -130,
+   110,
+   "",
+   {
+    "plAway": 190,
+    "plHome": -230,
+    "over": 110,
+    "under": -130,
+    "gA": "Ilya Sorokin",
+    "gH": "Joey Daccord",
+    "gsA": "Likely",
     "gsH": "Unconfirmed"
    }
   ]
  ],
- "finals": {}
+ "finals": {
+  "FLA|NSH": [
+   3,
+   4
+  ],
+  "BOS|CHI": [
+   2,
+   3
+  ],
+  "NJ|ANA": [
+   1,
+   3
+  ],
+  "PHI|SJ": [
+   2,
+   1
+  ],
+  "MIN|PIT": [
+   5,
+   2
+  ]
+ },
+ "lockBefore": "18:00"
 }
